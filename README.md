@@ -1,6 +1,4 @@
-# ctls · tls-analysis
-
-> 项目整体目标、架构设计、可测指标矩阵、ADR 与分阶段路线图见 [PROJECT.md](./PROJECT.md)。
+# tls-analysis
 
 `tls-analysis` 在客户端和 TLS 服务端之间代理 TCP 连接，按连接保留两边实际传输的字节。没有 key log 时可以查看 TLS Record、明文握手和 Alert。有 TLS 1.3 key log 时，还可以还原加密后的握手、Alert 和应用明文，并按线上顺序解出 HTTP/2 帧和头字段。也可以离线读取 UDP Trace，解析 QUIC Initial 和另行提供的 HTTP/3 应用流。
 
