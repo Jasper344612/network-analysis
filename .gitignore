@@ -1,0 +1,8 @@
+# Sensitive capture artifacts and local builds
+*.keys
+*.keylog
+*.pem
+*.key
+*.trace.tmp
+tls-analysis
+.DS_Store
