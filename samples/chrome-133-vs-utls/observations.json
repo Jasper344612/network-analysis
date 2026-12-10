@@ -1,0 +1,1282 @@
+{
+  "cold": {
+    "chromium133": {
+      "ja4": "t13d1516h2_8daaf6152771_d8a2da3f94cd",
+      "ja4s": "t130200_1301_a56c5b993250",
+      "akamai_h2": "1:65536;2:0;4:6291456;6:262144|15663105|0|m,a,s,p",
+      "settings": [
+        {
+          "id": 1,
+          "name": "HEADER_TABLE_SIZE",
+          "value": 65536
+        },
+        {
+          "id": 2,
+          "name": "ENABLE_PUSH",
+          "value": 0
+        },
+        {
+          "id": 4,
+          "name": "INITIAL_WINDOW_SIZE",
+          "value": 6291456
+        },
+        {
+          "id": 6,
+          "name": "MAX_HEADER_LIST_SIZE",
+          "value": 262144
+        }
+      ],
+      "grease_settings": [
+        {
+          "slot": 4,
+          "id": 10762,
+          "name": "UNKNOWN_SETTING_10762",
+          "value": 2885979961
+        }
+      ],
+      "connection_window_update": 15663105,
+      "pseudo_header_order": [
+        ":method",
+        ":authority",
+        ":scheme",
+        ":path"
+      ],
+      "initial_h2_flight": {
+        "plaintext_bytes": 76,
+        "tls_record_payload_lengths": [
+          93
+        ],
+        "tls_wire_bytes": 98
+      },
+      "first_request": {
+        "plaintext_bytes": 475,
+        "tls_record_payload_lengths": [
+          492
+        ],
+        "tls_wire_bytes": 497
+      }
+    },
+    "ctls133": {
+      "ja4": "t13d1516h2_8daaf6152771_d8a2da3f94cd",
+      "ja4s": "t130200_1301_a56c5b993250",
+      "akamai_h2": "1:65536;2:0;4:6291456;6:262144|15663105|0|m,a,s,p",
+      "settings": [
+        {
+          "id": 1,
+          "name": "HEADER_TABLE_SIZE",
+          "value": 65536
+        },
+        {
+          "id": 2,
+          "name": "ENABLE_PUSH",
+          "value": 0
+        },
+        {
+          "id": 4,
+          "name": "INITIAL_WINDOW_SIZE",
+          "value": 6291456
+        },
+        {
+          "id": 6,
+          "name": "MAX_HEADER_LIST_SIZE",
+          "value": 262144
+        }
+      ],
+      "grease_settings": [
+        {
+          "slot": 4,
+          "id": 19066,
+          "name": "UNKNOWN_SETTING_19066",
+          "value": 1159036199
+        }
+      ],
+      "connection_window_update": 15663105,
+      "pseudo_header_order": [
+        ":method",
+        ":authority",
+        ":scheme",
+        ":path"
+      ],
+      "initial_h2_flight": {
+        "plaintext_bytes": 76,
+        "tls_record_payload_lengths": [
+          93
+        ],
+        "tls_wire_bytes": 98
+      },
+      "first_request": {
+        "plaintext_bytes": 475,
+        "tls_record_payload_lengths": [
+          492
+        ],
+        "tls_wire_bytes": 497
+      }
+    },
+    "utls133": {
+      "ja4": "t13d1516h2_8daaf6152771_d8a2da3f94cd",
+      "ja4s": "t130200_1301_a56c5b993250",
+      "akamai_h2": "2:0;4:4194304;5:1048576;6:10485760|1073741824|0|a,m,p,s",
+      "settings": [
+        {
+          "id": 2,
+          "name": "ENABLE_PUSH",
+          "value": 0
+        },
+        {
+          "id": 4,
+          "name": "INITIAL_WINDOW_SIZE",
+          "value": 4194304
+        },
+        {
+          "id": 5,
+          "name": "MAX_FRAME_SIZE",
+          "value": 1048576
+        },
+        {
+          "id": 6,
+          "name": "MAX_HEADER_LIST_SIZE",
+          "value": 10485760
+        }
+      ],
+      "grease_settings": [],
+      "connection_window_update": 1073741824,
+      "pseudo_header_order": [
+        ":authority",
+        ":method",
+        ":path",
+        ":scheme"
+      ],
+      "initial_h2_flight": {
+        "plaintext_bytes": 70,
+        "tls_record_payload_lengths": [
+          87
+        ],
+        "tls_wire_bytes": 92
+      },
+      "first_request": {
+        "plaintext_bytes": 470,
+        "tls_record_payload_lengths": [
+          487
+        ],
+        "tls_wire_bytes": 492
+      }
+    }
+  },
+  "psk": {
+    "chromium133": [
+      {
+        "connection": 1,
+        "server_resumed": false,
+        "wire_resumed": false,
+        "ja4": "t13d1516h2_8daaf6152771_d8a2da3f94cd",
+        "psk_extension_index_zero_based": null,
+        "extension_count_including_grease": 18,
+        "psk": null,
+        "server_selected_identity": null,
+        "server_tickets_on_wire": 1
+      },
+      {
+        "connection": 2,
+        "server_resumed": true,
+        "wire_resumed": true,
+        "ja4": "t13d1517h2_8daaf6152771_b6f405a00624",
+        "psk_extension_index_zero_based": 18,
+        "extension_count_including_grease": 19,
+        "psk": {
+          "is_last_extension": true,
+          "identity_count": 1,
+          "identity_lengths": [
+            105
+          ],
+          "binder_count": 1,
+          "binder_lengths": [
+            32
+          ]
+        },
+        "server_selected_identity": 0,
+        "server_tickets_on_wire": 1
+      }
+    ],
+    "ctls133": [
+      {
+        "connection": 1,
+        "server_resumed": false,
+        "wire_resumed": false,
+        "ja4": "t13d1516h2_8daaf6152771_d8a2da3f94cd",
+        "psk_extension_index_zero_based": null,
+        "extension_count_including_grease": 18,
+        "psk": null,
+        "server_selected_identity": null,
+        "server_tickets_on_wire": 1
+      },
+      {
+        "connection": 2,
+        "server_resumed": true,
+        "wire_resumed": true,
+        "ja4": "t13d1517h2_8daaf6152771_b6f405a00624",
+        "psk_extension_index_zero_based": 18,
+        "extension_count_including_grease": 19,
+        "psk": {
+          "is_last_extension": true,
+          "identity_count": 1,
+          "identity_lengths": [
+            105
+          ],
+          "binder_count": 1,
+          "binder_lengths": [
+            32
+          ]
+        },
+        "server_selected_identity": 0,
+        "server_tickets_on_wire": 1
+      }
+    ],
+    "utls133": [
+      {
+        "connection": 1,
+        "server_resumed": false,
+        "wire_resumed": false,
+        "ja4": "t13d1516h2_8daaf6152771_d8a2da3f94cd",
+        "psk_extension_index_zero_based": null,
+        "extension_count_including_grease": 18,
+        "psk": null,
+        "server_selected_identity": null,
+        "server_tickets_on_wire": 1
+      },
+      {
+        "connection": 2,
+        "server_resumed": false,
+        "wire_resumed": false,
+        "ja4": "t13d1516h2_8daaf6152771_d8a2da3f94cd",
+        "psk_extension_index_zero_based": null,
+        "extension_count_including_grease": 18,
+        "psk": null,
+        "server_selected_identity": null,
+        "server_tickets_on_wire": 1
+      }
+    ]
+  },
+  "probes": {
+    "chromium133": {
+      "valid_server_tls13_h2": {
+        "applied": true,
+        "alerts": [],
+        "tcp_end": "unobserved",
+        "close": "timeout",
+        "observation_timeout": true,
+        "h2_client_errors": [],
+        "h2_server_errors": [],
+        "h2_client_headers": 2,
+        "h2_client_settings_ack": 1,
+        "hello_retry": null,
+        "key_update": null
+      },
+      "bad_record_mac_alert": {
+        "applied": true,
+        "alerts": [],
+        "tcp_end": "fin",
+        "close": "fin",
+        "observation_timeout": false,
+        "h2_client_errors": [],
+        "h2_server_errors": [],
+        "h2_client_headers": 0,
+        "h2_client_settings_ack": 0,
+        "hello_retry": null,
+        "key_update": null
+      },
+      "corrupted_server_ciphertext": {
+        "applied": true,
+        "alerts": [
+          {
+            "level": 2,
+            "level_name": "fatal",
+            "code": 20,
+            "description": "bad_record_mac"
+          }
+        ],
+        "tcp_end": "fin",
+        "close": "fin",
+        "observation_timeout": false,
+        "h2_client_errors": [],
+        "h2_server_errors": [],
+        "h2_client_headers": 0,
+        "h2_client_settings_ack": 0,
+        "hello_retry": null,
+        "key_update": null
+      },
+      "invalid_server_hello": {
+        "applied": true,
+        "alerts": [
+          {
+            "level": 2,
+            "level_name": "fatal",
+            "code": 50,
+            "description": "decode_error"
+          }
+        ],
+        "tcp_end": "fin",
+        "close": "fin",
+        "observation_timeout": false,
+        "h2_client_errors": [],
+        "h2_server_errors": [],
+        "h2_client_headers": 0,
+        "h2_client_settings_ack": 0,
+        "hello_retry": null,
+        "key_update": null
+      },
+      "server_alpn_unsolicited": {
+        "applied": true,
+        "alerts": [
+          {
+            "level": 2,
+            "level_name": "fatal",
+            "code": 47,
+            "description": "illegal_parameter"
+          }
+        ],
+        "tcp_end": "fin",
+        "close": "fin",
+        "observation_timeout": false,
+        "h2_client_errors": [],
+        "h2_server_errors": [],
+        "h2_client_headers": 0,
+        "h2_client_settings_ack": 0,
+        "hello_retry": null,
+        "key_update": null
+      },
+      "cert_unknown_ca": {
+        "applied": true,
+        "alerts": [
+          {
+            "level": 2,
+            "level_name": "fatal",
+            "code": 46,
+            "description": "certificate_unknown"
+          }
+        ],
+        "tcp_end": "fin",
+        "close": "fin",
+        "observation_timeout": false,
+        "h2_client_errors": [],
+        "h2_server_errors": [],
+        "h2_client_headers": 0,
+        "h2_client_settings_ack": 0,
+        "hello_retry": null,
+        "key_update": null
+      },
+      "cert_wrong_san": {
+        "applied": true,
+        "alerts": [
+          {
+            "level": 2,
+            "level_name": "fatal",
+            "code": 46,
+            "description": "certificate_unknown"
+          }
+        ],
+        "tcp_end": "fin",
+        "close": "fin",
+        "observation_timeout": false,
+        "h2_client_errors": [],
+        "h2_server_errors": [],
+        "h2_client_headers": 0,
+        "h2_client_settings_ack": 0,
+        "hello_retry": null,
+        "key_update": null
+      },
+      "cert_expired": {
+        "applied": true,
+        "alerts": [
+          {
+            "level": 2,
+            "level_name": "fatal",
+            "code": 46,
+            "description": "certificate_unknown"
+          }
+        ],
+        "tcp_end": "fin",
+        "close": "fin",
+        "observation_timeout": false,
+        "h2_client_errors": [],
+        "h2_server_errors": [],
+        "h2_client_headers": 0,
+        "h2_client_settings_ack": 0,
+        "hello_retry": null,
+        "key_update": null
+      },
+      "server_silent_after_ch": {
+        "applied": true,
+        "alerts": [],
+        "tcp_end": "unobserved",
+        "close": "timeout",
+        "observation_timeout": true,
+        "h2_client_errors": [],
+        "h2_server_errors": [],
+        "h2_client_headers": 0,
+        "h2_client_settings_ack": 0,
+        "hello_retry": null,
+        "key_update": null
+      },
+      "h2_server_invalid_settings": {
+        "applied": true,
+        "alerts": [],
+        "tcp_end": "unobserved",
+        "close": "timeout",
+        "observation_timeout": true,
+        "h2_client_errors": [],
+        "h2_server_errors": [],
+        "h2_client_headers": 1,
+        "h2_client_settings_ack": 1,
+        "hello_retry": null,
+        "key_update": null
+      },
+      "h2_server_unsolicited_ping_ack": {
+        "applied": true,
+        "alerts": [],
+        "tcp_end": "rst",
+        "close": "rst",
+        "observation_timeout": false,
+        "h2_client_errors": [
+          {
+            "type": "GOAWAY",
+            "stream_id": 0,
+            "last_stream_id": 0,
+            "code": 1,
+            "name": "PROTOCOL_ERROR",
+            "debug_data": "VW5leHBlY3RlZCBQSU5HIEFDSy4="
+          }
+        ],
+        "h2_server_errors": [],
+        "h2_client_headers": 0,
+        "h2_client_settings_ack": 1,
+        "hello_retry": null,
+        "key_update": null
+      },
+      "h2_server_goaway_no_error": {
+        "applied": true,
+        "alerts": [],
+        "tcp_end": "fin",
+        "close": "fin",
+        "observation_timeout": false,
+        "h2_client_errors": [],
+        "h2_server_errors": [
+          {
+            "type": "GOAWAY",
+            "stream_id": 0,
+            "last_stream_id": 0,
+            "code": 0,
+            "name": "NO_ERROR"
+          }
+        ],
+        "h2_client_headers": 0,
+        "h2_client_settings_ack": 1,
+        "hello_retry": null,
+        "key_update": null
+      },
+      "h2_server_rst_stream_protocol_error": {
+        "applied": true,
+        "alerts": [],
+        "tcp_end": "unobserved",
+        "close": "timeout",
+        "observation_timeout": true,
+        "h2_client_errors": [],
+        "h2_server_errors": [
+          {
+            "type": "RST_STREAM",
+            "stream_id": 1,
+            "code": 1,
+            "name": "PROTOCOL_ERROR"
+          }
+        ],
+        "h2_client_headers": 1,
+        "h2_client_settings_ack": 1,
+        "hello_retry": null,
+        "key_update": null
+      },
+      "h2_server_zero_window_update": {
+        "applied": true,
+        "alerts": [],
+        "tcp_end": "fin",
+        "close": "fin",
+        "observation_timeout": false,
+        "h2_client_errors": [
+          {
+            "type": "GOAWAY",
+            "stream_id": 0,
+            "last_stream_id": 0,
+            "code": 1,
+            "name": "PROTOCOL_ERROR",
+            "debug_data": "UmVjZWl2ZWQgV0lORE9XX1VQREFURSB3aXRoIGFuIGludmFsaWQgZGVsdGFfd2luZG93X3NpemUgMA=="
+          }
+        ],
+        "h2_server_errors": [],
+        "h2_client_headers": 0,
+        "h2_client_settings_ack": 1,
+        "hello_retry": null,
+        "key_update": null
+      },
+      "server_hello_retry_request": {
+        "applied": true,
+        "alerts": [],
+        "tcp_end": "unobserved",
+        "close": "complete",
+        "observation_timeout": false,
+        "h2_client_errors": [],
+        "h2_server_errors": [],
+        "h2_client_headers": 0,
+        "h2_client_settings_ack": 0,
+        "hello_retry": {
+          "retry": {
+            "selected_group": 23,
+            "cookie": false,
+            "client_hello_changes": {
+              "before_length": 1774,
+              "after_length": 582,
+              "before_key_shares": [
+                2570,
+                4588,
+                29
+              ],
+              "after_key_shares": [
+                23
+              ]
+            }
+          },
+          "second_client_hello": true,
+          "handshake_complete": true
+        },
+        "key_update": null
+      },
+      "key_update_request": {
+        "applied": true,
+        "alerts": [],
+        "tcp_end": "unobserved",
+        "close": "timeout",
+        "observation_timeout": true,
+        "h2_client_errors": [],
+        "h2_server_errors": [],
+        "h2_client_headers": 1,
+        "h2_client_settings_ack": 0,
+        "hello_retry": null,
+        "key_update": {
+          "request": 1,
+          "peer_messages": 1,
+          "peer_requests": [
+            0
+          ],
+          "replied": true
+        }
+      }
+    },
+    "ctls133": {
+      "valid_server_tls13_h2": {
+        "applied": true,
+        "alerts": [],
+        "tcp_end": "unobserved",
+        "close": "timeout",
+        "observation_timeout": true,
+        "h2_client_errors": [],
+        "h2_server_errors": [],
+        "h2_client_headers": 1,
+        "h2_client_settings_ack": 1,
+        "hello_retry": null,
+        "key_update": null
+      },
+      "bad_record_mac_alert": {
+        "applied": true,
+        "alerts": [],
+        "tcp_end": "fin",
+        "close": "fin",
+        "observation_timeout": false,
+        "h2_client_errors": [],
+        "h2_server_errors": [],
+        "h2_client_headers": 0,
+        "h2_client_settings_ack": 0,
+        "hello_retry": null,
+        "key_update": null
+      },
+      "corrupted_server_ciphertext": {
+        "applied": true,
+        "alerts": [
+          {
+            "level": 2,
+            "level_name": "fatal",
+            "code": 20,
+            "description": "bad_record_mac"
+          }
+        ],
+        "tcp_end": "fin",
+        "close": "fin",
+        "observation_timeout": false,
+        "h2_client_errors": [],
+        "h2_server_errors": [],
+        "h2_client_headers": 0,
+        "h2_client_settings_ack": 0,
+        "hello_retry": null,
+        "key_update": null
+      },
+      "invalid_server_hello": {
+        "applied": true,
+        "alerts": [
+          {
+            "level": 2,
+            "level_name": "fatal",
+            "code": 50,
+            "description": "decode_error"
+          }
+        ],
+        "tcp_end": "fin",
+        "close": "fin",
+        "observation_timeout": false,
+        "h2_client_errors": [],
+        "h2_server_errors": [],
+        "h2_client_headers": 0,
+        "h2_client_settings_ack": 0,
+        "hello_retry": null,
+        "key_update": null
+      },
+      "server_alpn_unsolicited": {
+        "applied": true,
+        "alerts": [
+          {
+            "level": 2,
+            "level_name": "fatal",
+            "code": 47,
+            "description": "illegal_parameter"
+          }
+        ],
+        "tcp_end": "fin",
+        "close": "fin",
+        "observation_timeout": false,
+        "h2_client_errors": [],
+        "h2_server_errors": [],
+        "h2_client_headers": 0,
+        "h2_client_settings_ack": 0,
+        "hello_retry": null,
+        "key_update": null
+      },
+      "cert_unknown_ca": {
+        "applied": true,
+        "alerts": [
+          {
+            "level": 2,
+            "level_name": "fatal",
+            "code": 46,
+            "description": "certificate_unknown"
+          }
+        ],
+        "tcp_end": "fin",
+        "close": "fin",
+        "observation_timeout": false,
+        "h2_client_errors": [],
+        "h2_server_errors": [],
+        "h2_client_headers": 0,
+        "h2_client_settings_ack": 0,
+        "hello_retry": null,
+        "key_update": null
+      },
+      "cert_wrong_san": {
+        "applied": true,
+        "alerts": [
+          {
+            "level": 2,
+            "level_name": "fatal",
+            "code": 46,
+            "description": "certificate_unknown"
+          }
+        ],
+        "tcp_end": "fin",
+        "close": "fin",
+        "observation_timeout": false,
+        "h2_client_errors": [],
+        "h2_server_errors": [],
+        "h2_client_headers": 0,
+        "h2_client_settings_ack": 0,
+        "hello_retry": null,
+        "key_update": null
+      },
+      "cert_expired": {
+        "applied": true,
+        "alerts": [
+          {
+            "level": 2,
+            "level_name": "fatal",
+            "code": 46,
+            "description": "certificate_unknown"
+          }
+        ],
+        "tcp_end": "fin",
+        "close": "fin",
+        "observation_timeout": false,
+        "h2_client_errors": [],
+        "h2_server_errors": [],
+        "h2_client_headers": 0,
+        "h2_client_settings_ack": 0,
+        "hello_retry": null,
+        "key_update": null
+      },
+      "server_silent_after_ch": {
+        "applied": true,
+        "alerts": [],
+        "tcp_end": "unobserved",
+        "close": "timeout",
+        "observation_timeout": true,
+        "h2_client_errors": [],
+        "h2_server_errors": [],
+        "h2_client_headers": 0,
+        "h2_client_settings_ack": 0,
+        "hello_retry": null,
+        "key_update": null
+      },
+      "h2_server_invalid_settings": {
+        "applied": true,
+        "alerts": [],
+        "tcp_end": "unobserved",
+        "close": "timeout",
+        "observation_timeout": true,
+        "h2_client_errors": [],
+        "h2_server_errors": [],
+        "h2_client_headers": 1,
+        "h2_client_settings_ack": 1,
+        "hello_retry": null,
+        "key_update": null
+      },
+      "h2_server_unsolicited_ping_ack": {
+        "applied": true,
+        "alerts": [],
+        "tcp_end": "rst",
+        "close": "rst",
+        "observation_timeout": false,
+        "h2_client_errors": [
+          {
+            "type": "GOAWAY",
+            "stream_id": 0,
+            "last_stream_id": 0,
+            "code": 1,
+            "name": "PROTOCOL_ERROR",
+            "debug_data": "VW5leHBlY3RlZCBQSU5HIEFDSy4="
+          }
+        ],
+        "h2_server_errors": [],
+        "h2_client_headers": 1,
+        "h2_client_settings_ack": 1,
+        "hello_retry": null,
+        "key_update": null
+      },
+      "h2_server_goaway_no_error": {
+        "applied": true,
+        "alerts": [],
+        "tcp_end": "fin",
+        "close": "fin",
+        "observation_timeout": false,
+        "h2_client_errors": [],
+        "h2_server_errors": [
+          {
+            "type": "GOAWAY",
+            "stream_id": 0,
+            "last_stream_id": 0,
+            "code": 0,
+            "name": "NO_ERROR"
+          }
+        ],
+        "h2_client_headers": 1,
+        "h2_client_settings_ack": 1,
+        "hello_retry": null,
+        "key_update": null
+      },
+      "h2_server_rst_stream_protocol_error": {
+        "applied": true,
+        "alerts": [
+          {
+            "level": 1,
+            "level_name": "warning",
+            "code": 0,
+            "description": "close_notify"
+          }
+        ],
+        "tcp_end": "fin",
+        "close": "close_notify",
+        "observation_timeout": false,
+        "h2_client_errors": [],
+        "h2_server_errors": [
+          {
+            "type": "RST_STREAM",
+            "stream_id": 1,
+            "code": 1,
+            "name": "PROTOCOL_ERROR"
+          }
+        ],
+        "h2_client_headers": 1,
+        "h2_client_settings_ack": 1,
+        "hello_retry": null,
+        "key_update": null
+      },
+      "h2_server_zero_window_update": {
+        "applied": true,
+        "alerts": [],
+        "tcp_end": "fin",
+        "close": "fin",
+        "observation_timeout": false,
+        "h2_client_errors": [
+          {
+            "type": "GOAWAY",
+            "stream_id": 0,
+            "last_stream_id": 0,
+            "code": 1,
+            "name": "PROTOCOL_ERROR",
+            "debug_data": "UmVjZWl2ZWQgV0lORE9XX1VQREFURSB3aXRoIGFuIGludmFsaWQgZGVsdGFfd2luZG93X3NpemUgMA=="
+          }
+        ],
+        "h2_server_errors": [],
+        "h2_client_headers": 1,
+        "h2_client_settings_ack": 1,
+        "hello_retry": null,
+        "key_update": null
+      },
+      "server_hello_retry_request": {
+        "applied": true,
+        "alerts": [],
+        "tcp_end": "unobserved",
+        "close": "complete",
+        "observation_timeout": false,
+        "h2_client_errors": [],
+        "h2_server_errors": [],
+        "h2_client_headers": 0,
+        "h2_client_settings_ack": 0,
+        "hello_retry": {
+          "retry": {
+            "selected_group": 23,
+            "cookie": false,
+            "client_hello_changes": {
+              "before_length": 1710,
+              "after_length": 518,
+              "before_key_shares": [
+                2570,
+                4588,
+                29
+              ],
+              "after_key_shares": [
+                23
+              ]
+            }
+          },
+          "second_client_hello": true,
+          "handshake_complete": true
+        },
+        "key_update": null
+      },
+      "key_update_request": {
+        "applied": true,
+        "alerts": [],
+        "tcp_end": "unobserved",
+        "close": "timeout",
+        "observation_timeout": true,
+        "h2_client_errors": [],
+        "h2_server_errors": [],
+        "h2_client_headers": 1,
+        "h2_client_settings_ack": 0,
+        "hello_retry": null,
+        "key_update": {
+          "request": 1,
+          "peer_messages": 0,
+          "replied": false
+        }
+      }
+    },
+    "utls133": {
+      "valid_server_tls13_h2": {
+        "applied": true,
+        "alerts": [],
+        "tcp_end": "unobserved",
+        "close": "timeout",
+        "observation_timeout": true,
+        "h2_client_errors": [],
+        "h2_server_errors": [],
+        "h2_client_headers": 1,
+        "h2_client_settings_ack": 1,
+        "hello_retry": null,
+        "key_update": null
+      },
+      "bad_record_mac_alert": {
+        "applied": true,
+        "alerts": [],
+        "tcp_end": "fin",
+        "close": "fin",
+        "observation_timeout": false,
+        "h2_client_errors": [],
+        "h2_server_errors": [],
+        "h2_client_headers": 0,
+        "h2_client_settings_ack": 0,
+        "hello_retry": null,
+        "key_update": null
+      },
+      "corrupted_server_ciphertext": {
+        "applied": true,
+        "alerts": [
+          {
+            "level": 2,
+            "level_name": "fatal",
+            "code": 20,
+            "description": "bad_record_mac"
+          }
+        ],
+        "tcp_end": "fin",
+        "close": "fin",
+        "observation_timeout": false,
+        "h2_client_errors": [],
+        "h2_server_errors": [],
+        "h2_client_headers": 0,
+        "h2_client_settings_ack": 0,
+        "hello_retry": null,
+        "key_update": null
+      },
+      "invalid_server_hello": {
+        "applied": true,
+        "alerts": [
+          {
+            "level": 2,
+            "level_name": "fatal",
+            "code": 10,
+            "description": "unexpected_message"
+          }
+        ],
+        "tcp_end": "fin",
+        "close": "fin",
+        "observation_timeout": false,
+        "h2_client_errors": [],
+        "h2_server_errors": [],
+        "h2_client_headers": 0,
+        "h2_client_settings_ack": 0,
+        "hello_retry": null,
+        "key_update": null
+      },
+      "server_alpn_unsolicited": {
+        "applied": true,
+        "alerts": [
+          {
+            "level": 2,
+            "level_name": "fatal",
+            "code": 120,
+            "description": "no_application_protocol"
+          }
+        ],
+        "tcp_end": "rst",
+        "close": "rst",
+        "observation_timeout": false,
+        "h2_client_errors": [],
+        "h2_server_errors": [],
+        "h2_client_headers": 0,
+        "h2_client_settings_ack": 0,
+        "hello_retry": null,
+        "key_update": null
+      },
+      "cert_unknown_ca": {
+        "applied": true,
+        "alerts": [
+          {
+            "level": 2,
+            "level_name": "fatal",
+            "code": 42,
+            "description": "bad_certificate"
+          }
+        ],
+        "tcp_end": "rst",
+        "close": "rst",
+        "observation_timeout": false,
+        "h2_client_errors": [],
+        "h2_server_errors": [],
+        "h2_client_headers": 0,
+        "h2_client_settings_ack": 0,
+        "hello_retry": null,
+        "key_update": null
+      },
+      "cert_wrong_san": {
+        "applied": true,
+        "alerts": [
+          {
+            "level": 2,
+            "level_name": "fatal",
+            "code": 42,
+            "description": "bad_certificate"
+          }
+        ],
+        "tcp_end": "rst",
+        "close": "rst",
+        "observation_timeout": false,
+        "h2_client_errors": [],
+        "h2_server_errors": [],
+        "h2_client_headers": 0,
+        "h2_client_settings_ack": 0,
+        "hello_retry": null,
+        "key_update": null
+      },
+      "cert_expired": {
+        "applied": true,
+        "alerts": [
+          {
+            "level": 2,
+            "level_name": "fatal",
+            "code": 42,
+            "description": "bad_certificate"
+          }
+        ],
+        "tcp_end": "rst",
+        "close": "rst",
+        "observation_timeout": false,
+        "h2_client_errors": [],
+        "h2_server_errors": [],
+        "h2_client_headers": 0,
+        "h2_client_settings_ack": 0,
+        "hello_retry": null,
+        "key_update": null
+      },
+      "server_silent_after_ch": {
+        "applied": true,
+        "alerts": [],
+        "tcp_end": "unobserved",
+        "close": "timeout",
+        "observation_timeout": true,
+        "h2_client_errors": [],
+        "h2_server_errors": [],
+        "h2_client_headers": 0,
+        "h2_client_settings_ack": 0,
+        "hello_retry": null,
+        "key_update": null
+      },
+      "h2_server_invalid_settings": {
+        "applied": true,
+        "alerts": [
+          {
+            "level": 1,
+            "level_name": "warning",
+            "code": 0,
+            "description": "close_notify"
+          }
+        ],
+        "tcp_end": "fin",
+        "close": "close_notify",
+        "observation_timeout": false,
+        "h2_client_errors": [],
+        "h2_server_errors": [],
+        "h2_client_headers": 0,
+        "h2_client_settings_ack": 0,
+        "hello_retry": null,
+        "key_update": null
+      },
+      "h2_server_unsolicited_ping_ack": {
+        "applied": true,
+        "alerts": [],
+        "tcp_end": "unobserved",
+        "close": "timeout",
+        "observation_timeout": true,
+        "h2_client_errors": [],
+        "h2_server_errors": [],
+        "h2_client_headers": 1,
+        "h2_client_settings_ack": 1,
+        "hello_retry": null,
+        "key_update": null
+      },
+      "h2_server_goaway_no_error": {
+        "applied": true,
+        "alerts": [
+          {
+            "level": 1,
+            "level_name": "warning",
+            "code": 0,
+            "description": "close_notify"
+          }
+        ],
+        "tcp_end": "fin",
+        "close": "close_notify",
+        "observation_timeout": false,
+        "h2_client_errors": [
+          {
+            "type": "RST_STREAM",
+            "stream_id": 1,
+            "code": 8,
+            "name": "CANCEL"
+          }
+        ],
+        "h2_server_errors": [
+          {
+            "type": "GOAWAY",
+            "stream_id": 0,
+            "last_stream_id": 0,
+            "code": 0,
+            "name": "NO_ERROR"
+          }
+        ],
+        "h2_client_headers": 1,
+        "h2_client_settings_ack": 1,
+        "hello_retry": null,
+        "key_update": null
+      },
+      "h2_server_rst_stream_protocol_error": {
+        "applied": true,
+        "alerts": [
+          {
+            "level": 1,
+            "level_name": "warning",
+            "code": 0,
+            "description": "close_notify"
+          }
+        ],
+        "tcp_end": "fin",
+        "close": "close_notify",
+        "observation_timeout": false,
+        "h2_client_errors": [],
+        "h2_server_errors": [
+          {
+            "type": "RST_STREAM",
+            "stream_id": 1,
+            "code": 1,
+            "name": "PROTOCOL_ERROR"
+          }
+        ],
+        "h2_client_headers": 1,
+        "h2_client_settings_ack": 1,
+        "hello_retry": null,
+        "key_update": null
+      },
+      "h2_server_zero_window_update": {
+        "applied": true,
+        "alerts": [
+          {
+            "level": 1,
+            "level_name": "warning",
+            "code": 0,
+            "description": "close_notify"
+          }
+        ],
+        "tcp_end": "fin",
+        "close": "close_notify",
+        "observation_timeout": false,
+        "h2_client_errors": [],
+        "h2_server_errors": [],
+        "h2_client_headers": 1,
+        "h2_client_settings_ack": 1,
+        "hello_retry": null,
+        "key_update": null
+      },
+      "server_hello_retry_request": {
+        "applied": true,
+        "alerts": [],
+        "tcp_end": "unobserved",
+        "close": "complete",
+        "observation_timeout": false,
+        "h2_client_errors": [],
+        "h2_server_errors": [],
+        "h2_client_headers": 0,
+        "h2_client_settings_ack": 0,
+        "hello_retry": {
+          "retry": {
+            "selected_group": 23,
+            "cookie": false,
+            "client_hello_changes": {
+              "before_length": 1806,
+              "after_length": 614,
+              "before_key_shares": [
+                2570,
+                4588,
+                29
+              ],
+              "after_key_shares": [
+                23
+              ]
+            }
+          },
+          "second_client_hello": true,
+          "handshake_complete": true
+        },
+        "key_update": null
+      },
+      "key_update_request": {
+        "applied": true,
+        "alerts": [],
+        "tcp_end": "unobserved",
+        "close": "timeout",
+        "observation_timeout": true,
+        "h2_client_errors": [],
+        "h2_server_errors": [],
+        "h2_client_headers": 1,
+        "h2_client_settings_ack": 0,
+        "hello_retry": null,
+        "key_update": {
+          "request": 1,
+          "peer_messages": 1,
+          "peer_requests": [
+            0
+          ],
+          "replied": true
+        }
+      }
+    }
+  },
+  "certificate_diagnostics": {
+    "chromium133": {
+      "cert_unknown_ca": "net::ERR_CERT_AUTHORITY_INVALID",
+      "cert_wrong_san": "net::ERR_CERT_COMMON_NAME_INVALID",
+      "cert_expired": "net::ERR_CERT_DATE_INVALID"
+    },
+    "ctls133": {
+      "cert_unknown_ca": "tls: failed to verify certificate: x509: certificate signed by unknown authority (possibly because of \"x509: ECDSA verification failure\" while trying to verify candidate authority certificate \"ctls probe test CA\")",
+      "cert_wrong_san": "tls: failed to verify certificate: x509: certificate is valid for unknown.invalid, not localhost",
+      "cert_expired": "tls: failed to verify certificate: x509: certificate has expired or is not yet valid: current time 2026-12-10T18:52:47+08:00 is after 2026-12-09T10:52:46Z"
+    },
+    "utls133": {
+      "cert_unknown_ca": "tls: failed to verify certificate: x509: certificate signed by unknown authority (possibly because of \"x509: ECDSA verification failure\" while trying to verify candidate authority certificate \"ctls probe test CA\")",
+      "cert_wrong_san": "tls: failed to verify certificate: x509: certificate is valid for unknown.invalid, not localhost",
+      "cert_expired": "tls: failed to verify certificate: x509: certificate has expired or is not yet valid: current time 2026-12-10T18:52:48+08:00 is after 2026-12-09T10:52:48Z"
+    }
+  },
+  "probe_match_counts": {
+    "ctls133": {
+      "alerts_out_of_16": 15,
+      "tcp_state_out_of_16": 15,
+      "tcp_end_out_of_chromium_observed": 10,
+      "h2_errors_out_of_5": 5,
+      "h2_errors_and_tcp_out_of_5": 4
+    },
+    "utls133": {
+      "alerts_out_of_16": 7,
+      "tcp_state_out_of_16": 9,
+      "tcp_end_out_of_chromium_observed": 5,
+      "h2_errors_out_of_5": 2,
+      "h2_errors_and_tcp_out_of_5": 0
+    }
+  },
+  "diff_counts": {
+    "cold": {
+      "ctls133": {
+        "shallow": 2,
+        "handshake": 66,
+        "external": 153,
+        "full": 240
+      },
+      "utls133": {
+        "shallow": 3,
+        "handshake": 67,
+        "external": 196,
+        "full": 379
+      }
+    },
+    "psk": {
+      "ctls133": {
+        "shallow": 2,
+        "handshake": 50,
+        "external": 85,
+        "full": 133
+      },
+      "utls133": {
+        "shallow": 5,
+        "handshake": 80,
+        "external": 191,
+        "full": 321
+      }
+    },
+    "probes": {
+      "ctls133": 128,
+      "utls133": 315
+    }
+  }
+}

@@ -1,0 +1,89 @@
+{
+  "mode": "shallow",
+  "left": {
+    "probe_count": 0,
+    "ack_pairs": 0,
+    "decryption_status": "full",
+    "ja3": {
+      "string": "771,4865-4866-4867-49195-49199-49196-49200-52393-52392-49171-49172-156-157-47-53,65281-17613-45-18-0-35-43-65037-27-10-5-11-16-23-51-13-41,4588-29-23-24,0",
+      "md5": "cef1c927734969d79700e59744cb347c"
+    },
+    "ja4": "t13d1517h2_8daaf6152771_b6f405a00624",
+    "ja4s": "t130300_1301_0ee26285a86f",
+    "akamai_fingerprint": "1:65536;2:0;4:6291456;6:262144|15663105|0|m,a,s,p"
+  },
+  "right": {
+    "probe_count": 0,
+    "ack_pairs": 0,
+    "decryption_status": "full",
+    "ja3": {
+      "string": "771,4865-4866-4867-49195-49199-49196-49200-52393-52392-49171-49172-156-157-47-53,27-16-65281-17613-5-51-10-0-43-13-45-11-23-65037-18-35,4588-29-23-24,0",
+      "md5": "4614123e492e67df6dfbb5005528376a"
+    },
+    "ja4": "t13d1516h2_8daaf6152771_d8a2da3f94cd",
+    "ja4s": "t130200_1301_a56c5b993250",
+    "akamai_fingerprint": "2:0;4:4194304;5:1048576;6:10485760|1073741824|0|a,m,p,s"
+  },
+  "differences": [
+    {
+      "path": "h2.akamai_fingerprint",
+      "kind": "deterministic",
+      "section": "fingerprints",
+      "left": "1:65536;2:0;4:6291456;6:262144|15663105|0|m,a,s,p",
+      "right": "2:0;4:4194304;5:1048576;6:10485760|1073741824|0|a,m,p,s"
+    },
+    {
+      "path": "tls.ja3.md5",
+      "kind": "deterministic",
+      "section": "fingerprints",
+      "left": "cef1c927734969d79700e59744cb347c",
+      "right": "4614123e492e67df6dfbb5005528376a"
+    },
+    {
+      "path": "tls.ja3.string",
+      "kind": "deterministic",
+      "section": "fingerprints",
+      "left": "771,4865-4866-4867-49195-49199-49196-49200-52393-52392-49171-49172-156-157-47-53,65281-17613-45-18-0-35-43-65037-27-10-5-11-16-23-51-13-41,4588-29-23-24,0",
+      "right": "771,4865-4866-4867-49195-49199-49196-49200-52393-52392-49171-49172-156-157-47-53,27-16-65281-17613-5-51-10-0-43-13-45-11-23-65037-18-35,4588-29-23-24,0"
+    },
+    {
+      "path": "tls.ja4",
+      "kind": "deterministic",
+      "section": "fingerprints",
+      "left": "t13d1517h2_8daaf6152771_b6f405a00624",
+      "right": "t13d1516h2_8daaf6152771_d8a2da3f94cd"
+    },
+    {
+      "path": "tls.ja4s",
+      "kind": "deterministic",
+      "section": "fingerprints",
+      "left": "t130300_1301_0ee26285a86f",
+      "right": "t130200_1301_a56c5b993250"
+    }
+  ],
+  "sections": [
+    {
+      "id": "fingerprints",
+      "title": "TLS、HTTP/2 与 QUIC 指纹",
+      "difference_count": 5
+    },
+    {
+      "id": "tls",
+      "title": "TLS 协商与解密可见性",
+      "difference_count": 0
+    },
+    {
+      "id": "quic_http3",
+      "title": "QUIC Initial 与传输参数",
+      "difference_count": 0
+    },
+    {
+      "id": "probes",
+      "title": "探针响应",
+      "difference_count": 0
+    }
+  ],
+  "structured_timing": false,
+  "timing_tolerance_ms": 5,
+  "probe_timing": false
+}

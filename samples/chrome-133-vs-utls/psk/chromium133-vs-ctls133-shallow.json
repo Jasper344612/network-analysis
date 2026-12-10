@@ -1,0 +1,68 @@
+{
+  "mode": "shallow",
+  "left": {
+    "probe_count": 0,
+    "ack_pairs": 0,
+    "decryption_status": "full",
+    "ja3": {
+      "string": "771,4865-4866-4867-49195-49199-49196-49200-52393-52392-49171-49172-156-157-47-53,65281-17613-45-18-0-35-43-65037-27-10-5-11-16-23-51-13-41,4588-29-23-24,0",
+      "md5": "cef1c927734969d79700e59744cb347c"
+    },
+    "ja4": "t13d1517h2_8daaf6152771_b6f405a00624",
+    "ja4s": "t130300_1301_0ee26285a86f",
+    "akamai_fingerprint": "1:65536;2:0;4:6291456;6:262144|15663105|0|m,a,s,p"
+  },
+  "right": {
+    "probe_count": 0,
+    "ack_pairs": 0,
+    "decryption_status": "full",
+    "ja3": {
+      "string": "771,4865-4866-4867-49195-49199-49196-49200-52393-52392-49171-49172-156-157-47-53,5-65281-43-23-13-10-11-65037-51-17613-18-45-35-27-0-16-41,4588-29-23-24,0",
+      "md5": "8170b29d90379be39f1b3fc1b9769faa"
+    },
+    "ja4": "t13d1517h2_8daaf6152771_b6f405a00624",
+    "ja4s": "t130300_1301_0ee26285a86f",
+    "akamai_fingerprint": "1:65536;2:0;4:6291456;6:262144|15663105|0|m,a,s,p"
+  },
+  "differences": [
+    {
+      "path": "tls.ja3.md5",
+      "kind": "deterministic",
+      "section": "fingerprints",
+      "left": "cef1c927734969d79700e59744cb347c",
+      "right": "8170b29d90379be39f1b3fc1b9769faa"
+    },
+    {
+      "path": "tls.ja3.string",
+      "kind": "deterministic",
+      "section": "fingerprints",
+      "left": "771,4865-4866-4867-49195-49199-49196-49200-52393-52392-49171-49172-156-157-47-53,65281-17613-45-18-0-35-43-65037-27-10-5-11-16-23-51-13-41,4588-29-23-24,0",
+      "right": "771,4865-4866-4867-49195-49199-49196-49200-52393-52392-49171-49172-156-157-47-53,5-65281-43-23-13-10-11-65037-51-17613-18-45-35-27-0-16-41,4588-29-23-24,0"
+    }
+  ],
+  "sections": [
+    {
+      "id": "fingerprints",
+      "title": "TLS、HTTP/2 与 QUIC 指纹",
+      "difference_count": 2
+    },
+    {
+      "id": "tls",
+      "title": "TLS 协商与解密可见性",
+      "difference_count": 0
+    },
+    {
+      "id": "quic_http3",
+      "title": "QUIC Initial 与传输参数",
+      "difference_count": 0
+    },
+    {
+      "id": "probes",
+      "title": "探针响应",
+      "difference_count": 0
+    }
+  ],
+  "structured_timing": false,
+  "timing_tolerance_ms": 5,
+  "probe_timing": false
+}

@@ -1,0 +1,485 @@
+{
+  "mode": "full",
+  "left": {
+    "probe_count": 33,
+    "ack_pairs": 0
+  },
+  "right": {
+    "probe_count": 33,
+    "ack_pairs": 0
+  },
+  "differences": [
+    {
+      "path": "probes[server:h1_malformed_request_line].records[6].end_offset",
+      "kind": "deterministic",
+      "section": "probes",
+      "left": 2737,
+      "right": 2721
+    },
+    {
+      "path": "probes[server:h1_malformed_request_line].records[6].length",
+      "kind": "deterministic",
+      "section": "probes",
+      "left": 282,
+      "right": 266
+    },
+    {
+      "path": "probes[server:h1_malformed_request_line].records[7].end_offset",
+      "kind": "deterministic",
+      "section": "probes",
+      "left": 3008,
+      "right": 2992
+    },
+    {
+      "path": "probes[server:h1_malformed_request_line].records[7].start_offset",
+      "kind": "deterministic",
+      "section": "probes",
+      "left": 2737,
+      "right": 2721
+    },
+    {
+      "path": "probes[server:h1_malformed_request_line].records[8].end_offset",
+      "kind": "deterministic",
+      "section": "probes",
+      "left": 3339,
+      "right": 3323
+    },
+    {
+      "path": "probes[server:h1_malformed_request_line].records[8].start_offset",
+      "kind": "deterministic",
+      "section": "probes",
+      "left": 3008,
+      "right": 2992
+    },
+    {
+      "path": "probes[server:h1_malformed_request_line].records[9].end_offset",
+      "kind": "deterministic",
+      "section": "probes",
+      "left": 3363,
+      "right": 3347
+    },
+    {
+      "path": "probes[server:h1_malformed_request_line].records[9].start_offset",
+      "kind": "deterministic",
+      "section": "probes",
+      "left": 3339,
+      "right": 3323
+    },
+    {
+      "path": "probes[server:h1_missing_host].records[6].end_offset",
+      "kind": "deterministic",
+      "section": "probes",
+      "left": 2737,
+      "right": 2721
+    },
+    {
+      "path": "probes[server:h1_missing_host].records[6].length",
+      "kind": "deterministic",
+      "section": "probes",
+      "left": 282,
+      "right": 266
+    },
+    {
+      "path": "probes[server:h1_missing_host].records[7].end_offset",
+      "kind": "deterministic",
+      "section": "probes",
+      "left": 3024,
+      "right": 2992
+    },
+    {
+      "path": "probes[server:h1_missing_host].records[7].length",
+      "kind": "deterministic",
+      "section": "probes",
+      "left": 282,
+      "right": 266
+    },
+    {
+      "path": "probes[server:h1_missing_host].records[7].start_offset",
+      "kind": "deterministic",
+      "section": "probes",
+      "left": 2737,
+      "right": 2721
+    },
+    {
+      "path": "probes[server:h1_missing_host].records[8].end_offset",
+      "kind": "deterministic",
+      "section": "probes",
+      "left": 3355,
+      "right": 3323
+    },
+    {
+      "path": "probes[server:h1_missing_host].records[8].start_offset",
+      "kind": "deterministic",
+      "section": "probes",
+      "left": 3024,
+      "right": 2992
+    },
+    {
+      "path": "probes[server:h1_missing_host].records[9].end_offset",
+      "kind": "deterministic",
+      "section": "probes",
+      "left": 3379,
+      "right": 3347
+    },
+    {
+      "path": "probes[server:h1_missing_host].records[9].start_offset",
+      "kind": "deterministic",
+      "section": "probes",
+      "left": 3355,
+      "right": 3323
+    },
+    {
+      "path": "probes[server:h1_valid_get].records[6].end_offset",
+      "kind": "deterministic",
+      "section": "probes",
+      "left": 2737,
+      "right": 2721
+    },
+    {
+      "path": "probes[server:h1_valid_get].records[6].length",
+      "kind": "deterministic",
+      "section": "probes",
+      "left": 282,
+      "right": 266
+    },
+    {
+      "path": "probes[server:h1_valid_get].records[7].end_offset",
+      "kind": "deterministic",
+      "section": "probes",
+      "left": 3008,
+      "right": 2992
+    },
+    {
+      "path": "probes[server:h1_valid_get].records[7].start_offset",
+      "kind": "deterministic",
+      "section": "probes",
+      "left": 2737,
+      "right": 2721
+    },
+    {
+      "path": "probes[server:h1_valid_get].records[8].end_offset",
+      "kind": "deterministic",
+      "section": "probes",
+      "left": 3194,
+      "right": 3178
+    },
+    {
+      "path": "probes[server:h1_valid_get].records[8].start_offset",
+      "kind": "deterministic",
+      "section": "probes",
+      "left": 3008,
+      "right": 2992
+    },
+    {
+      "path": "probes[server:h2_window_overflow].records[8].end_offset",
+      "kind": "deterministic",
+      "section": "probes",
+      "left": 3048,
+      "right": 3074
+    },
+    {
+      "path": "probes[server:h2_window_overflow].records[8].length",
+      "kind": "deterministic",
+      "section": "probes",
+      "left": 57,
+      "right": 83
+    },
+    {
+      "path": "probes[server:h2_window_overflow].records[9].alerts[0]",
+      "kind": "deterministic",
+      "section": "probes",
+      "left": null,
+      "right": {
+        "code": 0,
+        "description": "close_notify",
+        "level": 1,
+        "level_name": "warning"
+      }
+    },
+    {
+      "path": "probes[server:h2_window_overflow].records[9].end_offset",
+      "kind": "deterministic",
+      "section": "probes",
+      "left": 3096,
+      "right": 3098
+    },
+    {
+      "path": "probes[server:h2_window_overflow].records[9].inner_type",
+      "kind": "deterministic",
+      "section": "probes",
+      "left": "application_data",
+      "right": "alert"
+    },
+    {
+      "path": "probes[server:h2_window_overflow].records[9].length",
+      "kind": "deterministic",
+      "section": "probes",
+      "left": 43,
+      "right": 19
+    },
+    {
+      "path": "probes[server:h2_window_overflow].records[9].start_offset",
+      "kind": "deterministic",
+      "section": "probes",
+      "left": 3048,
+      "right": 3074
+    },
+    {
+      "path": "probes[server:h2_window_overflow].records[10]",
+      "kind": "deterministic",
+      "section": "probes",
+      "left": {
+        "alerts": [
+          {
+            "code": 0,
+            "description": "close_notify",
+            "level": 1,
+            "level_name": "warning"
+          }
+        ],
+        "end_offset": 3120,
+        "epoch": "application",
+        "inner_type": "alert",
+        "length": 19,
+        "start_offset": 3096,
+        "type": "application_data",
+        "version": 771
+      },
+      "right": null
+    },
+    {
+      "path": "probes[server:h2_zero_window_update].records[8].end_offset",
+      "kind": "deterministic",
+      "section": "probes",
+      "left": 3048,
+      "right": 3074
+    },
+    {
+      "path": "probes[server:h2_zero_window_update].records[8].length",
+      "kind": "deterministic",
+      "section": "probes",
+      "left": 57,
+      "right": 83
+    },
+    {
+      "path": "probes[server:h2_zero_window_update].records[9].alerts[0]",
+      "kind": "deterministic",
+      "section": "probes",
+      "left": null,
+      "right": {
+        "code": 0,
+        "description": "close_notify",
+        "level": 1,
+        "level_name": "warning"
+      }
+    },
+    {
+      "path": "probes[server:h2_zero_window_update].records[9].end_offset",
+      "kind": "deterministic",
+      "section": "probes",
+      "left": 3096,
+      "right": 3098
+    },
+    {
+      "path": "probes[server:h2_zero_window_update].records[9].inner_type",
+      "kind": "deterministic",
+      "section": "probes",
+      "left": "application_data",
+      "right": "alert"
+    },
+    {
+      "path": "probes[server:h2_zero_window_update].records[9].length",
+      "kind": "deterministic",
+      "section": "probes",
+      "left": 43,
+      "right": 19
+    },
+    {
+      "path": "probes[server:h2_zero_window_update].records[9].start_offset",
+      "kind": "deterministic",
+      "section": "probes",
+      "left": 3048,
+      "right": 3074
+    },
+    {
+      "path": "probes[server:h2_zero_window_update].records[10]",
+      "kind": "deterministic",
+      "section": "probes",
+      "left": {
+        "alerts": [
+          {
+            "code": 0,
+            "description": "close_notify",
+            "level": 1,
+            "level_name": "warning"
+          }
+        ],
+        "end_offset": 3120,
+        "epoch": "application",
+        "inner_type": "alert",
+        "length": 19,
+        "start_offset": 3096,
+        "type": "application_data",
+        "version": 771
+      },
+      "right": null
+    },
+    {
+      "path": "probes[server:invalid_record_type].response",
+      "kind": "deterministic",
+      "section": "probes",
+      "left": "SFRUUC8xLjEgNDAwIEJhZCBSZXF1ZXN0DQpTZXJ2ZXI6IG5naW54LzEuMzAuOQ0KRGF0ZTogVGh1LCAxMCBEZWMgMjAyNiAwNzo1NjozMiBHTVQNCkNvbnRlbnQtVHlwZTogdGV4dC9odG1sDQpDb250ZW50LUxlbmd0aDogMTU3DQpDb25uZWN0aW9uOiBjbG9zZQ0KDQo8aHRtbD4NCjxoZWFkPjx0aXRsZT40MDAgQmFkIFJlcXVlc3Q8L3RpdGxlPjwvaGVhZD4NCjxib2R5Pg0KPGNlbnRlcj48aDE+NDAwIEJhZCBSZXF1ZXN0PC9oMT48L2NlbnRlcj4NCjxocj48Y2VudGVyPm5naW54LzEuMzAuOTwvY2VudGVyPg0KPC9ib2R5Pg0KPC9odG1sPg0K",
+      "right": "SFRUUC8xLjEgNDAwIEJhZCBSZXF1ZXN0DQpTZXJ2ZXI6IG5naW54LzEuMzAuOQ0KRGF0ZTogVGh1LCAxMCBEZWMgMjAyNiAwNzo1NjozNSBHTVQNCkNvbnRlbnQtVHlwZTogdGV4dC9odG1sDQpDb250ZW50LUxlbmd0aDogMTU3DQpDb25uZWN0aW9uOiBjbG9zZQ0KDQo8aHRtbD4NCjxoZWFkPjx0aXRsZT40MDAgQmFkIFJlcXVlc3Q8L3RpdGxlPjwvaGVhZD4NCjxib2R5Pg0KPGNlbnRlcj48aDE+NDAwIEJhZCBSZXF1ZXN0PC9oMT48L2NlbnRlcj4NCjxocj48Y2VudGVyPm5naW54LzEuMzAuOTwvY2VudGVyPg0KPC9ib2R5Pg0KPC9odG1sPg0K"
+    },
+    {
+      "path": "probes[server:missing_sni].records[6].end_offset",
+      "kind": "deterministic",
+      "section": "probes",
+      "left": 2695,
+      "right": 2711
+    },
+    {
+      "path": "probes[server:missing_sni].records[6].length",
+      "kind": "deterministic",
+      "section": "probes",
+      "left": 250,
+      "right": 266
+    },
+    {
+      "path": "probes[server:missing_sni].records[7].end_offset",
+      "kind": "deterministic",
+      "section": "probes",
+      "left": 2950,
+      "right": 2982
+    },
+    {
+      "path": "probes[server:missing_sni].records[7].length",
+      "kind": "deterministic",
+      "section": "probes",
+      "left": 250,
+      "right": 266
+    },
+    {
+      "path": "probes[server:missing_sni].records[7].start_offset",
+      "kind": "deterministic",
+      "section": "probes",
+      "left": 2695,
+      "right": 2711
+    },
+    {
+      "path": "probes[server:missing_sni].records[8].end_offset",
+      "kind": "deterministic",
+      "section": "probes",
+      "left": 3038,
+      "right": 3070
+    },
+    {
+      "path": "probes[server:missing_sni].records[8].start_offset",
+      "kind": "deterministic",
+      "section": "probes",
+      "left": 2950,
+      "right": 2982
+    },
+    {
+      "path": "probes[server:plaintext_http].response",
+      "kind": "deterministic",
+      "section": "probes",
+      "left": "SFRUUC8xLjEgNDAwIEJhZCBSZXF1ZXN0DQpTZXJ2ZXI6IG5naW54LzEuMzAuOQ0KRGF0ZTogVGh1LCAxMCBEZWMgMjAyNiAwNzo1NjozMiBHTVQNCkNvbnRlbnQtVHlwZTogdGV4dC9odG1sDQpDb250ZW50LUxlbmd0aDogMjU1DQpDb25uZWN0aW9uOiBjbG9zZQ0KDQo8aHRtbD4NCjxoZWFkPjx0aXRsZT40MDAgVGhlIHBsYWluIEhUVFAgcmVxdWVzdCB3YXMgc2VudCB0byBIVFRQUyBwb3J0PC90aXRsZT48L2hlYWQ+DQo8Ym9keT4NCjxjZW50ZXI+PGgxPjQwMCBCYWQgUmVxdWVzdDwvaDE+PC9jZW50ZXI+DQo8Y2VudGVyPlRoZSBwbGFpbiBIVFRQIHJlcXVlc3Qgd2FzIHNlbnQgdG8gSFRUUFMgcG9ydDwvY2VudGVyPg0KPGhyPjxjZW50ZXI+bmdpbngvMS4zMC45PC9jZW50ZXI+DQo8L2JvZHk+DQo8L2h0bWw+DQo=",
+      "right": "SFRUUC8xLjEgNDAwIEJhZCBSZXF1ZXN0DQpTZXJ2ZXI6IG5naW54LzEuMzAuOQ0KRGF0ZTogVGh1LCAxMCBEZWMgMjAyNiAwNzo1NjozNSBHTVQNCkNvbnRlbnQtVHlwZTogdGV4dC9odG1sDQpDb250ZW50LUxlbmd0aDogMjU1DQpDb25uZWN0aW9uOiBjbG9zZQ0KDQo8aHRtbD4NCjxoZWFkPjx0aXRsZT40MDAgVGhlIHBsYWluIEhUVFAgcmVxdWVzdCB3YXMgc2VudCB0byBIVFRQUyBwb3J0PC90aXRsZT48L2hlYWQ+DQo8Ym9keT4NCjxjZW50ZXI+PGgxPjQwMCBCYWQgUmVxdWVzdDwvaDE+PC9jZW50ZXI+DQo8Y2VudGVyPlRoZSBwbGFpbiBIVFRQIHJlcXVlc3Qgd2FzIHNlbnQgdG8gSFRUUFMgcG9ydDwvY2VudGVyPg0KPGhyPjxjZW50ZXI+bmdpbngvMS4zMC45PC9jZW50ZXI+DQo8L2JvZHk+DQo8L2h0bWw+DQo="
+    },
+    {
+      "path": "probes[server:unknown_sni].records[6].end_offset",
+      "kind": "deterministic",
+      "section": "probes",
+      "left": 2731,
+      "right": 2715
+    },
+    {
+      "path": "probes[server:unknown_sni].records[6].length",
+      "kind": "deterministic",
+      "section": "probes",
+      "left": 282,
+      "right": 266
+    },
+    {
+      "path": "probes[server:unknown_sni].records[7].end_offset",
+      "kind": "deterministic",
+      "section": "probes",
+      "left": 3018,
+      "right": 2986
+    },
+    {
+      "path": "probes[server:unknown_sni].records[7].length",
+      "kind": "deterministic",
+      "section": "probes",
+      "left": 282,
+      "right": 266
+    },
+    {
+      "path": "probes[server:unknown_sni].records[7].start_offset",
+      "kind": "deterministic",
+      "section": "probes",
+      "left": 2731,
+      "right": 2715
+    },
+    {
+      "path": "probes[server:unknown_sni].records[8].end_offset",
+      "kind": "deterministic",
+      "section": "probes",
+      "left": 3106,
+      "right": 3074
+    },
+    {
+      "path": "probes[server:unknown_sni].records[8].start_offset",
+      "kind": "deterministic",
+      "section": "probes",
+      "left": 3018,
+      "right": 2986
+    }
+  ],
+  "sections": [
+    {
+      "id": "fingerprints",
+      "title": "TLS、HTTP/2 与 QUIC 指纹",
+      "difference_count": 0
+    },
+    {
+      "id": "tls",
+      "title": "TLS 握手、Record 与解密可见性",
+      "difference_count": 0
+    },
+    {
+      "id": "timing",
+      "title": "读块分片、握手里程碑与关闭时间线",
+      "difference_count": 0
+    },
+    {
+      "id": "traffic_shape",
+      "title": "流量形态与到达间隔",
+      "difference_count": 0
+    },
+    {
+      "id": "http2",
+      "title": "HTTP/2 帧、SETTINGS 与 HPACK",
+      "difference_count": 0
+    },
+    {
+      "id": "http2_timing",
+      "title": "HTTP/2 帧时序与 ACK 延迟",
+      "difference_count": 0
+    },
+    {
+      "id": "quic_http3",
+      "title": "QUIC 与 HTTP/3",
+      "difference_count": 0
+    },
+    {
+      "id": "probes",
+      "title": "探针响应",
+      "difference_count": 55
+    }
+  ],
+  "structured_timing": true,
+  "timing_tolerance_ms": 5,
+  "probe_timing": false
+}

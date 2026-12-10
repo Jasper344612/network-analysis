@@ -1,0 +1,1600 @@
+{
+  "mode": "external",
+  "left": {
+    "tls_record_counts": {
+      "c2s": 6,
+      "s2c": 9
+    },
+    "chunk_counts": {
+      "c2s": 5,
+      "s2c": 4
+    },
+    "probe_count": 0,
+    "ack_pairs": 0,
+    "ja3": {
+      "string": "771,4865-4866-4867-49195-49199-49196-49200-52393-52392-49171-49172-156-157-47-53,65281-17613-45-18-0-35-43-65037-27-10-5-11-16-23-51-13-41,4588-29-23-24,0",
+      "md5": "cef1c927734969d79700e59744cb347c"
+    },
+    "ja4": "t13d1517h2_8daaf6152771_b6f405a00624",
+    "ja4s": "t130300_1301_0ee26285a86f"
+  },
+  "right": {
+    "tls_record_counts": {
+      "c2s": 7,
+      "s2c": 11
+    },
+    "chunk_counts": {
+      "c2s": 6,
+      "s2c": 4
+    },
+    "probe_count": 0,
+    "ack_pairs": 0,
+    "ja3": {
+      "string": "771,4865-4866-4867-49195-49199-49196-49200-52393-52392-49171-49172-156-157-47-53,27-16-65281-17613-5-51-10-0-43-13-45-11-23-65037-18-35,4588-29-23-24,0",
+      "md5": "4614123e492e67df6dfbb5005528376a"
+    },
+    "ja4": "t13d1516h2_8daaf6152771_d8a2da3f94cd",
+    "ja4s": "t130200_1301_a56c5b993250"
+  },
+  "differences": [
+    {
+      "path": "timing.directions.c2s.chunk_lengths",
+      "kind": "timing",
+      "section": "timing",
+      "left": [
+        1871,
+        64,
+        98,
+        497,
+        31
+      ],
+      "right": [
+        1751,
+        64,
+        92,
+        492,
+        31,
+        24
+      ]
+    },
+    {
+      "path": "timing.directions.c2s.chunks[0].byte_end",
+      "kind": "timing",
+      "section": "timing",
+      "left": 1871,
+      "right": 1751
+    },
+    {
+      "path": "timing.directions.c2s.chunks[1].byte_end",
+      "kind": "timing",
+      "section": "timing",
+      "left": 1935,
+      "right": 1815
+    },
+    {
+      "path": "timing.directions.c2s.chunks[1].byte_start",
+      "kind": "timing",
+      "section": "timing",
+      "left": 1871,
+      "right": 1751
+    },
+    {
+      "path": "timing.directions.c2s.chunks[2].byte_end",
+      "kind": "timing",
+      "section": "timing",
+      "left": 2033,
+      "right": 1907
+    },
+    {
+      "path": "timing.directions.c2s.chunks[2].byte_start",
+      "kind": "timing",
+      "section": "timing",
+      "left": 1935,
+      "right": 1815
+    },
+    {
+      "path": "timing.directions.c2s.chunks[3].byte_end",
+      "kind": "timing",
+      "section": "timing",
+      "left": 2530,
+      "right": 2399
+    },
+    {
+      "path": "timing.directions.c2s.chunks[3].byte_start",
+      "kind": "timing",
+      "section": "timing",
+      "left": 2033,
+      "right": 1907
+    },
+    {
+      "path": "timing.directions.c2s.chunks[3].chunk_index",
+      "kind": "timing",
+      "section": "timing",
+      "left": 4,
+      "right": 5
+    },
+    {
+      "path": "timing.directions.c2s.chunks[3].event_index",
+      "kind": "timing",
+      "section": "timing",
+      "left": 4,
+      "right": 5
+    },
+    {
+      "path": "timing.directions.c2s.chunks[4].byte_end",
+      "kind": "timing",
+      "section": "timing",
+      "left": 2561,
+      "right": 2430
+    },
+    {
+      "path": "timing.directions.c2s.chunks[4].byte_start",
+      "kind": "timing",
+      "section": "timing",
+      "left": 2530,
+      "right": 2399
+    },
+    {
+      "path": "timing.directions.c2s.chunks[5]",
+      "kind": "timing",
+      "section": "timing",
+      "left": null,
+      "right": {
+        "byte_end": 2454,
+        "byte_start": 2430,
+        "chunk_index": 8,
+        "event_index": 8,
+        "time_ns": 5455583
+      }
+    },
+    {
+      "path": "timing.directions.c2s.record_chunks",
+      "kind": "timing",
+      "section": "timing",
+      "left": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "right": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "path": "timing.directions.c2s.records_per_chunk",
+      "kind": "timing",
+      "section": "timing",
+      "left": [
+        1,
+        2,
+        1,
+        1,
+        1
+      ],
+      "right": [
+        1,
+        2,
+        1,
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "path": "timing.directions.c2s.whole_records_per_chunk",
+      "kind": "timing",
+      "section": "timing",
+      "left": [
+        1,
+        2,
+        1,
+        1,
+        1
+      ],
+      "right": [
+        1,
+        2,
+        1,
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "path": "timing.directions.s2c.chunk_lengths",
+      "kind": "timing",
+      "section": "timing",
+      "left": [
+        1466,
+        62,
+        165,
+        24
+      ],
+      "right": [
+        1998,
+        62,
+        165,
+        24
+      ]
+    },
+    {
+      "path": "timing.directions.s2c.chunks[0].byte_end",
+      "kind": "timing",
+      "section": "timing",
+      "left": 1466,
+      "right": 1998
+    },
+    {
+      "path": "timing.directions.s2c.chunks[1].byte_end",
+      "kind": "timing",
+      "section": "timing",
+      "left": 1528,
+      "right": 2060
+    },
+    {
+      "path": "timing.directions.s2c.chunks[1].byte_start",
+      "kind": "timing",
+      "section": "timing",
+      "left": 1466,
+      "right": 1998
+    },
+    {
+      "path": "timing.directions.s2c.chunks[1].chunk_index",
+      "kind": "timing",
+      "section": "timing",
+      "left": 5,
+      "right": 4
+    },
+    {
+      "path": "timing.directions.s2c.chunks[1].event_index",
+      "kind": "timing",
+      "section": "timing",
+      "left": 5,
+      "right": 4
+    },
+    {
+      "path": "timing.directions.s2c.chunks[2].byte_end",
+      "kind": "timing",
+      "section": "timing",
+      "left": 1693,
+      "right": 2225
+    },
+    {
+      "path": "timing.directions.s2c.chunks[2].byte_start",
+      "kind": "timing",
+      "section": "timing",
+      "left": 1528,
+      "right": 2060
+    },
+    {
+      "path": "timing.directions.s2c.chunks[3].byte_end",
+      "kind": "timing",
+      "section": "timing",
+      "left": 1717,
+      "right": 2249
+    },
+    {
+      "path": "timing.directions.s2c.chunks[3].byte_start",
+      "kind": "timing",
+      "section": "timing",
+      "left": 1693,
+      "right": 2225
+    },
+    {
+      "path": "timing.directions.s2c.chunks[3].chunk_index",
+      "kind": "timing",
+      "section": "timing",
+      "left": 8,
+      "right": 9
+    },
+    {
+      "path": "timing.directions.s2c.chunks[3].event_index",
+      "kind": "timing",
+      "section": "timing",
+      "left": 10,
+      "right": 11
+    },
+    {
+      "path": "timing.directions.s2c.record_chunks",
+      "kind": "timing",
+      "section": "timing",
+      "left": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "right": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "path": "timing.directions.s2c.records_per_chunk",
+      "kind": "timing",
+      "section": "timing",
+      "left": [
+        5,
+        2,
+        1,
+        1
+      ],
+      "right": [
+        7,
+        2,
+        1,
+        1
+      ]
+    },
+    {
+      "path": "timing.directions.s2c.whole_records_per_chunk",
+      "kind": "timing",
+      "section": "timing",
+      "left": [
+        5,
+        2,
+        1,
+        1
+      ],
+      "right": [
+        7,
+        2,
+        1,
+        1
+      ]
+    },
+    {
+      "path": "timing.events[4].direction",
+      "kind": "timing",
+      "section": "timing",
+      "left": "c2s",
+      "right": "s2c"
+    },
+    {
+      "path": "timing.events[5].direction",
+      "kind": "timing",
+      "section": "timing",
+      "left": "s2c",
+      "right": "c2s"
+    },
+    {
+      "path": "timing.events[8].chunk_index",
+      "kind": "timing",
+      "section": "timing",
+      "left": null,
+      "right": 8
+    },
+    {
+      "path": "timing.events[8].kind",
+      "kind": "timing",
+      "section": "timing",
+      "left": "eof",
+      "right": "data"
+    },
+    {
+      "path": "timing.events[9].kind",
+      "kind": "timing",
+      "section": "timing",
+      "left": "fin",
+      "right": "eof"
+    },
+    {
+      "path": "timing.events[10].chunk_index",
+      "kind": "timing",
+      "section": "timing",
+      "left": 8,
+      "right": null
+    },
+    {
+      "path": "timing.events[10].direction",
+      "kind": "timing",
+      "section": "timing",
+      "left": "s2c",
+      "right": "c2s"
+    },
+    {
+      "path": "timing.events[10].kind",
+      "kind": "timing",
+      "section": "timing",
+      "left": "data",
+      "right": "fin"
+    },
+    {
+      "path": "timing.events[11].chunk_index",
+      "kind": "timing",
+      "section": "timing",
+      "left": null,
+      "right": 9
+    },
+    {
+      "path": "timing.events[11].kind",
+      "kind": "timing",
+      "section": "timing",
+      "left": "eof",
+      "right": "data"
+    },
+    {
+      "path": "timing.events[12].kind",
+      "kind": "timing",
+      "section": "timing",
+      "left": "fin",
+      "right": "eof"
+    },
+    {
+      "path": "timing.events[13]",
+      "kind": "timing",
+      "section": "timing",
+      "left": null,
+      "right": {
+        "direction": "s2c",
+        "kind": "fin",
+        "time_ns": 5597125
+      }
+    },
+    {
+      "path": "timing.traffic_shape.chunk_iat_ns.count",
+      "kind": "timing",
+      "section": "traffic_shape",
+      "left": 8,
+      "right": 9
+    },
+    {
+      "path": "timing.traffic_shape.direction_runs[0].bytes",
+      "kind": "timing",
+      "section": "traffic_shape",
+      "left": 1871,
+      "right": 1751
+    },
+    {
+      "path": "timing.traffic_shape.direction_runs[1].bytes",
+      "kind": "timing",
+      "section": "traffic_shape",
+      "left": 1466,
+      "right": 1998
+    },
+    {
+      "path": "timing.traffic_shape.direction_runs[2].bytes",
+      "kind": "timing",
+      "section": "traffic_shape",
+      "left": 659,
+      "right": 156
+    },
+    {
+      "path": "timing.traffic_shape.direction_runs[2].chunks",
+      "kind": "timing",
+      "section": "traffic_shape",
+      "left": 3,
+      "right": 2
+    },
+    {
+      "path": "timing.traffic_shape.direction_runs[4].bytes",
+      "kind": "timing",
+      "section": "traffic_shape",
+      "left": 31,
+      "right": 523
+    },
+    {
+      "path": "timing.traffic_shape.direction_runs[4].chunks",
+      "kind": "timing",
+      "section": "traffic_shape",
+      "left": 1,
+      "right": 2
+    },
+    {
+      "path": "timing.traffic_shape.direction_runs[5].bytes",
+      "kind": "timing",
+      "section": "traffic_shape",
+      "left": 189,
+      "right": 165
+    },
+    {
+      "path": "timing.traffic_shape.direction_runs[5].chunks",
+      "kind": "timing",
+      "section": "traffic_shape",
+      "left": 2,
+      "right": 1
+    },
+    {
+      "path": "timing.traffic_shape.direction_runs[6]",
+      "kind": "timing",
+      "section": "traffic_shape",
+      "left": null,
+      "right": {
+        "bytes": 24,
+        "chunks": 1,
+        "direction": "c2s"
+      }
+    },
+    {
+      "path": "timing.traffic_shape.direction_runs[7]",
+      "kind": "timing",
+      "section": "traffic_shape",
+      "left": null,
+      "right": {
+        "bytes": 24,
+        "chunks": 1,
+        "direction": "s2c"
+      }
+    },
+    {
+      "path": "timing.traffic_shape.directions.c2s.chunk_iat_ns.count",
+      "kind": "timing",
+      "section": "traffic_shape",
+      "left": 4,
+      "right": 5
+    },
+    {
+      "path": "timing.traffic_shape.directions.c2s.chunk_lengths.count",
+      "kind": "timing",
+      "section": "traffic_shape",
+      "left": 5,
+      "right": 6
+    },
+    {
+      "path": "timing.traffic_shape.directions.c2s.chunk_lengths.max",
+      "kind": "timing",
+      "section": "traffic_shape",
+      "left": 1871,
+      "right": 1751
+    },
+    {
+      "path": "timing.traffic_shape.directions.c2s.chunk_lengths.mean",
+      "kind": "timing",
+      "section": "traffic_shape",
+      "left": 512.2,
+      "right": 409
+    },
+    {
+      "path": "timing.traffic_shape.directions.c2s.chunk_lengths.min",
+      "kind": "timing",
+      "section": "traffic_shape",
+      "left": 31,
+      "right": 24
+    },
+    {
+      "path": "timing.traffic_shape.directions.c2s.chunk_lengths.p50",
+      "kind": "timing",
+      "section": "traffic_shape",
+      "left": 98,
+      "right": 78
+    },
+    {
+      "path": "timing.traffic_shape.directions.c2s.chunk_lengths.p90",
+      "kind": "timing",
+      "section": "traffic_shape",
+      "left": 1321.4,
+      "right": 1121.5000000000002
+    },
+    {
+      "path": "timing.traffic_shape.directions.c2s.record_iat_ns.count",
+      "kind": "timing",
+      "section": "traffic_shape",
+      "left": 5,
+      "right": 6
+    },
+    {
+      "path": "timing.traffic_shape.directions.s2c.chunk_lengths.max",
+      "kind": "timing",
+      "section": "traffic_shape",
+      "left": 1466,
+      "right": 1998
+    },
+    {
+      "path": "timing.traffic_shape.directions.s2c.chunk_lengths.mean",
+      "kind": "timing",
+      "section": "traffic_shape",
+      "left": 429.25,
+      "right": 562.25
+    },
+    {
+      "path": "timing.traffic_shape.directions.s2c.chunk_lengths.p90",
+      "kind": "timing",
+      "section": "traffic_shape",
+      "left": 1075.7,
+      "right": 1448.1000000000001
+    },
+    {
+      "path": "timing.traffic_shape.directions.s2c.record_iat_ns.count",
+      "kind": "timing",
+      "section": "traffic_shape",
+      "left": 8,
+      "right": 10
+    },
+    {
+      "path": "timing.traffic_shape.initial_burst.bytes",
+      "kind": "timing",
+      "section": "traffic_shape",
+      "left": 1871,
+      "right": 1751
+    },
+    {
+      "path": "timing.traffic_shape.record_iat_ns.count",
+      "kind": "timing",
+      "section": "traffic_shape",
+      "left": 14,
+      "right": 17
+    },
+    {
+      "path": "tls.c2s.encrypted_record_curve.encrypted_record_lengths",
+      "kind": "timing",
+      "section": "traffic_shape",
+      "left": [
+        53,
+        93,
+        492,
+        26
+      ],
+      "right": [
+        53,
+        87,
+        487,
+        26,
+        19
+      ]
+    },
+    {
+      "path": "tls.c2s.encrypted_record_curve.first_n",
+      "kind": "timing",
+      "section": "traffic_shape",
+      "left": 4,
+      "right": 5
+    },
+    {
+      "path": "tls.c2s.encrypted_record_curve.initial_decreases",
+      "kind": "timing",
+      "section": "traffic_shape",
+      "left": 1,
+      "right": 2
+    },
+    {
+      "path": "tls.c2s.encrypted_record_curve.length_distribution.count",
+      "kind": "timing",
+      "section": "traffic_shape",
+      "left": 4,
+      "right": 5
+    },
+    {
+      "path": "tls.c2s.encrypted_record_curve.length_distribution.max",
+      "kind": "timing",
+      "section": "traffic_shape",
+      "left": 492,
+      "right": 487
+    },
+    {
+      "path": "tls.c2s.encrypted_record_curve.length_distribution.mean",
+      "kind": "timing",
+      "section": "traffic_shape",
+      "left": 166,
+      "right": 134.4
+    },
+    {
+      "path": "tls.c2s.encrypted_record_curve.length_distribution.min",
+      "kind": "timing",
+      "section": "traffic_shape",
+      "left": 26,
+      "right": 19
+    },
+    {
+      "path": "tls.c2s.encrypted_record_curve.length_distribution.p50",
+      "kind": "timing",
+      "section": "traffic_shape",
+      "left": 73,
+      "right": 53
+    },
+    {
+      "path": "tls.c2s.encrypted_record_curve.length_distribution.p90",
+      "kind": "timing",
+      "section": "traffic_shape",
+      "left": 372.3,
+      "right": 327.00000000000006
+    },
+    {
+      "path": "tls.c2s.handshakes[0].end_offset",
+      "kind": "deterministic",
+      "section": "tls",
+      "left": 1871,
+      "right": 1751
+    },
+    {
+      "path": "tls.c2s.handshakes[0].hello.extensions[1].id",
+      "kind": "deterministic",
+      "section": "tls",
+      "left": 65281,
+      "right": 27
+    },
+    {
+      "path": "tls.c2s.handshakes[0].hello.extensions[1].length",
+      "kind": "deterministic",
+      "section": "tls",
+      "left": 1,
+      "right": 3
+    },
+    {
+      "path": "tls.c2s.handshakes[0].hello.extensions[1].name",
+      "kind": "deterministic",
+      "section": "tls",
+      "left": "renegotiation_info",
+      "right": "compress_certificate"
+    },
+    {
+      "path": "tls.c2s.handshakes[0].hello.extensions[2].id",
+      "kind": "deterministic",
+      "section": "tls",
+      "left": 17613,
+      "right": 16
+    },
+    {
+      "path": "tls.c2s.handshakes[0].hello.extensions[2].length",
+      "kind": "deterministic",
+      "section": "tls",
+      "left": 5,
+      "right": 14
+    },
+    {
+      "path": "tls.c2s.handshakes[0].hello.extensions[2].name",
+      "kind": "deterministic",
+      "section": "tls",
+      "left": "application_settings",
+      "right": "alpn"
+    },
+    {
+      "path": "tls.c2s.handshakes[0].hello.extensions[3].id",
+      "kind": "deterministic",
+      "section": "tls",
+      "left": 45,
+      "right": 65281
+    },
+    {
+      "path": "tls.c2s.handshakes[0].hello.extensions[3].length",
+      "kind": "deterministic",
+      "section": "tls",
+      "left": 2,
+      "right": 1
+    },
+    {
+      "path": "tls.c2s.handshakes[0].hello.extensions[3].name",
+      "kind": "deterministic",
+      "section": "tls",
+      "left": "psk_key_exchange_modes",
+      "right": "renegotiation_info"
+    },
+    {
+      "path": "tls.c2s.handshakes[0].hello.extensions[4].id",
+      "kind": "deterministic",
+      "section": "tls",
+      "left": 18,
+      "right": 17613
+    },
+    {
+      "path": "tls.c2s.handshakes[0].hello.extensions[4].length",
+      "kind": "deterministic",
+      "section": "tls",
+      "left": 0,
+      "right": 5
+    },
+    {
+      "path": "tls.c2s.handshakes[0].hello.extensions[4].name",
+      "kind": "deterministic",
+      "section": "tls",
+      "left": "signed_certificate_timestamp",
+      "right": "application_settings"
+    },
+    {
+      "path": "tls.c2s.handshakes[0].hello.extensions[5].id",
+      "kind": "deterministic",
+      "section": "tls",
+      "left": 0,
+      "right": 5
+    },
+    {
+      "path": "tls.c2s.handshakes[0].hello.extensions[5].length",
+      "kind": "deterministic",
+      "section": "tls",
+      "left": 14,
+      "right": 5
+    },
+    {
+      "path": "tls.c2s.handshakes[0].hello.extensions[5].name",
+      "kind": "deterministic",
+      "section": "tls",
+      "left": "server_name",
+      "right": "status_request"
+    },
+    {
+      "path": "tls.c2s.handshakes[0].hello.extensions[6].id",
+      "kind": "deterministic",
+      "section": "tls",
+      "left": 35,
+      "right": 51
+    },
+    {
+      "path": "tls.c2s.handshakes[0].hello.extensions[6].length",
+      "kind": "deterministic",
+      "section": "tls",
+      "left": 0,
+      "right": 1263
+    },
+    {
+      "path": "tls.c2s.handshakes[0].hello.extensions[6].name",
+      "kind": "deterministic",
+      "section": "tls",
+      "left": "session_ticket",
+      "right": "key_share"
+    },
+    {
+      "path": "tls.c2s.handshakes[0].hello.extensions[7].id",
+      "kind": "deterministic",
+      "section": "tls",
+      "left": 43,
+      "right": 10
+    },
+    {
+      "path": "tls.c2s.handshakes[0].hello.extensions[7].length",
+      "kind": "deterministic",
+      "section": "tls",
+      "left": 7,
+      "right": 12
+    },
+    {
+      "path": "tls.c2s.handshakes[0].hello.extensions[7].name",
+      "kind": "deterministic",
+      "section": "tls",
+      "left": "supported_versions",
+      "right": "supported_groups"
+    },
+    {
+      "path": "tls.c2s.handshakes[0].hello.extensions[8].id",
+      "kind": "deterministic",
+      "section": "tls",
+      "left": 65037,
+      "right": 0
+    },
+    {
+      "path": "tls.c2s.handshakes[0].hello.extensions[8].length",
+      "kind": "deterministic",
+      "section": "tls",
+      "left": 186,
+      "right": 14
+    },
+    {
+      "path": "tls.c2s.handshakes[0].hello.extensions[8].name",
+      "kind": "deterministic",
+      "section": "tls",
+      "left": "encrypted_client_hello",
+      "right": "server_name"
+    },
+    {
+      "path": "tls.c2s.handshakes[0].hello.extensions[9].id",
+      "kind": "deterministic",
+      "section": "tls",
+      "left": 27,
+      "right": 43
+    },
+    {
+      "path": "tls.c2s.handshakes[0].hello.extensions[9].length",
+      "kind": "deterministic",
+      "section": "tls",
+      "left": 3,
+      "right": 7
+    },
+    {
+      "path": "tls.c2s.handshakes[0].hello.extensions[9].name",
+      "kind": "deterministic",
+      "section": "tls",
+      "left": "compress_certificate",
+      "right": "supported_versions"
+    },
+    {
+      "path": "tls.c2s.handshakes[0].hello.extensions[10].id",
+      "kind": "deterministic",
+      "section": "tls",
+      "left": 10,
+      "right": 13
+    },
+    {
+      "path": "tls.c2s.handshakes[0].hello.extensions[10].length",
+      "kind": "deterministic",
+      "section": "tls",
+      "left": 12,
+      "right": 18
+    },
+    {
+      "path": "tls.c2s.handshakes[0].hello.extensions[10].name",
+      "kind": "deterministic",
+      "section": "tls",
+      "left": "supported_groups",
+      "right": "signature_algorithms"
+    },
+    {
+      "path": "tls.c2s.handshakes[0].hello.extensions[11].id",
+      "kind": "deterministic",
+      "section": "tls",
+      "left": 5,
+      "right": 45
+    },
+    {
+      "path": "tls.c2s.handshakes[0].hello.extensions[11].length",
+      "kind": "deterministic",
+      "section": "tls",
+      "left": 5,
+      "right": 2
+    },
+    {
+      "path": "tls.c2s.handshakes[0].hello.extensions[11].name",
+      "kind": "deterministic",
+      "section": "tls",
+      "left": "status_request",
+      "right": "psk_key_exchange_modes"
+    },
+    {
+      "path": "tls.c2s.handshakes[0].hello.extensions[13].id",
+      "kind": "deterministic",
+      "section": "tls",
+      "left": 16,
+      "right": 23
+    },
+    {
+      "path": "tls.c2s.handshakes[0].hello.extensions[13].length",
+      "kind": "deterministic",
+      "section": "tls",
+      "left": 14,
+      "right": 0
+    },
+    {
+      "path": "tls.c2s.handshakes[0].hello.extensions[13].name",
+      "kind": "deterministic",
+      "section": "tls",
+      "left": "alpn",
+      "right": "extended_master_secret"
+    },
+    {
+      "path": "tls.c2s.handshakes[0].hello.extensions[14].id",
+      "kind": "deterministic",
+      "section": "tls",
+      "left": 23,
+      "right": 65037
+    },
+    {
+      "path": "tls.c2s.handshakes[0].hello.extensions[14].length",
+      "kind": "deterministic",
+      "section": "tls",
+      "left": 0,
+      "right": 218
+    },
+    {
+      "path": "tls.c2s.handshakes[0].hello.extensions[14].name",
+      "kind": "deterministic",
+      "section": "tls",
+      "left": "extended_master_secret",
+      "right": "encrypted_client_hello"
+    },
+    {
+      "path": "tls.c2s.handshakes[0].hello.extensions[15].id",
+      "kind": "deterministic",
+      "section": "tls",
+      "left": 51,
+      "right": 18
+    },
+    {
+      "path": "tls.c2s.handshakes[0].hello.extensions[15].length",
+      "kind": "deterministic",
+      "section": "tls",
+      "left": 1263,
+      "right": 0
+    },
+    {
+      "path": "tls.c2s.handshakes[0].hello.extensions[15].name",
+      "kind": "deterministic",
+      "section": "tls",
+      "left": "key_share",
+      "right": "signed_certificate_timestamp"
+    },
+    {
+      "path": "tls.c2s.handshakes[0].hello.extensions[16].id",
+      "kind": "deterministic",
+      "section": "tls",
+      "left": 13,
+      "right": 35
+    },
+    {
+      "path": "tls.c2s.handshakes[0].hello.extensions[16].length",
+      "kind": "deterministic",
+      "section": "tls",
+      "left": 18,
+      "right": 0
+    },
+    {
+      "path": "tls.c2s.handshakes[0].hello.extensions[16].name",
+      "kind": "deterministic",
+      "section": "tls",
+      "left": "signature_algorithms",
+      "right": "session_ticket"
+    },
+    {
+      "path": "tls.c2s.handshakes[0].hello.extensions[18]",
+      "kind": "deterministic",
+      "section": "tls",
+      "left": {
+        "id": 41,
+        "length": 148,
+        "name": "pre_shared_key"
+      },
+      "right": null
+    },
+    {
+      "path": "tls.c2s.handshakes[0].hello.psk",
+      "kind": "deterministic",
+      "section": "tls",
+      "left": {
+        "binder_count": 1,
+        "binder_lengths": [
+          32
+        ],
+        "identity_count": 1,
+        "identity_lengths": [
+          105
+        ],
+        "is_last_extension": true
+      },
+      "right": null
+    },
+    {
+      "path": "tls.c2s.handshakes[0].length",
+      "kind": "deterministic",
+      "section": "tls",
+      "left": 1862,
+      "right": 1742
+    },
+    {
+      "path": "tls.c2s.outer_versions.771",
+      "kind": "deterministic",
+      "section": "tls",
+      "left": 5,
+      "right": 6
+    },
+    {
+      "path": "tls.c2s.records[0].end_offset",
+      "kind": "deterministic",
+      "section": "tls",
+      "left": 1871,
+      "right": 1751
+    },
+    {
+      "path": "tls.c2s.records[0].length",
+      "kind": "deterministic",
+      "section": "tls",
+      "left": 1866,
+      "right": 1746
+    },
+    {
+      "path": "tls.c2s.records[1].end_offset",
+      "kind": "deterministic",
+      "section": "tls",
+      "left": 1877,
+      "right": 1757
+    },
+    {
+      "path": "tls.c2s.records[1].start_offset",
+      "kind": "deterministic",
+      "section": "tls",
+      "left": 1871,
+      "right": 1751
+    },
+    {
+      "path": "tls.c2s.records[2].end_offset",
+      "kind": "deterministic",
+      "section": "tls",
+      "left": 1935,
+      "right": 1815
+    },
+    {
+      "path": "tls.c2s.records[2].start_offset",
+      "kind": "deterministic",
+      "section": "tls",
+      "left": 1877,
+      "right": 1757
+    },
+    {
+      "path": "tls.c2s.records[3].end_offset",
+      "kind": "deterministic",
+      "section": "tls",
+      "left": 2033,
+      "right": 1907
+    },
+    {
+      "path": "tls.c2s.records[3].length",
+      "kind": "deterministic",
+      "section": "tls",
+      "left": 93,
+      "right": 87
+    },
+    {
+      "path": "tls.c2s.records[3].start_offset",
+      "kind": "deterministic",
+      "section": "tls",
+      "left": 1935,
+      "right": 1815
+    },
+    {
+      "path": "tls.c2s.records[4].end_offset",
+      "kind": "deterministic",
+      "section": "tls",
+      "left": 2530,
+      "right": 2399
+    },
+    {
+      "path": "tls.c2s.records[4].length",
+      "kind": "deterministic",
+      "section": "tls",
+      "left": 492,
+      "right": 487
+    },
+    {
+      "path": "tls.c2s.records[4].start_offset",
+      "kind": "deterministic",
+      "section": "tls",
+      "left": 2033,
+      "right": 1907
+    },
+    {
+      "path": "tls.c2s.records[5].end_offset",
+      "kind": "deterministic",
+      "section": "tls",
+      "left": 2561,
+      "right": 2430
+    },
+    {
+      "path": "tls.c2s.records[5].start_offset",
+      "kind": "deterministic",
+      "section": "tls",
+      "left": 2530,
+      "right": 2399
+    },
+    {
+      "path": "tls.c2s.records[6]",
+      "kind": "deterministic",
+      "section": "tls",
+      "left": null,
+      "right": {
+        "end_offset": 2454,
+        "length": 19,
+        "start_offset": 2430,
+        "type": "application_data",
+        "version": 771
+      }
+    },
+    {
+      "path": "tls.ja3.md5",
+      "kind": "deterministic",
+      "section": "fingerprints",
+      "left": "cef1c927734969d79700e59744cb347c",
+      "right": "4614123e492e67df6dfbb5005528376a"
+    },
+    {
+      "path": "tls.ja3.string",
+      "kind": "deterministic",
+      "section": "fingerprints",
+      "left": "771,4865-4866-4867-49195-49199-49196-49200-52393-52392-49171-49172-156-157-47-53,65281-17613-45-18-0-35-43-65037-27-10-5-11-16-23-51-13-41,4588-29-23-24,0",
+      "right": "771,4865-4866-4867-49195-49199-49196-49200-52393-52392-49171-49172-156-157-47-53,27-16-65281-17613-5-51-10-0-43-13-45-11-23-65037-18-35,4588-29-23-24,0"
+    },
+    {
+      "path": "tls.ja4",
+      "kind": "deterministic",
+      "section": "fingerprints",
+      "left": "t13d1517h2_8daaf6152771_b6f405a00624",
+      "right": "t13d1516h2_8daaf6152771_d8a2da3f94cd"
+    },
+    {
+      "path": "tls.ja4s",
+      "kind": "deterministic",
+      "section": "fingerprints",
+      "left": "t130300_1301_0ee26285a86f",
+      "right": "t130200_1301_a56c5b993250"
+    },
+    {
+      "path": "tls.resumed",
+      "kind": "deterministic",
+      "section": "tls",
+      "left": true,
+      "right": false
+    },
+    {
+      "path": "tls.s2c.encrypted_record_curve.dynamic_sizing_observed",
+      "kind": "timing",
+      "section": "traffic_shape",
+      "left": true,
+      "right": false
+    },
+    {
+      "path": "tls.s2c.encrypted_record_curve.encrypted_record_lengths",
+      "kind": "timing",
+      "section": "traffic_shape",
+      "left": [
+        32,
+        53,
+        139,
+        26,
+        26,
+        160,
+        19
+      ],
+      "right": [
+        36,
+        429,
+        95,
+        53,
+        139,
+        26,
+        26,
+        160,
+        19
+      ]
+    },
+    {
+      "path": "tls.s2c.encrypted_record_curve.first_n",
+      "kind": "timing",
+      "section": "traffic_shape",
+      "left": 7,
+      "right": 9
+    },
+    {
+      "path": "tls.s2c.encrypted_record_curve.initial_decreases",
+      "kind": "timing",
+      "section": "traffic_shape",
+      "left": 2,
+      "right": 4
+    },
+    {
+      "path": "tls.s2c.encrypted_record_curve.length_distribution.count",
+      "kind": "timing",
+      "section": "traffic_shape",
+      "left": 7,
+      "right": 9
+    },
+    {
+      "path": "tls.s2c.encrypted_record_curve.length_distribution.max",
+      "kind": "timing",
+      "section": "traffic_shape",
+      "left": 160,
+      "right": 429
+    },
+    {
+      "path": "tls.s2c.encrypted_record_curve.length_distribution.mean",
+      "kind": "timing",
+      "section": "traffic_shape",
+      "left": 65,
+      "right": 109.22222222222223
+    },
+    {
+      "path": "tls.s2c.encrypted_record_curve.length_distribution.p50",
+      "kind": "timing",
+      "section": "traffic_shape",
+      "left": 32,
+      "right": 53
+    },
+    {
+      "path": "tls.s2c.encrypted_record_curve.length_distribution.p90",
+      "kind": "timing",
+      "section": "traffic_shape",
+      "left": 147.4,
+      "right": 213.80000000000004
+    },
+    {
+      "path": "tls.s2c.encrypted_record_curve.longest_initial_ramp",
+      "kind": "timing",
+      "section": "traffic_shape",
+      "left": 3,
+      "right": 2
+    },
+    {
+      "path": "tls.s2c.handshakes[0].end_offset",
+      "kind": "deterministic",
+      "section": "tls",
+      "left": 1221,
+      "right": 1215
+    },
+    {
+      "path": "tls.s2c.handshakes[0].hello.extensions[2]",
+      "kind": "deterministic",
+      "section": "tls",
+      "left": {
+        "id": 41,
+        "length": 2,
+        "name": "pre_shared_key"
+      },
+      "right": null
+    },
+    {
+      "path": "tls.s2c.handshakes[0].hello.psk",
+      "kind": "deterministic",
+      "section": "tls",
+      "left": {
+        "is_last_extension": true,
+        "selected_identity": 0
+      },
+      "right": null
+    },
+    {
+      "path": "tls.s2c.handshakes[0].hello.resumed",
+      "kind": "deterministic",
+      "section": "tls",
+      "left": true,
+      "right": null
+    },
+    {
+      "path": "tls.s2c.handshakes[0].length",
+      "kind": "deterministic",
+      "section": "tls",
+      "left": 1212,
+      "right": 1206
+    },
+    {
+      "path": "tls.s2c.outer_versions.771",
+      "kind": "deterministic",
+      "section": "tls",
+      "left": 9,
+      "right": 11
+    },
+    {
+      "path": "tls.s2c.records[0].end_offset",
+      "kind": "deterministic",
+      "section": "tls",
+      "left": 1221,
+      "right": 1215
+    },
+    {
+      "path": "tls.s2c.records[0].length",
+      "kind": "deterministic",
+      "section": "tls",
+      "left": 1216,
+      "right": 1210
+    },
+    {
+      "path": "tls.s2c.records[1].end_offset",
+      "kind": "deterministic",
+      "section": "tls",
+      "left": 1227,
+      "right": 1221
+    },
+    {
+      "path": "tls.s2c.records[1].start_offset",
+      "kind": "deterministic",
+      "section": "tls",
+      "left": 1221,
+      "right": 1215
+    },
+    {
+      "path": "tls.s2c.records[2].end_offset",
+      "kind": "deterministic",
+      "section": "tls",
+      "left": 1264,
+      "right": 1262
+    },
+    {
+      "path": "tls.s2c.records[2].length",
+      "kind": "deterministic",
+      "section": "tls",
+      "left": 32,
+      "right": 36
+    },
+    {
+      "path": "tls.s2c.records[2].start_offset",
+      "kind": "deterministic",
+      "section": "tls",
+      "left": 1227,
+      "right": 1221
+    },
+    {
+      "path": "tls.s2c.records[3].end_offset",
+      "kind": "deterministic",
+      "section": "tls",
+      "left": 1322,
+      "right": 1696
+    },
+    {
+      "path": "tls.s2c.records[3].length",
+      "kind": "deterministic",
+      "section": "tls",
+      "left": 53,
+      "right": 429
+    },
+    {
+      "path": "tls.s2c.records[3].start_offset",
+      "kind": "deterministic",
+      "section": "tls",
+      "left": 1264,
+      "right": 1262
+    },
+    {
+      "path": "tls.s2c.records[4].end_offset",
+      "kind": "deterministic",
+      "section": "tls",
+      "left": 1466,
+      "right": 1796
+    },
+    {
+      "path": "tls.s2c.records[4].length",
+      "kind": "deterministic",
+      "section": "tls",
+      "left": 139,
+      "right": 95
+    },
+    {
+      "path": "tls.s2c.records[4].start_offset",
+      "kind": "deterministic",
+      "section": "tls",
+      "left": 1322,
+      "right": 1696
+    },
+    {
+      "path": "tls.s2c.records[5].end_offset",
+      "kind": "deterministic",
+      "section": "tls",
+      "left": 1497,
+      "right": 1854
+    },
+    {
+      "path": "tls.s2c.records[5].length",
+      "kind": "deterministic",
+      "section": "tls",
+      "left": 26,
+      "right": 53
+    },
+    {
+      "path": "tls.s2c.records[5].start_offset",
+      "kind": "deterministic",
+      "section": "tls",
+      "left": 1466,
+      "right": 1796
+    },
+    {
+      "path": "tls.s2c.records[6].end_offset",
+      "kind": "deterministic",
+      "section": "tls",
+      "left": 1528,
+      "right": 1998
+    },
+    {
+      "path": "tls.s2c.records[6].length",
+      "kind": "deterministic",
+      "section": "tls",
+      "left": 26,
+      "right": 139
+    },
+    {
+      "path": "tls.s2c.records[6].start_offset",
+      "kind": "deterministic",
+      "section": "tls",
+      "left": 1497,
+      "right": 1854
+    },
+    {
+      "path": "tls.s2c.records[7].end_offset",
+      "kind": "deterministic",
+      "section": "tls",
+      "left": 1693,
+      "right": 2029
+    },
+    {
+      "path": "tls.s2c.records[7].length",
+      "kind": "deterministic",
+      "section": "tls",
+      "left": 160,
+      "right": 26
+    },
+    {
+      "path": "tls.s2c.records[7].start_offset",
+      "kind": "deterministic",
+      "section": "tls",
+      "left": 1528,
+      "right": 1998
+    },
+    {
+      "path": "tls.s2c.records[8].end_offset",
+      "kind": "deterministic",
+      "section": "tls",
+      "left": 1717,
+      "right": 2060
+    },
+    {
+      "path": "tls.s2c.records[8].length",
+      "kind": "deterministic",
+      "section": "tls",
+      "left": 19,
+      "right": 26
+    },
+    {
+      "path": "tls.s2c.records[8].start_offset",
+      "kind": "deterministic",
+      "section": "tls",
+      "left": 1693,
+      "right": 2029
+    },
+    {
+      "path": "tls.s2c.records[9]",
+      "kind": "deterministic",
+      "section": "tls",
+      "left": null,
+      "right": {
+        "end_offset": 2225,
+        "length": 160,
+        "start_offset": 2060,
+        "type": "application_data",
+        "version": 771
+      }
+    },
+    {
+      "path": "tls.s2c.records[10]",
+      "kind": "deterministic",
+      "section": "tls",
+      "left": null,
+      "right": {
+        "end_offset": 2249,
+        "length": 19,
+        "start_offset": 2225,
+        "type": "application_data",
+        "version": 771
+      }
+    },
+    {
+      "path": "tls.selected_identity",
+      "kind": "deterministic",
+      "section": "tls",
+      "left": 0,
+      "right": null
+    }
+  ],
+  "sections": [
+    {
+      "id": "fingerprints",
+      "title": "TLS 与 QUIC 指纹",
+      "difference_count": 4
+    },
+    {
+      "id": "tls",
+      "title": "TLS 明文握手与 Record 外层",
+      "difference_count": 100
+    },
+    {
+      "id": "timing",
+      "title": "读块分片、握手里程碑与关闭时间线",
+      "difference_count": 43
+    },
+    {
+      "id": "traffic_shape",
+      "title": "流量形态与到达间隔",
+      "difference_count": 44
+    },
+    {
+      "id": "quic_http3",
+      "title": "QUIC Initial 与传输参数",
+      "difference_count": 0
+    }
+  ],
+  "structured_timing": true,
+  "timing_tolerance_ms": 5,
+  "probe_timing": false
+}

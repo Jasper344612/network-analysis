@@ -1,0 +1,68 @@
+{
+  "mode": "shallow",
+  "left": {
+    "probe_count": 0,
+    "ack_pairs": 0,
+    "decryption_status": "full",
+    "ja3": {
+      "string": "771,4865-4866-4867-49195-49199-49196-49200-52393-52392-49171-49172-156-157-47-53,45-35-23-11-16-10-18-5-65281-43-51-27-17613-65037-0-13,4588-29-23-24,0",
+      "md5": "733ab3e487cde485502abee0dbc98218"
+    },
+    "ja4": "t13d1516h2_8daaf6152771_d8a2da3f94cd",
+    "ja4s": "t130200_1301_a56c5b993250",
+    "akamai_fingerprint": "1:65536;2:0;4:6291456;6:262144|15663105|0|m,a,s,p"
+  },
+  "right": {
+    "probe_count": 0,
+    "ack_pairs": 0,
+    "decryption_status": "full",
+    "ja3": {
+      "string": "771,4865-4866-4867-49195-49199-49196-49200-52393-52392-49171-49172-156-157-47-53,65037-17613-51-16-43-65281-11-45-5-0-13-23-10-18-27-35,4588-29-23-24,0",
+      "md5": "38200f90d40141b427328c51233ff66e"
+    },
+    "ja4": "t13d1516h2_8daaf6152771_d8a2da3f94cd",
+    "ja4s": "t130200_1301_a56c5b993250",
+    "akamai_fingerprint": "1:65536;2:0;4:6291456;6:262144|15663105|0|m,a,s,p"
+  },
+  "differences": [
+    {
+      "path": "tls.ja3.md5",
+      "kind": "deterministic",
+      "section": "fingerprints",
+      "left": "733ab3e487cde485502abee0dbc98218",
+      "right": "38200f90d40141b427328c51233ff66e"
+    },
+    {
+      "path": "tls.ja3.string",
+      "kind": "deterministic",
+      "section": "fingerprints",
+      "left": "771,4865-4866-4867-49195-49199-49196-49200-52393-52392-49171-49172-156-157-47-53,45-35-23-11-16-10-18-5-65281-43-51-27-17613-65037-0-13,4588-29-23-24,0",
+      "right": "771,4865-4866-4867-49195-49199-49196-49200-52393-52392-49171-49172-156-157-47-53,65037-17613-51-16-43-65281-11-45-5-0-13-23-10-18-27-35,4588-29-23-24,0"
+    }
+  ],
+  "sections": [
+    {
+      "id": "fingerprints",
+      "title": "TLS、HTTP/2 与 QUIC 指纹",
+      "difference_count": 2
+    },
+    {
+      "id": "tls",
+      "title": "TLS 协商与解密可见性",
+      "difference_count": 0
+    },
+    {
+      "id": "quic_http3",
+      "title": "QUIC Initial 与传输参数",
+      "difference_count": 0
+    },
+    {
+      "id": "probes",
+      "title": "探针响应",
+      "difference_count": 0
+    }
+  ],
+  "structured_timing": false,
+  "timing_tolerance_ms": 5,
+  "probe_timing": false
+}

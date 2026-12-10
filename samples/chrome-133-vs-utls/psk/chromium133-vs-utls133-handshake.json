@@ -1,0 +1,656 @@
+{
+  "mode": "handshake",
+  "left": {
+    "probe_count": 0,
+    "ack_pairs": 0,
+    "ja3": {
+      "string": "771,4865-4866-4867-49195-49199-49196-49200-52393-52392-49171-49172-156-157-47-53,65281-17613-45-18-0-35-43-65037-27-10-5-11-16-23-51-13-41,4588-29-23-24,0",
+      "md5": "cef1c927734969d79700e59744cb347c"
+    },
+    "ja4": "t13d1517h2_8daaf6152771_b6f405a00624",
+    "ja4s": "t130300_1301_0ee26285a86f"
+  },
+  "right": {
+    "probe_count": 0,
+    "ack_pairs": 0,
+    "ja3": {
+      "string": "771,4865-4866-4867-49195-49199-49196-49200-52393-52392-49171-49172-156-157-47-53,27-16-65281-17613-5-51-10-0-43-13-45-11-23-65037-18-35,4588-29-23-24,0",
+      "md5": "4614123e492e67df6dfbb5005528376a"
+    },
+    "ja4": "t13d1516h2_8daaf6152771_d8a2da3f94cd",
+    "ja4s": "t130200_1301_a56c5b993250"
+  },
+  "differences": [
+    {
+      "path": "timing.directions.s2c.tickets[0].handshake_index",
+      "kind": "timing",
+      "section": "timing",
+      "left": 3,
+      "right": 5
+    },
+    {
+      "path": "tls.c2s.handshakes[0].end_offset",
+      "kind": "deterministic",
+      "section": "tls",
+      "left": 1871,
+      "right": 1751
+    },
+    {
+      "path": "tls.c2s.handshakes[0].hello.extensions[1].id",
+      "kind": "deterministic",
+      "section": "tls",
+      "left": 65281,
+      "right": 27
+    },
+    {
+      "path": "tls.c2s.handshakes[0].hello.extensions[1].length",
+      "kind": "deterministic",
+      "section": "tls",
+      "left": 1,
+      "right": 3
+    },
+    {
+      "path": "tls.c2s.handshakes[0].hello.extensions[1].name",
+      "kind": "deterministic",
+      "section": "tls",
+      "left": "renegotiation_info",
+      "right": "compress_certificate"
+    },
+    {
+      "path": "tls.c2s.handshakes[0].hello.extensions[2].id",
+      "kind": "deterministic",
+      "section": "tls",
+      "left": 17613,
+      "right": 16
+    },
+    {
+      "path": "tls.c2s.handshakes[0].hello.extensions[2].length",
+      "kind": "deterministic",
+      "section": "tls",
+      "left": 5,
+      "right": 14
+    },
+    {
+      "path": "tls.c2s.handshakes[0].hello.extensions[2].name",
+      "kind": "deterministic",
+      "section": "tls",
+      "left": "application_settings",
+      "right": "alpn"
+    },
+    {
+      "path": "tls.c2s.handshakes[0].hello.extensions[3].id",
+      "kind": "deterministic",
+      "section": "tls",
+      "left": 45,
+      "right": 65281
+    },
+    {
+      "path": "tls.c2s.handshakes[0].hello.extensions[3].length",
+      "kind": "deterministic",
+      "section": "tls",
+      "left": 2,
+      "right": 1
+    },
+    {
+      "path": "tls.c2s.handshakes[0].hello.extensions[3].name",
+      "kind": "deterministic",
+      "section": "tls",
+      "left": "psk_key_exchange_modes",
+      "right": "renegotiation_info"
+    },
+    {
+      "path": "tls.c2s.handshakes[0].hello.extensions[4].id",
+      "kind": "deterministic",
+      "section": "tls",
+      "left": 18,
+      "right": 17613
+    },
+    {
+      "path": "tls.c2s.handshakes[0].hello.extensions[4].length",
+      "kind": "deterministic",
+      "section": "tls",
+      "left": 0,
+      "right": 5
+    },
+    {
+      "path": "tls.c2s.handshakes[0].hello.extensions[4].name",
+      "kind": "deterministic",
+      "section": "tls",
+      "left": "signed_certificate_timestamp",
+      "right": "application_settings"
+    },
+    {
+      "path": "tls.c2s.handshakes[0].hello.extensions[5].id",
+      "kind": "deterministic",
+      "section": "tls",
+      "left": 0,
+      "right": 5
+    },
+    {
+      "path": "tls.c2s.handshakes[0].hello.extensions[5].length",
+      "kind": "deterministic",
+      "section": "tls",
+      "left": 14,
+      "right": 5
+    },
+    {
+      "path": "tls.c2s.handshakes[0].hello.extensions[5].name",
+      "kind": "deterministic",
+      "section": "tls",
+      "left": "server_name",
+      "right": "status_request"
+    },
+    {
+      "path": "tls.c2s.handshakes[0].hello.extensions[6].id",
+      "kind": "deterministic",
+      "section": "tls",
+      "left": 35,
+      "right": 51
+    },
+    {
+      "path": "tls.c2s.handshakes[0].hello.extensions[6].length",
+      "kind": "deterministic",
+      "section": "tls",
+      "left": 0,
+      "right": 1263
+    },
+    {
+      "path": "tls.c2s.handshakes[0].hello.extensions[6].name",
+      "kind": "deterministic",
+      "section": "tls",
+      "left": "session_ticket",
+      "right": "key_share"
+    },
+    {
+      "path": "tls.c2s.handshakes[0].hello.extensions[7].id",
+      "kind": "deterministic",
+      "section": "tls",
+      "left": 43,
+      "right": 10
+    },
+    {
+      "path": "tls.c2s.handshakes[0].hello.extensions[7].length",
+      "kind": "deterministic",
+      "section": "tls",
+      "left": 7,
+      "right": 12
+    },
+    {
+      "path": "tls.c2s.handshakes[0].hello.extensions[7].name",
+      "kind": "deterministic",
+      "section": "tls",
+      "left": "supported_versions",
+      "right": "supported_groups"
+    },
+    {
+      "path": "tls.c2s.handshakes[0].hello.extensions[8].id",
+      "kind": "deterministic",
+      "section": "tls",
+      "left": 65037,
+      "right": 0
+    },
+    {
+      "path": "tls.c2s.handshakes[0].hello.extensions[8].length",
+      "kind": "deterministic",
+      "section": "tls",
+      "left": 186,
+      "right": 14
+    },
+    {
+      "path": "tls.c2s.handshakes[0].hello.extensions[8].name",
+      "kind": "deterministic",
+      "section": "tls",
+      "left": "encrypted_client_hello",
+      "right": "server_name"
+    },
+    {
+      "path": "tls.c2s.handshakes[0].hello.extensions[9].id",
+      "kind": "deterministic",
+      "section": "tls",
+      "left": 27,
+      "right": 43
+    },
+    {
+      "path": "tls.c2s.handshakes[0].hello.extensions[9].length",
+      "kind": "deterministic",
+      "section": "tls",
+      "left": 3,
+      "right": 7
+    },
+    {
+      "path": "tls.c2s.handshakes[0].hello.extensions[9].name",
+      "kind": "deterministic",
+      "section": "tls",
+      "left": "compress_certificate",
+      "right": "supported_versions"
+    },
+    {
+      "path": "tls.c2s.handshakes[0].hello.extensions[10].id",
+      "kind": "deterministic",
+      "section": "tls",
+      "left": 10,
+      "right": 13
+    },
+    {
+      "path": "tls.c2s.handshakes[0].hello.extensions[10].length",
+      "kind": "deterministic",
+      "section": "tls",
+      "left": 12,
+      "right": 18
+    },
+    {
+      "path": "tls.c2s.handshakes[0].hello.extensions[10].name",
+      "kind": "deterministic",
+      "section": "tls",
+      "left": "supported_groups",
+      "right": "signature_algorithms"
+    },
+    {
+      "path": "tls.c2s.handshakes[0].hello.extensions[11].id",
+      "kind": "deterministic",
+      "section": "tls",
+      "left": 5,
+      "right": 45
+    },
+    {
+      "path": "tls.c2s.handshakes[0].hello.extensions[11].length",
+      "kind": "deterministic",
+      "section": "tls",
+      "left": 5,
+      "right": 2
+    },
+    {
+      "path": "tls.c2s.handshakes[0].hello.extensions[11].name",
+      "kind": "deterministic",
+      "section": "tls",
+      "left": "status_request",
+      "right": "psk_key_exchange_modes"
+    },
+    {
+      "path": "tls.c2s.handshakes[0].hello.extensions[13].id",
+      "kind": "deterministic",
+      "section": "tls",
+      "left": 16,
+      "right": 23
+    },
+    {
+      "path": "tls.c2s.handshakes[0].hello.extensions[13].length",
+      "kind": "deterministic",
+      "section": "tls",
+      "left": 14,
+      "right": 0
+    },
+    {
+      "path": "tls.c2s.handshakes[0].hello.extensions[13].name",
+      "kind": "deterministic",
+      "section": "tls",
+      "left": "alpn",
+      "right": "extended_master_secret"
+    },
+    {
+      "path": "tls.c2s.handshakes[0].hello.extensions[14].id",
+      "kind": "deterministic",
+      "section": "tls",
+      "left": 23,
+      "right": 65037
+    },
+    {
+      "path": "tls.c2s.handshakes[0].hello.extensions[14].length",
+      "kind": "deterministic",
+      "section": "tls",
+      "left": 0,
+      "right": 218
+    },
+    {
+      "path": "tls.c2s.handshakes[0].hello.extensions[14].name",
+      "kind": "deterministic",
+      "section": "tls",
+      "left": "extended_master_secret",
+      "right": "encrypted_client_hello"
+    },
+    {
+      "path": "tls.c2s.handshakes[0].hello.extensions[15].id",
+      "kind": "deterministic",
+      "section": "tls",
+      "left": 51,
+      "right": 18
+    },
+    {
+      "path": "tls.c2s.handshakes[0].hello.extensions[15].length",
+      "kind": "deterministic",
+      "section": "tls",
+      "left": 1263,
+      "right": 0
+    },
+    {
+      "path": "tls.c2s.handshakes[0].hello.extensions[15].name",
+      "kind": "deterministic",
+      "section": "tls",
+      "left": "key_share",
+      "right": "signed_certificate_timestamp"
+    },
+    {
+      "path": "tls.c2s.handshakes[0].hello.extensions[16].id",
+      "kind": "deterministic",
+      "section": "tls",
+      "left": 13,
+      "right": 35
+    },
+    {
+      "path": "tls.c2s.handshakes[0].hello.extensions[16].length",
+      "kind": "deterministic",
+      "section": "tls",
+      "left": 18,
+      "right": 0
+    },
+    {
+      "path": "tls.c2s.handshakes[0].hello.extensions[16].name",
+      "kind": "deterministic",
+      "section": "tls",
+      "left": "signature_algorithms",
+      "right": "session_ticket"
+    },
+    {
+      "path": "tls.c2s.handshakes[0].hello.extensions[18]",
+      "kind": "deterministic",
+      "section": "tls",
+      "left": {
+        "id": 41,
+        "length": 148,
+        "name": "pre_shared_key"
+      },
+      "right": null
+    },
+    {
+      "path": "tls.c2s.handshakes[0].hello.psk",
+      "kind": "deterministic",
+      "section": "tls",
+      "left": {
+        "binder_count": 1,
+        "binder_lengths": [
+          32
+        ],
+        "identity_count": 1,
+        "identity_lengths": [
+          105
+        ],
+        "is_last_extension": true
+      },
+      "right": null
+    },
+    {
+      "path": "tls.c2s.handshakes[0].length",
+      "kind": "deterministic",
+      "section": "tls",
+      "left": 1862,
+      "right": 1742
+    },
+    {
+      "path": "tls.c2s.handshakes[1].end_offset",
+      "kind": "deterministic",
+      "section": "tls",
+      "left": 1918,
+      "right": 1798
+    },
+    {
+      "path": "tls.c2s.handshakes[1].start_offset",
+      "kind": "deterministic",
+      "section": "tls",
+      "left": 1882,
+      "right": 1762
+    },
+    {
+      "path": "tls.ja3.md5",
+      "kind": "deterministic",
+      "section": "fingerprints",
+      "left": "cef1c927734969d79700e59744cb347c",
+      "right": "4614123e492e67df6dfbb5005528376a"
+    },
+    {
+      "path": "tls.ja3.string",
+      "kind": "deterministic",
+      "section": "fingerprints",
+      "left": "771,4865-4866-4867-49195-49199-49196-49200-52393-52392-49171-49172-156-157-47-53,65281-17613-45-18-0-35-43-65037-27-10-5-11-16-23-51-13-41,4588-29-23-24,0",
+      "right": "771,4865-4866-4867-49195-49199-49196-49200-52393-52392-49171-49172-156-157-47-53,27-16-65281-17613-5-51-10-0-43-13-45-11-23-65037-18-35,4588-29-23-24,0"
+    },
+    {
+      "path": "tls.ja4",
+      "kind": "deterministic",
+      "section": "fingerprints",
+      "left": "t13d1517h2_8daaf6152771_b6f405a00624",
+      "right": "t13d1516h2_8daaf6152771_d8a2da3f94cd"
+    },
+    {
+      "path": "tls.ja4s",
+      "kind": "deterministic",
+      "section": "fingerprints",
+      "left": "t130300_1301_0ee26285a86f",
+      "right": "t130200_1301_a56c5b993250"
+    },
+    {
+      "path": "tls.resumed",
+      "kind": "deterministic",
+      "section": "tls",
+      "left": true,
+      "right": null
+    },
+    {
+      "path": "tls.s2c.handshakes[0].end_offset",
+      "kind": "deterministic",
+      "section": "tls",
+      "left": 1221,
+      "right": 1215
+    },
+    {
+      "path": "tls.s2c.handshakes[0].hello.extensions[2]",
+      "kind": "deterministic",
+      "section": "tls",
+      "left": {
+        "id": 41,
+        "length": 2,
+        "name": "pre_shared_key"
+      },
+      "right": null
+    },
+    {
+      "path": "tls.s2c.handshakes[0].hello.psk",
+      "kind": "deterministic",
+      "section": "tls",
+      "left": {
+        "is_last_extension": true,
+        "selected_identity": 0
+      },
+      "right": null
+    },
+    {
+      "path": "tls.s2c.handshakes[0].hello.resumed",
+      "kind": "deterministic",
+      "section": "tls",
+      "left": true,
+      "right": null
+    },
+    {
+      "path": "tls.s2c.handshakes[0].length",
+      "kind": "deterministic",
+      "section": "tls",
+      "left": 1212,
+      "right": 1206
+    },
+    {
+      "path": "tls.s2c.handshakes[1].end_offset",
+      "kind": "deterministic",
+      "section": "tls",
+      "left": 1247,
+      "right": 1245
+    },
+    {
+      "path": "tls.s2c.handshakes[1].extensions[1]",
+      "kind": "deterministic",
+      "section": "tls",
+      "left": null,
+      "right": {
+        "id": 0,
+        "length": 0,
+        "name": "server_name"
+      }
+    },
+    {
+      "path": "tls.s2c.handshakes[1].length",
+      "kind": "deterministic",
+      "section": "tls",
+      "left": 11,
+      "right": 15
+    },
+    {
+      "path": "tls.s2c.handshakes[1].start_offset",
+      "kind": "deterministic",
+      "section": "tls",
+      "left": 1232,
+      "right": 1226
+    },
+    {
+      "path": "tls.s2c.handshakes[2].certificate",
+      "kind": "deterministic",
+      "section": "tls",
+      "left": null,
+      "right": {
+        "chain_length": 1
+      }
+    },
+    {
+      "path": "tls.s2c.handshakes[2].end_offset",
+      "kind": "deterministic",
+      "section": "tls",
+      "left": 1305,
+      "right": 1679
+    },
+    {
+      "path": "tls.s2c.handshakes[2].length",
+      "kind": "deterministic",
+      "section": "tls",
+      "left": 32,
+      "right": 408
+    },
+    {
+      "path": "tls.s2c.handshakes[2].start_offset",
+      "kind": "deterministic",
+      "section": "tls",
+      "left": 1269,
+      "right": 1267
+    },
+    {
+      "path": "tls.s2c.handshakes[2].type",
+      "kind": "deterministic",
+      "section": "tls",
+      "left": "finished",
+      "right": "certificate"
+    },
+    {
+      "path": "tls.s2c.handshakes[3].end_offset",
+      "kind": "deterministic",
+      "section": "tls",
+      "left": 1449,
+      "right": 1779
+    },
+    {
+      "path": "tls.s2c.handshakes[3].epoch",
+      "kind": "deterministic",
+      "section": "tls",
+      "left": "application",
+      "right": "handshake"
+    },
+    {
+      "path": "tls.s2c.handshakes[3].length",
+      "kind": "deterministic",
+      "section": "tls",
+      "left": 118,
+      "right": 74
+    },
+    {
+      "path": "tls.s2c.handshakes[3].start_offset",
+      "kind": "deterministic",
+      "section": "tls",
+      "left": 1327,
+      "right": 1701
+    },
+    {
+      "path": "tls.s2c.handshakes[3].ticket_lifetime_seconds",
+      "kind": "deterministic",
+      "section": "tls",
+      "left": 604800,
+      "right": null
+    },
+    {
+      "path": "tls.s2c.handshakes[3].type",
+      "kind": "deterministic",
+      "section": "tls",
+      "left": "new_session_ticket",
+      "right": "certificate_verify"
+    },
+    {
+      "path": "tls.s2c.handshakes[4]",
+      "kind": "deterministic",
+      "section": "tls",
+      "left": null,
+      "right": {
+        "end_offset": 1837,
+        "epoch": "handshake",
+        "length": 32,
+        "record_indices": [
+          5
+        ],
+        "start_offset": 1801,
+        "type": "finished"
+      }
+    },
+    {
+      "path": "tls.s2c.handshakes[5]",
+      "kind": "deterministic",
+      "section": "tls",
+      "left": null,
+      "right": {
+        "end_offset": 1981,
+        "epoch": "application",
+        "length": 118,
+        "record_indices": [
+          6
+        ],
+        "start_offset": 1859,
+        "ticket_lifetime_seconds": 604800,
+        "type": "new_session_ticket"
+      }
+    },
+    {
+      "path": "tls.selected_identity",
+      "kind": "deterministic",
+      "section": "tls",
+      "left": 0,
+      "right": null
+    }
+  ],
+  "sections": [
+    {
+      "id": "fingerprints",
+      "title": "TLS 与 QUIC 指纹",
+      "difference_count": 4
+    },
+    {
+      "id": "tls",
+      "title": "TLS 握手与会话恢复",
+      "difference_count": 75
+    },
+    {
+      "id": "timing",
+      "title": "握手里程碑",
+      "difference_count": 1
+    },
+    {
+      "id": "quic_http3",
+      "title": "QUIC Initial 与传输参数",
+      "difference_count": 0
+    }
+  ],
+  "structured_timing": true,
+  "timing_tolerance_ms": 5,
+  "probe_timing": false
+}

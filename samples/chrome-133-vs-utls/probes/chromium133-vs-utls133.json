@@ -1,0 +1,2464 @@
+{
+  "mode": "full",
+  "left": {
+    "probe_count": 16,
+    "ack_pairs": 0
+  },
+  "right": {
+    "probe_count": 16,
+    "ack_pairs": 0
+  },
+  "differences": [
+    {
+      "path": "probes[client:bad_record_mac_alert].records[0].end_offset",
+      "kind": "deterministic",
+      "section": "probes",
+      "left": 1783,
+      "right": 1815
+    },
+    {
+      "path": "probes[client:bad_record_mac_alert].records[0].length",
+      "kind": "deterministic",
+      "section": "probes",
+      "left": 1778,
+      "right": 1810
+    },
+    {
+      "path": "probes[client:cert_expired].alerts[0].code",
+      "kind": "deterministic",
+      "section": "probes",
+      "left": 46,
+      "right": 42
+    },
+    {
+      "path": "probes[client:cert_expired].alerts[0].description",
+      "kind": "deterministic",
+      "section": "probes",
+      "left": "certificate_unknown",
+      "right": "bad_certificate"
+    },
+    {
+      "path": "probes[client:cert_expired].close",
+      "kind": "deterministic",
+      "section": "probes",
+      "left": "fin",
+      "right": "rst"
+    },
+    {
+      "path": "probes[client:cert_expired].error",
+      "kind": "deterministic",
+      "section": "probes",
+      "left": "remote error: tls: unknown certificate",
+      "right": "remote error: tls: bad certificate"
+    },
+    {
+      "path": "probes[client:cert_expired].records[0].end_offset",
+      "kind": "deterministic",
+      "section": "probes",
+      "left": 1783,
+      "right": 1815
+    },
+    {
+      "path": "probes[client:cert_expired].records[0].length",
+      "kind": "deterministic",
+      "section": "probes",
+      "left": 1778,
+      "right": 1810
+    },
+    {
+      "path": "probes[client:cert_expired].records[1].end_offset",
+      "kind": "deterministic",
+      "section": "probes",
+      "left": 1789,
+      "right": 1821
+    },
+    {
+      "path": "probes[client:cert_expired].records[1].start_offset",
+      "kind": "deterministic",
+      "section": "probes",
+      "left": 1783,
+      "right": 1815
+    },
+    {
+      "path": "probes[client:cert_expired].records[2].alerts[0].code",
+      "kind": "deterministic",
+      "section": "probes",
+      "left": 46,
+      "right": 42
+    },
+    {
+      "path": "probes[client:cert_expired].records[2].alerts[0].description",
+      "kind": "deterministic",
+      "section": "probes",
+      "left": "certificate_unknown",
+      "right": "bad_certificate"
+    },
+    {
+      "path": "probes[client:cert_expired].records[2].end_offset",
+      "kind": "deterministic",
+      "section": "probes",
+      "left": 1813,
+      "right": 1845
+    },
+    {
+      "path": "probes[client:cert_expired].records[2].start_offset",
+      "kind": "deterministic",
+      "section": "probes",
+      "left": 1789,
+      "right": 1821
+    },
+    {
+      "path": "probes[client:cert_expired].tcp_end",
+      "kind": "deterministic",
+      "section": "probes",
+      "left": "fin",
+      "right": "rst"
+    },
+    {
+      "path": "probes[client:cert_unknown_ca].alerts[0].code",
+      "kind": "deterministic",
+      "section": "probes",
+      "left": 46,
+      "right": 42
+    },
+    {
+      "path": "probes[client:cert_unknown_ca].alerts[0].description",
+      "kind": "deterministic",
+      "section": "probes",
+      "left": "certificate_unknown",
+      "right": "bad_certificate"
+    },
+    {
+      "path": "probes[client:cert_unknown_ca].close",
+      "kind": "deterministic",
+      "section": "probes",
+      "left": "fin",
+      "right": "rst"
+    },
+    {
+      "path": "probes[client:cert_unknown_ca].error",
+      "kind": "deterministic",
+      "section": "probes",
+      "left": "remote error: tls: unknown certificate",
+      "right": "remote error: tls: bad certificate"
+    },
+    {
+      "path": "probes[client:cert_unknown_ca].records[0].end_offset",
+      "kind": "deterministic",
+      "section": "probes",
+      "left": 1751,
+      "right": 1719
+    },
+    {
+      "path": "probes[client:cert_unknown_ca].records[0].length",
+      "kind": "deterministic",
+      "section": "probes",
+      "left": 1746,
+      "right": 1714
+    },
+    {
+      "path": "probes[client:cert_unknown_ca].records[1].end_offset",
+      "kind": "deterministic",
+      "section": "probes",
+      "left": 1757,
+      "right": 1725
+    },
+    {
+      "path": "probes[client:cert_unknown_ca].records[1].start_offset",
+      "kind": "deterministic",
+      "section": "probes",
+      "left": 1751,
+      "right": 1719
+    },
+    {
+      "path": "probes[client:cert_unknown_ca].records[2].alerts[0].code",
+      "kind": "deterministic",
+      "section": "probes",
+      "left": 46,
+      "right": 42
+    },
+    {
+      "path": "probes[client:cert_unknown_ca].records[2].alerts[0].description",
+      "kind": "deterministic",
+      "section": "probes",
+      "left": "certificate_unknown",
+      "right": "bad_certificate"
+    },
+    {
+      "path": "probes[client:cert_unknown_ca].records[2].end_offset",
+      "kind": "deterministic",
+      "section": "probes",
+      "left": 1781,
+      "right": 1749
+    },
+    {
+      "path": "probes[client:cert_unknown_ca].records[2].start_offset",
+      "kind": "deterministic",
+      "section": "probes",
+      "left": 1757,
+      "right": 1725
+    },
+    {
+      "path": "probes[client:cert_unknown_ca].tcp_end",
+      "kind": "deterministic",
+      "section": "probes",
+      "left": "fin",
+      "right": "rst"
+    },
+    {
+      "path": "probes[client:cert_wrong_san].alerts[0].code",
+      "kind": "deterministic",
+      "section": "probes",
+      "left": 46,
+      "right": 42
+    },
+    {
+      "path": "probes[client:cert_wrong_san].alerts[0].description",
+      "kind": "deterministic",
+      "section": "probes",
+      "left": "certificate_unknown",
+      "right": "bad_certificate"
+    },
+    {
+      "path": "probes[client:cert_wrong_san].close",
+      "kind": "deterministic",
+      "section": "probes",
+      "left": "fin",
+      "right": "rst"
+    },
+    {
+      "path": "probes[client:cert_wrong_san].error",
+      "kind": "deterministic",
+      "section": "probes",
+      "left": "remote error: tls: unknown certificate",
+      "right": "remote error: tls: bad certificate"
+    },
+    {
+      "path": "probes[client:cert_wrong_san].records[2].alerts[0].code",
+      "kind": "deterministic",
+      "section": "probes",
+      "left": 46,
+      "right": 42
+    },
+    {
+      "path": "probes[client:cert_wrong_san].records[2].alerts[0].description",
+      "kind": "deterministic",
+      "section": "probes",
+      "left": "certificate_unknown",
+      "right": "bad_certificate"
+    },
+    {
+      "path": "probes[client:cert_wrong_san].tcp_end",
+      "kind": "deterministic",
+      "section": "probes",
+      "left": "fin",
+      "right": "rst"
+    },
+    {
+      "path": "probes[client:corrupted_server_ciphertext].h2.peer_settings[0].end_offset",
+      "kind": "deterministic",
+      "section": "probes",
+      "left": 63,
+      "right": 57
+    },
+    {
+      "path": "probes[client:corrupted_server_ciphertext].h2.peer_settings[0].grease_settings[0]",
+      "kind": "deterministic",
+      "section": "probes",
+      "left": {
+        "id": 0,
+        "name": "",
+        "slot": 4,
+        "value": 0
+      },
+      "right": null
+    },
+    {
+      "path": "probes[client:corrupted_server_ciphertext].h2.peer_settings[0].has_grease_setting",
+      "kind": "deterministic",
+      "section": "probes",
+      "left": true,
+      "right": null
+    },
+    {
+      "path": "probes[client:corrupted_server_ciphertext].h2.peer_settings[0].length",
+      "kind": "deterministic",
+      "section": "probes",
+      "left": 30,
+      "right": 24
+    },
+    {
+      "path": "probes[client:corrupted_server_ciphertext].h2.peer_settings[0].settings[0].id",
+      "kind": "deterministic",
+      "section": "probes",
+      "left": 1,
+      "right": 2
+    },
+    {
+      "path": "probes[client:corrupted_server_ciphertext].h2.peer_settings[0].settings[0].name",
+      "kind": "deterministic",
+      "section": "probes",
+      "left": "HEADER_TABLE_SIZE",
+      "right": "ENABLE_PUSH"
+    },
+    {
+      "path": "probes[client:corrupted_server_ciphertext].h2.peer_settings[0].settings[0].value",
+      "kind": "deterministic",
+      "section": "probes",
+      "left": 65536,
+      "right": 0
+    },
+    {
+      "path": "probes[client:corrupted_server_ciphertext].h2.peer_settings[0].settings[1].id",
+      "kind": "deterministic",
+      "section": "probes",
+      "left": 2,
+      "right": 4
+    },
+    {
+      "path": "probes[client:corrupted_server_ciphertext].h2.peer_settings[0].settings[1].name",
+      "kind": "deterministic",
+      "section": "probes",
+      "left": "ENABLE_PUSH",
+      "right": "INITIAL_WINDOW_SIZE"
+    },
+    {
+      "path": "probes[client:corrupted_server_ciphertext].h2.peer_settings[0].settings[1].value",
+      "kind": "deterministic",
+      "section": "probes",
+      "left": 0,
+      "right": 4194304
+    },
+    {
+      "path": "probes[client:corrupted_server_ciphertext].h2.peer_settings[0].settings[2].id",
+      "kind": "deterministic",
+      "section": "probes",
+      "left": 4,
+      "right": 5
+    },
+    {
+      "path": "probes[client:corrupted_server_ciphertext].h2.peer_settings[0].settings[2].name",
+      "kind": "deterministic",
+      "section": "probes",
+      "left": "INITIAL_WINDOW_SIZE",
+      "right": "MAX_FRAME_SIZE"
+    },
+    {
+      "path": "probes[client:corrupted_server_ciphertext].h2.peer_settings[0].settings[2].value",
+      "kind": "deterministic",
+      "section": "probes",
+      "left": 6291456,
+      "right": 1048576
+    },
+    {
+      "path": "probes[client:corrupted_server_ciphertext].h2.peer_settings[0].settings[3].value",
+      "kind": "deterministic",
+      "section": "probes",
+      "left": 262144,
+      "right": 10485760
+    },
+    {
+      "path": "probes[client:corrupted_server_ciphertext].records[0].end_offset",
+      "kind": "deterministic",
+      "section": "probes",
+      "left": 1751,
+      "right": 1719
+    },
+    {
+      "path": "probes[client:corrupted_server_ciphertext].records[0].length",
+      "kind": "deterministic",
+      "section": "probes",
+      "left": 1746,
+      "right": 1714
+    },
+    {
+      "path": "probes[client:corrupted_server_ciphertext].records[1].end_offset",
+      "kind": "deterministic",
+      "section": "probes",
+      "left": 1757,
+      "right": 1725
+    },
+    {
+      "path": "probes[client:corrupted_server_ciphertext].records[1].start_offset",
+      "kind": "deterministic",
+      "section": "probes",
+      "left": 1751,
+      "right": 1719
+    },
+    {
+      "path": "probes[client:corrupted_server_ciphertext].records[2].end_offset",
+      "kind": "deterministic",
+      "section": "probes",
+      "left": 1815,
+      "right": 1783
+    },
+    {
+      "path": "probes[client:corrupted_server_ciphertext].records[2].start_offset",
+      "kind": "deterministic",
+      "section": "probes",
+      "left": 1757,
+      "right": 1725
+    },
+    {
+      "path": "probes[client:corrupted_server_ciphertext].records[3].end_offset",
+      "kind": "deterministic",
+      "section": "probes",
+      "left": 1913,
+      "right": 1875
+    },
+    {
+      "path": "probes[client:corrupted_server_ciphertext].records[3].length",
+      "kind": "deterministic",
+      "section": "probes",
+      "left": 93,
+      "right": 87
+    },
+    {
+      "path": "probes[client:corrupted_server_ciphertext].records[3].start_offset",
+      "kind": "deterministic",
+      "section": "probes",
+      "left": 1815,
+      "right": 1783
+    },
+    {
+      "path": "probes[client:corrupted_server_ciphertext].records[4].end_offset",
+      "kind": "deterministic",
+      "section": "probes",
+      "left": 1937,
+      "right": 1899
+    },
+    {
+      "path": "probes[client:corrupted_server_ciphertext].records[4].start_offset",
+      "kind": "deterministic",
+      "section": "probes",
+      "left": 1913,
+      "right": 1875
+    },
+    {
+      "path": "probes[client:h2_server_goaway_no_error].alerts[0]",
+      "kind": "deterministic",
+      "section": "probes",
+      "left": null,
+      "right": {
+        "code": 0,
+        "description": "close_notify",
+        "level": 1,
+        "level_name": "warning"
+      }
+    },
+    {
+      "path": "probes[client:h2_server_goaway_no_error].close",
+      "kind": "deterministic",
+      "section": "probes",
+      "left": "fin",
+      "right": "close_notify"
+    },
+    {
+      "path": "probes[client:h2_server_goaway_no_error].h2.peer_errors[0]",
+      "kind": "deterministic",
+      "section": "probes",
+      "left": null,
+      "right": {
+        "code": 8,
+        "name": "CANCEL",
+        "stream_id": 1,
+        "type": "RST_STREAM"
+      }
+    },
+    {
+      "path": "probes[client:h2_server_goaway_no_error].h2.peer_headers",
+      "kind": "deterministic",
+      "section": "probes",
+      "left": null,
+      "right": 1
+    },
+    {
+      "path": "probes[client:h2_server_goaway_no_error].h2.peer_settings[0].end_offset",
+      "kind": "deterministic",
+      "section": "probes",
+      "left": 63,
+      "right": 57
+    },
+    {
+      "path": "probes[client:h2_server_goaway_no_error].h2.peer_settings[0].grease_settings[0]",
+      "kind": "deterministic",
+      "section": "probes",
+      "left": {
+        "id": 0,
+        "name": "",
+        "slot": 4,
+        "value": 0
+      },
+      "right": null
+    },
+    {
+      "path": "probes[client:h2_server_goaway_no_error].h2.peer_settings[0].has_grease_setting",
+      "kind": "deterministic",
+      "section": "probes",
+      "left": true,
+      "right": null
+    },
+    {
+      "path": "probes[client:h2_server_goaway_no_error].h2.peer_settings[0].length",
+      "kind": "deterministic",
+      "section": "probes",
+      "left": 30,
+      "right": 24
+    },
+    {
+      "path": "probes[client:h2_server_goaway_no_error].h2.peer_settings[0].settings[0].id",
+      "kind": "deterministic",
+      "section": "probes",
+      "left": 1,
+      "right": 2
+    },
+    {
+      "path": "probes[client:h2_server_goaway_no_error].h2.peer_settings[0].settings[0].name",
+      "kind": "deterministic",
+      "section": "probes",
+      "left": "HEADER_TABLE_SIZE",
+      "right": "ENABLE_PUSH"
+    },
+    {
+      "path": "probes[client:h2_server_goaway_no_error].h2.peer_settings[0].settings[0].value",
+      "kind": "deterministic",
+      "section": "probes",
+      "left": 65536,
+      "right": 0
+    },
+    {
+      "path": "probes[client:h2_server_goaway_no_error].h2.peer_settings[0].settings[1].id",
+      "kind": "deterministic",
+      "section": "probes",
+      "left": 2,
+      "right": 4
+    },
+    {
+      "path": "probes[client:h2_server_goaway_no_error].h2.peer_settings[0].settings[1].name",
+      "kind": "deterministic",
+      "section": "probes",
+      "left": "ENABLE_PUSH",
+      "right": "INITIAL_WINDOW_SIZE"
+    },
+    {
+      "path": "probes[client:h2_server_goaway_no_error].h2.peer_settings[0].settings[1].value",
+      "kind": "deterministic",
+      "section": "probes",
+      "left": 0,
+      "right": 4194304
+    },
+    {
+      "path": "probes[client:h2_server_goaway_no_error].h2.peer_settings[0].settings[2].id",
+      "kind": "deterministic",
+      "section": "probes",
+      "left": 4,
+      "right": 5
+    },
+    {
+      "path": "probes[client:h2_server_goaway_no_error].h2.peer_settings[0].settings[2].name",
+      "kind": "deterministic",
+      "section": "probes",
+      "left": "INITIAL_WINDOW_SIZE",
+      "right": "MAX_FRAME_SIZE"
+    },
+    {
+      "path": "probes[client:h2_server_goaway_no_error].h2.peer_settings[0].settings[2].value",
+      "kind": "deterministic",
+      "section": "probes",
+      "left": 6291456,
+      "right": 1048576
+    },
+    {
+      "path": "probes[client:h2_server_goaway_no_error].h2.peer_settings[0].settings[3].value",
+      "kind": "deterministic",
+      "section": "probes",
+      "left": 262144,
+      "right": 10485760
+    },
+    {
+      "path": "probes[client:h2_server_goaway_no_error].records[0].end_offset",
+      "kind": "deterministic",
+      "section": "probes",
+      "left": 1815,
+      "right": 1751
+    },
+    {
+      "path": "probes[client:h2_server_goaway_no_error].records[0].length",
+      "kind": "deterministic",
+      "section": "probes",
+      "left": 1810,
+      "right": 1746
+    },
+    {
+      "path": "probes[client:h2_server_goaway_no_error].records[1].end_offset",
+      "kind": "deterministic",
+      "section": "probes",
+      "left": 1821,
+      "right": 1757
+    },
+    {
+      "path": "probes[client:h2_server_goaway_no_error].records[1].start_offset",
+      "kind": "deterministic",
+      "section": "probes",
+      "left": 1815,
+      "right": 1751
+    },
+    {
+      "path": "probes[client:h2_server_goaway_no_error].records[2].end_offset",
+      "kind": "deterministic",
+      "section": "probes",
+      "left": 1879,
+      "right": 1815
+    },
+    {
+      "path": "probes[client:h2_server_goaway_no_error].records[2].start_offset",
+      "kind": "deterministic",
+      "section": "probes",
+      "left": 1821,
+      "right": 1757
+    },
+    {
+      "path": "probes[client:h2_server_goaway_no_error].records[3].end_offset",
+      "kind": "deterministic",
+      "section": "probes",
+      "left": 1977,
+      "right": 1907
+    },
+    {
+      "path": "probes[client:h2_server_goaway_no_error].records[3].length",
+      "kind": "deterministic",
+      "section": "probes",
+      "left": 93,
+      "right": 87
+    },
+    {
+      "path": "probes[client:h2_server_goaway_no_error].records[3].start_offset",
+      "kind": "deterministic",
+      "section": "probes",
+      "left": 1879,
+      "right": 1815
+    },
+    {
+      "path": "probes[client:h2_server_goaway_no_error].records[4].end_offset",
+      "kind": "deterministic",
+      "section": "probes",
+      "left": 2008,
+      "right": 2399
+    },
+    {
+      "path": "probes[client:h2_server_goaway_no_error].records[4].length",
+      "kind": "deterministic",
+      "section": "probes",
+      "left": 26,
+      "right": 487
+    },
+    {
+      "path": "probes[client:h2_server_goaway_no_error].records[4].start_offset",
+      "kind": "deterministic",
+      "section": "probes",
+      "left": 1977,
+      "right": 1907
+    },
+    {
+      "path": "probes[client:h2_server_goaway_no_error].records[5]",
+      "kind": "deterministic",
+      "section": "probes",
+      "left": null,
+      "right": {
+        "end_offset": 2430,
+        "epoch": "application",
+        "inner_type": "application_data",
+        "length": 26,
+        "start_offset": 2399,
+        "type": "application_data",
+        "version": 771
+      }
+    },
+    {
+      "path": "probes[client:h2_server_goaway_no_error].records[6]",
+      "kind": "deterministic",
+      "section": "probes",
+      "left": null,
+      "right": {
+        "end_offset": 2465,
+        "epoch": "application",
+        "inner_type": "application_data",
+        "length": 30,
+        "start_offset": 2430,
+        "type": "application_data",
+        "version": 771
+      }
+    },
+    {
+      "path": "probes[client:h2_server_goaway_no_error].records[7]",
+      "kind": "deterministic",
+      "section": "probes",
+      "left": null,
+      "right": {
+        "alerts": [
+          {
+            "code": 0,
+            "description": "close_notify",
+            "level": 1,
+            "level_name": "warning"
+          }
+        ],
+        "end_offset": 2489,
+        "epoch": "application",
+        "inner_type": "alert",
+        "length": 19,
+        "start_offset": 2465,
+        "type": "application_data",
+        "version": 771
+      }
+    },
+    {
+      "path": "probes[client:h2_server_invalid_settings].alerts[0]",
+      "kind": "deterministic",
+      "section": "probes",
+      "left": null,
+      "right": {
+        "code": 0,
+        "description": "close_notify",
+        "level": 1,
+        "level_name": "warning"
+      }
+    },
+    {
+      "path": "probes[client:h2_server_invalid_settings].close",
+      "kind": "deterministic",
+      "section": "probes",
+      "left": "timeout",
+      "right": "close_notify"
+    },
+    {
+      "path": "probes[client:h2_server_invalid_settings].h2.peer_headers",
+      "kind": "deterministic",
+      "section": "probes",
+      "left": 1,
+      "right": null
+    },
+    {
+      "path": "probes[client:h2_server_invalid_settings].h2.peer_settings[0].end_offset",
+      "kind": "deterministic",
+      "section": "probes",
+      "left": 63,
+      "right": 57
+    },
+    {
+      "path": "probes[client:h2_server_invalid_settings].h2.peer_settings[0].grease_settings[0]",
+      "kind": "deterministic",
+      "section": "probes",
+      "left": {
+        "id": 0,
+        "name": "",
+        "slot": 4,
+        "value": 0
+      },
+      "right": null
+    },
+    {
+      "path": "probes[client:h2_server_invalid_settings].h2.peer_settings[0].has_grease_setting",
+      "kind": "deterministic",
+      "section": "probes",
+      "left": true,
+      "right": null
+    },
+    {
+      "path": "probes[client:h2_server_invalid_settings].h2.peer_settings[0].length",
+      "kind": "deterministic",
+      "section": "probes",
+      "left": 30,
+      "right": 24
+    },
+    {
+      "path": "probes[client:h2_server_invalid_settings].h2.peer_settings[0].settings[0].id",
+      "kind": "deterministic",
+      "section": "probes",
+      "left": 1,
+      "right": 2
+    },
+    {
+      "path": "probes[client:h2_server_invalid_settings].h2.peer_settings[0].settings[0].name",
+      "kind": "deterministic",
+      "section": "probes",
+      "left": "HEADER_TABLE_SIZE",
+      "right": "ENABLE_PUSH"
+    },
+    {
+      "path": "probes[client:h2_server_invalid_settings].h2.peer_settings[0].settings[0].value",
+      "kind": "deterministic",
+      "section": "probes",
+      "left": 65536,
+      "right": 0
+    },
+    {
+      "path": "probes[client:h2_server_invalid_settings].h2.peer_settings[0].settings[1].id",
+      "kind": "deterministic",
+      "section": "probes",
+      "left": 2,
+      "right": 4
+    },
+    {
+      "path": "probes[client:h2_server_invalid_settings].h2.peer_settings[0].settings[1].name",
+      "kind": "deterministic",
+      "section": "probes",
+      "left": "ENABLE_PUSH",
+      "right": "INITIAL_WINDOW_SIZE"
+    },
+    {
+      "path": "probes[client:h2_server_invalid_settings].h2.peer_settings[0].settings[1].value",
+      "kind": "deterministic",
+      "section": "probes",
+      "left": 0,
+      "right": 4194304
+    },
+    {
+      "path": "probes[client:h2_server_invalid_settings].h2.peer_settings[0].settings[2].id",
+      "kind": "deterministic",
+      "section": "probes",
+      "left": 4,
+      "right": 5
+    },
+    {
+      "path": "probes[client:h2_server_invalid_settings].h2.peer_settings[0].settings[2].name",
+      "kind": "deterministic",
+      "section": "probes",
+      "left": "INITIAL_WINDOW_SIZE",
+      "right": "MAX_FRAME_SIZE"
+    },
+    {
+      "path": "probes[client:h2_server_invalid_settings].h2.peer_settings[0].settings[2].value",
+      "kind": "deterministic",
+      "section": "probes",
+      "left": 6291456,
+      "right": 1048576
+    },
+    {
+      "path": "probes[client:h2_server_invalid_settings].h2.peer_settings[0].settings[3].value",
+      "kind": "deterministic",
+      "section": "probes",
+      "left": 262144,
+      "right": 10485760
+    },
+    {
+      "path": "probes[client:h2_server_invalid_settings].h2.peer_settings_ack",
+      "kind": "deterministic",
+      "section": "probes",
+      "left": 1,
+      "right": null
+    },
+    {
+      "path": "probes[client:h2_server_invalid_settings].observation_timeout",
+      "kind": "deterministic",
+      "section": "probes",
+      "left": true,
+      "right": false
+    },
+    {
+      "path": "probes[client:h2_server_invalid_settings].records[0].end_offset",
+      "kind": "deterministic",
+      "section": "probes",
+      "left": 1815,
+      "right": 1783
+    },
+    {
+      "path": "probes[client:h2_server_invalid_settings].records[0].length",
+      "kind": "deterministic",
+      "section": "probes",
+      "left": 1810,
+      "right": 1778
+    },
+    {
+      "path": "probes[client:h2_server_invalid_settings].records[1].end_offset",
+      "kind": "deterministic",
+      "section": "probes",
+      "left": 1821,
+      "right": 1789
+    },
+    {
+      "path": "probes[client:h2_server_invalid_settings].records[1].start_offset",
+      "kind": "deterministic",
+      "section": "probes",
+      "left": 1815,
+      "right": 1783
+    },
+    {
+      "path": "probes[client:h2_server_invalid_settings].records[2].end_offset",
+      "kind": "deterministic",
+      "section": "probes",
+      "left": 1879,
+      "right": 1847
+    },
+    {
+      "path": "probes[client:h2_server_invalid_settings].records[2].start_offset",
+      "kind": "deterministic",
+      "section": "probes",
+      "left": 1821,
+      "right": 1789
+    },
+    {
+      "path": "probes[client:h2_server_invalid_settings].records[3].end_offset",
+      "kind": "deterministic",
+      "section": "probes",
+      "left": 1977,
+      "right": 1939
+    },
+    {
+      "path": "probes[client:h2_server_invalid_settings].records[3].length",
+      "kind": "deterministic",
+      "section": "probes",
+      "left": 93,
+      "right": 87
+    },
+    {
+      "path": "probes[client:h2_server_invalid_settings].records[3].start_offset",
+      "kind": "deterministic",
+      "section": "probes",
+      "left": 1879,
+      "right": 1847
+    },
+    {
+      "path": "probes[client:h2_server_invalid_settings].records[4].alerts[0]",
+      "kind": "deterministic",
+      "section": "probes",
+      "left": null,
+      "right": {
+        "code": 0,
+        "description": "close_notify",
+        "level": 1,
+        "level_name": "warning"
+      }
+    },
+    {
+      "path": "probes[client:h2_server_invalid_settings].records[4].end_offset",
+      "kind": "deterministic",
+      "section": "probes",
+      "left": 2474,
+      "right": 1963
+    },
+    {
+      "path": "probes[client:h2_server_invalid_settings].records[4].inner_type",
+      "kind": "deterministic",
+      "section": "probes",
+      "left": "application_data",
+      "right": "alert"
+    },
+    {
+      "path": "probes[client:h2_server_invalid_settings].records[4].length",
+      "kind": "deterministic",
+      "section": "probes",
+      "left": 492,
+      "right": 19
+    },
+    {
+      "path": "probes[client:h2_server_invalid_settings].records[4].start_offset",
+      "kind": "deterministic",
+      "section": "probes",
+      "left": 1977,
+      "right": 1939
+    },
+    {
+      "path": "probes[client:h2_server_invalid_settings].records[5]",
+      "kind": "deterministic",
+      "section": "probes",
+      "left": {
+        "end_offset": 2505,
+        "epoch": "application",
+        "inner_type": "application_data",
+        "length": 26,
+        "start_offset": 2474,
+        "type": "application_data",
+        "version": 771
+      },
+      "right": null
+    },
+    {
+      "path": "probes[client:h2_server_invalid_settings].tcp_end",
+      "kind": "deterministic",
+      "section": "probes",
+      "left": "unobserved",
+      "right": "fin"
+    },
+    {
+      "path": "probes[client:h2_server_rst_stream_protocol_error].alerts[0]",
+      "kind": "deterministic",
+      "section": "probes",
+      "left": null,
+      "right": {
+        "code": 0,
+        "description": "close_notify",
+        "level": 1,
+        "level_name": "warning"
+      }
+    },
+    {
+      "path": "probes[client:h2_server_rst_stream_protocol_error].close",
+      "kind": "deterministic",
+      "section": "probes",
+      "left": "timeout",
+      "right": "close_notify"
+    },
+    {
+      "path": "probes[client:h2_server_rst_stream_protocol_error].h2.peer_settings[0].end_offset",
+      "kind": "deterministic",
+      "section": "probes",
+      "left": 63,
+      "right": 57
+    },
+    {
+      "path": "probes[client:h2_server_rst_stream_protocol_error].h2.peer_settings[0].grease_settings[0]",
+      "kind": "deterministic",
+      "section": "probes",
+      "left": {
+        "id": 0,
+        "name": "",
+        "slot": 4,
+        "value": 0
+      },
+      "right": null
+    },
+    {
+      "path": "probes[client:h2_server_rst_stream_protocol_error].h2.peer_settings[0].has_grease_setting",
+      "kind": "deterministic",
+      "section": "probes",
+      "left": true,
+      "right": null
+    },
+    {
+      "path": "probes[client:h2_server_rst_stream_protocol_error].h2.peer_settings[0].length",
+      "kind": "deterministic",
+      "section": "probes",
+      "left": 30,
+      "right": 24
+    },
+    {
+      "path": "probes[client:h2_server_rst_stream_protocol_error].h2.peer_settings[0].settings[0].id",
+      "kind": "deterministic",
+      "section": "probes",
+      "left": 1,
+      "right": 2
+    },
+    {
+      "path": "probes[client:h2_server_rst_stream_protocol_error].h2.peer_settings[0].settings[0].name",
+      "kind": "deterministic",
+      "section": "probes",
+      "left": "HEADER_TABLE_SIZE",
+      "right": "ENABLE_PUSH"
+    },
+    {
+      "path": "probes[client:h2_server_rst_stream_protocol_error].h2.peer_settings[0].settings[0].value",
+      "kind": "deterministic",
+      "section": "probes",
+      "left": 65536,
+      "right": 0
+    },
+    {
+      "path": "probes[client:h2_server_rst_stream_protocol_error].h2.peer_settings[0].settings[1].id",
+      "kind": "deterministic",
+      "section": "probes",
+      "left": 2,
+      "right": 4
+    },
+    {
+      "path": "probes[client:h2_server_rst_stream_protocol_error].h2.peer_settings[0].settings[1].name",
+      "kind": "deterministic",
+      "section": "probes",
+      "left": "ENABLE_PUSH",
+      "right": "INITIAL_WINDOW_SIZE"
+    },
+    {
+      "path": "probes[client:h2_server_rst_stream_protocol_error].h2.peer_settings[0].settings[1].value",
+      "kind": "deterministic",
+      "section": "probes",
+      "left": 0,
+      "right": 4194304
+    },
+    {
+      "path": "probes[client:h2_server_rst_stream_protocol_error].h2.peer_settings[0].settings[2].id",
+      "kind": "deterministic",
+      "section": "probes",
+      "left": 4,
+      "right": 5
+    },
+    {
+      "path": "probes[client:h2_server_rst_stream_protocol_error].h2.peer_settings[0].settings[2].name",
+      "kind": "deterministic",
+      "section": "probes",
+      "left": "INITIAL_WINDOW_SIZE",
+      "right": "MAX_FRAME_SIZE"
+    },
+    {
+      "path": "probes[client:h2_server_rst_stream_protocol_error].h2.peer_settings[0].settings[2].value",
+      "kind": "deterministic",
+      "section": "probes",
+      "left": 6291456,
+      "right": 1048576
+    },
+    {
+      "path": "probes[client:h2_server_rst_stream_protocol_error].h2.peer_settings[0].settings[3].value",
+      "kind": "deterministic",
+      "section": "probes",
+      "left": 262144,
+      "right": 10485760
+    },
+    {
+      "path": "probes[client:h2_server_rst_stream_protocol_error].observation_timeout",
+      "kind": "deterministic",
+      "section": "probes",
+      "left": true,
+      "right": false
+    },
+    {
+      "path": "probes[client:h2_server_rst_stream_protocol_error].records[3].end_offset",
+      "kind": "deterministic",
+      "section": "probes",
+      "left": 1913,
+      "right": 1907
+    },
+    {
+      "path": "probes[client:h2_server_rst_stream_protocol_error].records[3].length",
+      "kind": "deterministic",
+      "section": "probes",
+      "left": 93,
+      "right": 87
+    },
+    {
+      "path": "probes[client:h2_server_rst_stream_protocol_error].records[4].end_offset",
+      "kind": "deterministic",
+      "section": "probes",
+      "left": 1944,
+      "right": 2399
+    },
+    {
+      "path": "probes[client:h2_server_rst_stream_protocol_error].records[4].length",
+      "kind": "deterministic",
+      "section": "probes",
+      "left": 26,
+      "right": 487
+    },
+    {
+      "path": "probes[client:h2_server_rst_stream_protocol_error].records[4].start_offset",
+      "kind": "deterministic",
+      "section": "probes",
+      "left": 1913,
+      "right": 1907
+    },
+    {
+      "path": "probes[client:h2_server_rst_stream_protocol_error].records[5].end_offset",
+      "kind": "deterministic",
+      "section": "probes",
+      "left": 2441,
+      "right": 2430
+    },
+    {
+      "path": "probes[client:h2_server_rst_stream_protocol_error].records[5].length",
+      "kind": "deterministic",
+      "section": "probes",
+      "left": 492,
+      "right": 26
+    },
+    {
+      "path": "probes[client:h2_server_rst_stream_protocol_error].records[5].start_offset",
+      "kind": "deterministic",
+      "section": "probes",
+      "left": 1944,
+      "right": 2399
+    },
+    {
+      "path": "probes[client:h2_server_rst_stream_protocol_error].records[6]",
+      "kind": "deterministic",
+      "section": "probes",
+      "left": null,
+      "right": {
+        "alerts": [
+          {
+            "code": 0,
+            "description": "close_notify",
+            "level": 1,
+            "level_name": "warning"
+          }
+        ],
+        "end_offset": 2454,
+        "epoch": "application",
+        "inner_type": "alert",
+        "length": 19,
+        "start_offset": 2430,
+        "type": "application_data",
+        "version": 771
+      }
+    },
+    {
+      "path": "probes[client:h2_server_rst_stream_protocol_error].tcp_end",
+      "kind": "deterministic",
+      "section": "probes",
+      "left": "unobserved",
+      "right": "fin"
+    },
+    {
+      "path": "probes[client:h2_server_unsolicited_ping_ack].close",
+      "kind": "deterministic",
+      "section": "probes",
+      "left": "rst",
+      "right": "timeout"
+    },
+    {
+      "path": "probes[client:h2_server_unsolicited_ping_ack].h2.peer_errors[0]",
+      "kind": "deterministic",
+      "section": "probes",
+      "left": {
+        "code": 1,
+        "debug_data": "VW5leHBlY3RlZCBQSU5HIEFDSy4=",
+        "last_stream_id": 0,
+        "name": "PROTOCOL_ERROR",
+        "stream_id": 0,
+        "type": "GOAWAY"
+      },
+      "right": null
+    },
+    {
+      "path": "probes[client:h2_server_unsolicited_ping_ack].h2.peer_headers",
+      "kind": "deterministic",
+      "section": "probes",
+      "left": null,
+      "right": 1
+    },
+    {
+      "path": "probes[client:h2_server_unsolicited_ping_ack].h2.peer_settings[0].end_offset",
+      "kind": "deterministic",
+      "section": "probes",
+      "left": 63,
+      "right": 57
+    },
+    {
+      "path": "probes[client:h2_server_unsolicited_ping_ack].h2.peer_settings[0].grease_settings[0]",
+      "kind": "deterministic",
+      "section": "probes",
+      "left": {
+        "id": 0,
+        "name": "",
+        "slot": 4,
+        "value": 0
+      },
+      "right": null
+    },
+    {
+      "path": "probes[client:h2_server_unsolicited_ping_ack].h2.peer_settings[0].has_grease_setting",
+      "kind": "deterministic",
+      "section": "probes",
+      "left": true,
+      "right": null
+    },
+    {
+      "path": "probes[client:h2_server_unsolicited_ping_ack].h2.peer_settings[0].length",
+      "kind": "deterministic",
+      "section": "probes",
+      "left": 30,
+      "right": 24
+    },
+    {
+      "path": "probes[client:h2_server_unsolicited_ping_ack].h2.peer_settings[0].settings[0].id",
+      "kind": "deterministic",
+      "section": "probes",
+      "left": 1,
+      "right": 2
+    },
+    {
+      "path": "probes[client:h2_server_unsolicited_ping_ack].h2.peer_settings[0].settings[0].name",
+      "kind": "deterministic",
+      "section": "probes",
+      "left": "HEADER_TABLE_SIZE",
+      "right": "ENABLE_PUSH"
+    },
+    {
+      "path": "probes[client:h2_server_unsolicited_ping_ack].h2.peer_settings[0].settings[0].value",
+      "kind": "deterministic",
+      "section": "probes",
+      "left": 65536,
+      "right": 0
+    },
+    {
+      "path": "probes[client:h2_server_unsolicited_ping_ack].h2.peer_settings[0].settings[1].id",
+      "kind": "deterministic",
+      "section": "probes",
+      "left": 2,
+      "right": 4
+    },
+    {
+      "path": "probes[client:h2_server_unsolicited_ping_ack].h2.peer_settings[0].settings[1].name",
+      "kind": "deterministic",
+      "section": "probes",
+      "left": "ENABLE_PUSH",
+      "right": "INITIAL_WINDOW_SIZE"
+    },
+    {
+      "path": "probes[client:h2_server_unsolicited_ping_ack].h2.peer_settings[0].settings[1].value",
+      "kind": "deterministic",
+      "section": "probes",
+      "left": 0,
+      "right": 4194304
+    },
+    {
+      "path": "probes[client:h2_server_unsolicited_ping_ack].h2.peer_settings[0].settings[2].id",
+      "kind": "deterministic",
+      "section": "probes",
+      "left": 4,
+      "right": 5
+    },
+    {
+      "path": "probes[client:h2_server_unsolicited_ping_ack].h2.peer_settings[0].settings[2].name",
+      "kind": "deterministic",
+      "section": "probes",
+      "left": "INITIAL_WINDOW_SIZE",
+      "right": "MAX_FRAME_SIZE"
+    },
+    {
+      "path": "probes[client:h2_server_unsolicited_ping_ack].h2.peer_settings[0].settings[2].value",
+      "kind": "deterministic",
+      "section": "probes",
+      "left": 6291456,
+      "right": 1048576
+    },
+    {
+      "path": "probes[client:h2_server_unsolicited_ping_ack].h2.peer_settings[0].settings[3].value",
+      "kind": "deterministic",
+      "section": "probes",
+      "left": 262144,
+      "right": 10485760
+    },
+    {
+      "path": "probes[client:h2_server_unsolicited_ping_ack].observation_timeout",
+      "kind": "deterministic",
+      "section": "probes",
+      "left": false,
+      "right": true
+    },
+    {
+      "path": "probes[client:h2_server_unsolicited_ping_ack].records[0].end_offset",
+      "kind": "deterministic",
+      "section": "probes",
+      "left": 1719,
+      "right": 1783
+    },
+    {
+      "path": "probes[client:h2_server_unsolicited_ping_ack].records[0].length",
+      "kind": "deterministic",
+      "section": "probes",
+      "left": 1714,
+      "right": 1778
+    },
+    {
+      "path": "probes[client:h2_server_unsolicited_ping_ack].records[1].end_offset",
+      "kind": "deterministic",
+      "section": "probes",
+      "left": 1725,
+      "right": 1789
+    },
+    {
+      "path": "probes[client:h2_server_unsolicited_ping_ack].records[1].start_offset",
+      "kind": "deterministic",
+      "section": "probes",
+      "left": 1719,
+      "right": 1783
+    },
+    {
+      "path": "probes[client:h2_server_unsolicited_ping_ack].records[2].end_offset",
+      "kind": "deterministic",
+      "section": "probes",
+      "left": 1783,
+      "right": 1847
+    },
+    {
+      "path": "probes[client:h2_server_unsolicited_ping_ack].records[2].start_offset",
+      "kind": "deterministic",
+      "section": "probes",
+      "left": 1725,
+      "right": 1789
+    },
+    {
+      "path": "probes[client:h2_server_unsolicited_ping_ack].records[3].end_offset",
+      "kind": "deterministic",
+      "section": "probes",
+      "left": 1881,
+      "right": 1939
+    },
+    {
+      "path": "probes[client:h2_server_unsolicited_ping_ack].records[3].length",
+      "kind": "deterministic",
+      "section": "probes",
+      "left": 93,
+      "right": 87
+    },
+    {
+      "path": "probes[client:h2_server_unsolicited_ping_ack].records[3].start_offset",
+      "kind": "deterministic",
+      "section": "probes",
+      "left": 1783,
+      "right": 1847
+    },
+    {
+      "path": "probes[client:h2_server_unsolicited_ping_ack].records[4].end_offset",
+      "kind": "deterministic",
+      "section": "probes",
+      "left": 1912,
+      "right": 2431
+    },
+    {
+      "path": "probes[client:h2_server_unsolicited_ping_ack].records[4].length",
+      "kind": "deterministic",
+      "section": "probes",
+      "left": 26,
+      "right": 487
+    },
+    {
+      "path": "probes[client:h2_server_unsolicited_ping_ack].records[4].start_offset",
+      "kind": "deterministic",
+      "section": "probes",
+      "left": 1881,
+      "right": 1939
+    },
+    {
+      "path": "probes[client:h2_server_unsolicited_ping_ack].records[5].end_offset",
+      "kind": "deterministic",
+      "section": "probes",
+      "left": 1971,
+      "right": 2462
+    },
+    {
+      "path": "probes[client:h2_server_unsolicited_ping_ack].records[5].length",
+      "kind": "deterministic",
+      "section": "probes",
+      "left": 54,
+      "right": 26
+    },
+    {
+      "path": "probes[client:h2_server_unsolicited_ping_ack].records[5].start_offset",
+      "kind": "deterministic",
+      "section": "probes",
+      "left": 1912,
+      "right": 2431
+    },
+    {
+      "path": "probes[client:h2_server_unsolicited_ping_ack].tcp_end",
+      "kind": "deterministic",
+      "section": "probes",
+      "left": "rst",
+      "right": "unobserved"
+    },
+    {
+      "path": "probes[client:h2_server_zero_window_update].alerts[0]",
+      "kind": "deterministic",
+      "section": "probes",
+      "left": null,
+      "right": {
+        "code": 0,
+        "description": "close_notify",
+        "level": 1,
+        "level_name": "warning"
+      }
+    },
+    {
+      "path": "probes[client:h2_server_zero_window_update].close",
+      "kind": "deterministic",
+      "section": "probes",
+      "left": "fin",
+      "right": "close_notify"
+    },
+    {
+      "path": "probes[client:h2_server_zero_window_update].h2.peer_errors[0]",
+      "kind": "deterministic",
+      "section": "probes",
+      "left": {
+        "code": 1,
+        "debug_data": "UmVjZWl2ZWQgV0lORE9XX1VQREFURSB3aXRoIGFuIGludmFsaWQgZGVsdGFfd2luZG93X3NpemUgMA==",
+        "last_stream_id": 0,
+        "name": "PROTOCOL_ERROR",
+        "stream_id": 0,
+        "type": "GOAWAY"
+      },
+      "right": null
+    },
+    {
+      "path": "probes[client:h2_server_zero_window_update].h2.peer_headers",
+      "kind": "deterministic",
+      "section": "probes",
+      "left": null,
+      "right": 1
+    },
+    {
+      "path": "probes[client:h2_server_zero_window_update].h2.peer_settings[0].end_offset",
+      "kind": "deterministic",
+      "section": "probes",
+      "left": 63,
+      "right": 57
+    },
+    {
+      "path": "probes[client:h2_server_zero_window_update].h2.peer_settings[0].grease_settings[0]",
+      "kind": "deterministic",
+      "section": "probes",
+      "left": {
+        "id": 0,
+        "name": "",
+        "slot": 4,
+        "value": 0
+      },
+      "right": null
+    },
+    {
+      "path": "probes[client:h2_server_zero_window_update].h2.peer_settings[0].has_grease_setting",
+      "kind": "deterministic",
+      "section": "probes",
+      "left": true,
+      "right": null
+    },
+    {
+      "path": "probes[client:h2_server_zero_window_update].h2.peer_settings[0].length",
+      "kind": "deterministic",
+      "section": "probes",
+      "left": 30,
+      "right": 24
+    },
+    {
+      "path": "probes[client:h2_server_zero_window_update].h2.peer_settings[0].settings[0].id",
+      "kind": "deterministic",
+      "section": "probes",
+      "left": 1,
+      "right": 2
+    },
+    {
+      "path": "probes[client:h2_server_zero_window_update].h2.peer_settings[0].settings[0].name",
+      "kind": "deterministic",
+      "section": "probes",
+      "left": "HEADER_TABLE_SIZE",
+      "right": "ENABLE_PUSH"
+    },
+    {
+      "path": "probes[client:h2_server_zero_window_update].h2.peer_settings[0].settings[0].value",
+      "kind": "deterministic",
+      "section": "probes",
+      "left": 65536,
+      "right": 0
+    },
+    {
+      "path": "probes[client:h2_server_zero_window_update].h2.peer_settings[0].settings[1].id",
+      "kind": "deterministic",
+      "section": "probes",
+      "left": 2,
+      "right": 4
+    },
+    {
+      "path": "probes[client:h2_server_zero_window_update].h2.peer_settings[0].settings[1].name",
+      "kind": "deterministic",
+      "section": "probes",
+      "left": "ENABLE_PUSH",
+      "right": "INITIAL_WINDOW_SIZE"
+    },
+    {
+      "path": "probes[client:h2_server_zero_window_update].h2.peer_settings[0].settings[1].value",
+      "kind": "deterministic",
+      "section": "probes",
+      "left": 0,
+      "right": 4194304
+    },
+    {
+      "path": "probes[client:h2_server_zero_window_update].h2.peer_settings[0].settings[2].id",
+      "kind": "deterministic",
+      "section": "probes",
+      "left": 4,
+      "right": 5
+    },
+    {
+      "path": "probes[client:h2_server_zero_window_update].h2.peer_settings[0].settings[2].name",
+      "kind": "deterministic",
+      "section": "probes",
+      "left": "INITIAL_WINDOW_SIZE",
+      "right": "MAX_FRAME_SIZE"
+    },
+    {
+      "path": "probes[client:h2_server_zero_window_update].h2.peer_settings[0].settings[2].value",
+      "kind": "deterministic",
+      "section": "probes",
+      "left": 6291456,
+      "right": 1048576
+    },
+    {
+      "path": "probes[client:h2_server_zero_window_update].h2.peer_settings[0].settings[3].value",
+      "kind": "deterministic",
+      "section": "probes",
+      "left": 262144,
+      "right": 10485760
+    },
+    {
+      "path": "probes[client:h2_server_zero_window_update].records[0].end_offset",
+      "kind": "deterministic",
+      "section": "probes",
+      "left": 1751,
+      "right": 1815
+    },
+    {
+      "path": "probes[client:h2_server_zero_window_update].records[0].length",
+      "kind": "deterministic",
+      "section": "probes",
+      "left": 1746,
+      "right": 1810
+    },
+    {
+      "path": "probes[client:h2_server_zero_window_update].records[1].end_offset",
+      "kind": "deterministic",
+      "section": "probes",
+      "left": 1757,
+      "right": 1821
+    },
+    {
+      "path": "probes[client:h2_server_zero_window_update].records[1].start_offset",
+      "kind": "deterministic",
+      "section": "probes",
+      "left": 1751,
+      "right": 1815
+    },
+    {
+      "path": "probes[client:h2_server_zero_window_update].records[2].end_offset",
+      "kind": "deterministic",
+      "section": "probes",
+      "left": 1815,
+      "right": 1879
+    },
+    {
+      "path": "probes[client:h2_server_zero_window_update].records[2].start_offset",
+      "kind": "deterministic",
+      "section": "probes",
+      "left": 1757,
+      "right": 1821
+    },
+    {
+      "path": "probes[client:h2_server_zero_window_update].records[3].end_offset",
+      "kind": "deterministic",
+      "section": "probes",
+      "left": 1913,
+      "right": 1971
+    },
+    {
+      "path": "probes[client:h2_server_zero_window_update].records[3].length",
+      "kind": "deterministic",
+      "section": "probes",
+      "left": 93,
+      "right": 87
+    },
+    {
+      "path": "probes[client:h2_server_zero_window_update].records[3].start_offset",
+      "kind": "deterministic",
+      "section": "probes",
+      "left": 1815,
+      "right": 1879
+    },
+    {
+      "path": "probes[client:h2_server_zero_window_update].records[4].end_offset",
+      "kind": "deterministic",
+      "section": "probes",
+      "left": 1944,
+      "right": 2463
+    },
+    {
+      "path": "probes[client:h2_server_zero_window_update].records[4].length",
+      "kind": "deterministic",
+      "section": "probes",
+      "left": 26,
+      "right": 487
+    },
+    {
+      "path": "probes[client:h2_server_zero_window_update].records[4].start_offset",
+      "kind": "deterministic",
+      "section": "probes",
+      "left": 1913,
+      "right": 1971
+    },
+    {
+      "path": "probes[client:h2_server_zero_window_update].records[5].end_offset",
+      "kind": "deterministic",
+      "section": "probes",
+      "left": 2041,
+      "right": 2494
+    },
+    {
+      "path": "probes[client:h2_server_zero_window_update].records[5].length",
+      "kind": "deterministic",
+      "section": "probes",
+      "left": 92,
+      "right": 26
+    },
+    {
+      "path": "probes[client:h2_server_zero_window_update].records[5].start_offset",
+      "kind": "deterministic",
+      "section": "probes",
+      "left": 1944,
+      "right": 2463
+    },
+    {
+      "path": "probes[client:h2_server_zero_window_update].records[6]",
+      "kind": "deterministic",
+      "section": "probes",
+      "left": null,
+      "right": {
+        "alerts": [
+          {
+            "code": 0,
+            "description": "close_notify",
+            "level": 1,
+            "level_name": "warning"
+          }
+        ],
+        "end_offset": 2518,
+        "epoch": "application",
+        "inner_type": "alert",
+        "length": 19,
+        "start_offset": 2494,
+        "type": "application_data",
+        "version": 771
+      }
+    },
+    {
+      "path": "probes[client:invalid_server_hello].alerts[0].code",
+      "kind": "deterministic",
+      "section": "probes",
+      "left": 50,
+      "right": 10
+    },
+    {
+      "path": "probes[client:invalid_server_hello].alerts[0].description",
+      "kind": "deterministic",
+      "section": "probes",
+      "left": "decode_error",
+      "right": "unexpected_message"
+    },
+    {
+      "path": "probes[client:invalid_server_hello].records[0].end_offset",
+      "kind": "deterministic",
+      "section": "probes",
+      "left": 1815,
+      "right": 1783
+    },
+    {
+      "path": "probes[client:invalid_server_hello].records[0].length",
+      "kind": "deterministic",
+      "section": "probes",
+      "left": 1810,
+      "right": 1778
+    },
+    {
+      "path": "probes[client:invalid_server_hello].records[1].alerts[0].code",
+      "kind": "deterministic",
+      "section": "probes",
+      "left": 50,
+      "right": 10
+    },
+    {
+      "path": "probes[client:invalid_server_hello].records[1].alerts[0].description",
+      "kind": "deterministic",
+      "section": "probes",
+      "left": "decode_error",
+      "right": "unexpected_message"
+    },
+    {
+      "path": "probes[client:invalid_server_hello].records[1].end_offset",
+      "kind": "deterministic",
+      "section": "probes",
+      "left": 1822,
+      "right": 1790
+    },
+    {
+      "path": "probes[client:invalid_server_hello].records[1].start_offset",
+      "kind": "deterministic",
+      "section": "probes",
+      "left": 1815,
+      "right": 1783
+    },
+    {
+      "path": "probes[client:key_update_request].h2.peer_settings[0].end_offset",
+      "kind": "deterministic",
+      "section": "probes",
+      "left": 63,
+      "right": 57
+    },
+    {
+      "path": "probes[client:key_update_request].h2.peer_settings[0].grease_settings[0]",
+      "kind": "deterministic",
+      "section": "probes",
+      "left": {
+        "id": 0,
+        "name": "",
+        "slot": 4,
+        "value": 0
+      },
+      "right": null
+    },
+    {
+      "path": "probes[client:key_update_request].h2.peer_settings[0].has_grease_setting",
+      "kind": "deterministic",
+      "section": "probes",
+      "left": true,
+      "right": null
+    },
+    {
+      "path": "probes[client:key_update_request].h2.peer_settings[0].length",
+      "kind": "deterministic",
+      "section": "probes",
+      "left": 30,
+      "right": 24
+    },
+    {
+      "path": "probes[client:key_update_request].h2.peer_settings[0].settings[0].id",
+      "kind": "deterministic",
+      "section": "probes",
+      "left": 1,
+      "right": 2
+    },
+    {
+      "path": "probes[client:key_update_request].h2.peer_settings[0].settings[0].name",
+      "kind": "deterministic",
+      "section": "probes",
+      "left": "HEADER_TABLE_SIZE",
+      "right": "ENABLE_PUSH"
+    },
+    {
+      "path": "probes[client:key_update_request].h2.peer_settings[0].settings[0].value",
+      "kind": "deterministic",
+      "section": "probes",
+      "left": 65536,
+      "right": 0
+    },
+    {
+      "path": "probes[client:key_update_request].h2.peer_settings[0].settings[1].id",
+      "kind": "deterministic",
+      "section": "probes",
+      "left": 2,
+      "right": 4
+    },
+    {
+      "path": "probes[client:key_update_request].h2.peer_settings[0].settings[1].name",
+      "kind": "deterministic",
+      "section": "probes",
+      "left": "ENABLE_PUSH",
+      "right": "INITIAL_WINDOW_SIZE"
+    },
+    {
+      "path": "probes[client:key_update_request].h2.peer_settings[0].settings[1].value",
+      "kind": "deterministic",
+      "section": "probes",
+      "left": 0,
+      "right": 4194304
+    },
+    {
+      "path": "probes[client:key_update_request].h2.peer_settings[0].settings[2].id",
+      "kind": "deterministic",
+      "section": "probes",
+      "left": 4,
+      "right": 5
+    },
+    {
+      "path": "probes[client:key_update_request].h2.peer_settings[0].settings[2].name",
+      "kind": "deterministic",
+      "section": "probes",
+      "left": "INITIAL_WINDOW_SIZE",
+      "right": "MAX_FRAME_SIZE"
+    },
+    {
+      "path": "probes[client:key_update_request].h2.peer_settings[0].settings[2].value",
+      "kind": "deterministic",
+      "section": "probes",
+      "left": 6291456,
+      "right": 1048576
+    },
+    {
+      "path": "probes[client:key_update_request].h2.peer_settings[0].settings[3].value",
+      "kind": "deterministic",
+      "section": "probes",
+      "left": 262144,
+      "right": 10485760
+    },
+    {
+      "path": "probes[client:key_update_request].records[0].end_offset",
+      "kind": "deterministic",
+      "section": "probes",
+      "left": 1783,
+      "right": 1815
+    },
+    {
+      "path": "probes[client:key_update_request].records[0].length",
+      "kind": "deterministic",
+      "section": "probes",
+      "left": 1778,
+      "right": 1810
+    },
+    {
+      "path": "probes[client:key_update_request].records[1].end_offset",
+      "kind": "deterministic",
+      "section": "probes",
+      "left": 1789,
+      "right": 1821
+    },
+    {
+      "path": "probes[client:key_update_request].records[1].start_offset",
+      "kind": "deterministic",
+      "section": "probes",
+      "left": 1783,
+      "right": 1815
+    },
+    {
+      "path": "probes[client:key_update_request].records[2].end_offset",
+      "kind": "deterministic",
+      "section": "probes",
+      "left": 1847,
+      "right": 1879
+    },
+    {
+      "path": "probes[client:key_update_request].records[2].start_offset",
+      "kind": "deterministic",
+      "section": "probes",
+      "left": 1789,
+      "right": 1821
+    },
+    {
+      "path": "probes[client:key_update_request].records[3].end_offset",
+      "kind": "deterministic",
+      "section": "probes",
+      "left": 1874,
+      "right": 1971
+    },
+    {
+      "path": "probes[client:key_update_request].records[3].inner_type",
+      "kind": "deterministic",
+      "section": "probes",
+      "left": "handshake",
+      "right": "application_data"
+    },
+    {
+      "path": "probes[client:key_update_request].records[3].length",
+      "kind": "deterministic",
+      "section": "probes",
+      "left": 22,
+      "right": 87
+    },
+    {
+      "path": "probes[client:key_update_request].records[3].start_offset",
+      "kind": "deterministic",
+      "section": "probes",
+      "left": 1847,
+      "right": 1879
+    },
+    {
+      "path": "probes[client:key_update_request].records[4].end_offset",
+      "kind": "deterministic",
+      "section": "probes",
+      "left": 1972,
+      "right": 2463
+    },
+    {
+      "path": "probes[client:key_update_request].records[4].length",
+      "kind": "deterministic",
+      "section": "probes",
+      "left": 93,
+      "right": 487
+    },
+    {
+      "path": "probes[client:key_update_request].records[4].start_offset",
+      "kind": "deterministic",
+      "section": "probes",
+      "left": 1874,
+      "right": 1971
+    },
+    {
+      "path": "probes[client:key_update_request].records[5].end_offset",
+      "kind": "deterministic",
+      "section": "probes",
+      "left": 2469,
+      "right": 2490
+    },
+    {
+      "path": "probes[client:key_update_request].records[5].inner_type",
+      "kind": "deterministic",
+      "section": "probes",
+      "left": "application_data",
+      "right": "handshake"
+    },
+    {
+      "path": "probes[client:key_update_request].records[5].length",
+      "kind": "deterministic",
+      "section": "probes",
+      "left": 492,
+      "right": 22
+    },
+    {
+      "path": "probes[client:key_update_request].records[5].start_offset",
+      "kind": "deterministic",
+      "section": "probes",
+      "left": 1972,
+      "right": 2463
+    },
+    {
+      "path": "probes[client:server_alpn_unsolicited].alerts[0].code",
+      "kind": "deterministic",
+      "section": "probes",
+      "left": 47,
+      "right": 120
+    },
+    {
+      "path": "probes[client:server_alpn_unsolicited].alerts[0].description",
+      "kind": "deterministic",
+      "section": "probes",
+      "left": "illegal_parameter",
+      "right": "no_application_protocol"
+    },
+    {
+      "path": "probes[client:server_alpn_unsolicited].close",
+      "kind": "deterministic",
+      "section": "probes",
+      "left": "fin",
+      "right": "rst"
+    },
+    {
+      "path": "probes[client:server_alpn_unsolicited].error",
+      "kind": "deterministic",
+      "section": "probes",
+      "left": "remote error: tls: illegal parameter",
+      "right": "remote error: tls: no application protocol"
+    },
+    {
+      "path": "probes[client:server_alpn_unsolicited].records[2].alerts[0].code",
+      "kind": "deterministic",
+      "section": "probes",
+      "left": 47,
+      "right": 120
+    },
+    {
+      "path": "probes[client:server_alpn_unsolicited].records[2].alerts[0].description",
+      "kind": "deterministic",
+      "section": "probes",
+      "left": "illegal_parameter",
+      "right": "no_application_protocol"
+    },
+    {
+      "path": "probes[client:server_alpn_unsolicited].tcp_end",
+      "kind": "deterministic",
+      "section": "probes",
+      "left": "fin",
+      "right": "rst"
+    },
+    {
+      "path": "probes[client:server_hello_retry_request].h2.peer_preface",
+      "kind": "deterministic",
+      "section": "probes",
+      "left": null,
+      "right": true
+    },
+    {
+      "path": "probes[client:server_hello_retry_request].h2.peer_settings[0]",
+      "kind": "deterministic",
+      "section": "probes",
+      "left": null,
+      "right": {
+        "end_offset": 57,
+        "flags": 0,
+        "length": 24,
+        "settings": [
+          {
+            "id": 2,
+            "name": "ENABLE_PUSH",
+            "value": 0
+          },
+          {
+            "id": 4,
+            "name": "INITIAL_WINDOW_SIZE",
+            "value": 4194304
+          },
+          {
+            "id": 5,
+            "name": "MAX_FRAME_SIZE",
+            "value": 1048576
+          },
+          {
+            "id": 6,
+            "name": "MAX_HEADER_LIST_SIZE",
+            "value": 10485760
+          }
+        ],
+        "start_offset": 24,
+        "stream_id": 0,
+        "type": "SETTINGS"
+      }
+    },
+    {
+      "path": "probes[client:server_hello_retry_request].hello_retry.retry.client_hello_changes.after_length",
+      "kind": "deterministic",
+      "section": "probes",
+      "left": 582,
+      "right": 614
+    },
+    {
+      "path": "probes[client:server_hello_retry_request].hello_retry.retry.client_hello_changes.before_length",
+      "kind": "deterministic",
+      "section": "probes",
+      "left": 1774,
+      "right": 1806
+    },
+    {
+      "path": "probes[client:server_hello_retry_request].records[0].end_offset",
+      "kind": "deterministic",
+      "section": "probes",
+      "left": 1783,
+      "right": 1815
+    },
+    {
+      "path": "probes[client:server_hello_retry_request].records[0].length",
+      "kind": "deterministic",
+      "section": "probes",
+      "left": 1778,
+      "right": 1810
+    },
+    {
+      "path": "probes[client:server_hello_retry_request].records[1].end_offset",
+      "kind": "deterministic",
+      "section": "probes",
+      "left": 1789,
+      "right": 1821
+    },
+    {
+      "path": "probes[client:server_hello_retry_request].records[1].start_offset",
+      "kind": "deterministic",
+      "section": "probes",
+      "left": 1783,
+      "right": 1815
+    },
+    {
+      "path": "probes[client:server_hello_retry_request].records[2].end_offset",
+      "kind": "deterministic",
+      "section": "probes",
+      "left": 2380,
+      "right": 2444
+    },
+    {
+      "path": "probes[client:server_hello_retry_request].records[2].length",
+      "kind": "deterministic",
+      "section": "probes",
+      "left": 586,
+      "right": 618
+    },
+    {
+      "path": "probes[client:server_hello_retry_request].records[2].start_offset",
+      "kind": "deterministic",
+      "section": "probes",
+      "left": 1789,
+      "right": 1821
+    },
+    {
+      "path": "probes[client:server_hello_retry_request].records[3].end_offset",
+      "kind": "deterministic",
+      "section": "probes",
+      "left": 2438,
+      "right": 2502
+    },
+    {
+      "path": "probes[client:server_hello_retry_request].records[3].start_offset",
+      "kind": "deterministic",
+      "section": "probes",
+      "left": 2380,
+      "right": 2444
+    },
+    {
+      "path": "probes[client:server_hello_retry_request].records[4]",
+      "kind": "deterministic",
+      "section": "probes",
+      "left": null,
+      "right": {
+        "end_offset": 2594,
+        "epoch": "application",
+        "inner_type": "application_data",
+        "length": 87,
+        "start_offset": 2502,
+        "type": "application_data",
+        "version": 771
+      }
+    },
+    {
+      "path": "probes[client:server_silent_after_ch].records[0].end_offset",
+      "kind": "deterministic",
+      "section": "probes",
+      "left": 1751,
+      "right": 1815
+    },
+    {
+      "path": "probes[client:server_silent_after_ch].records[0].length",
+      "kind": "deterministic",
+      "section": "probes",
+      "left": 1746,
+      "right": 1810
+    },
+    {
+      "path": "probes[client:valid_server_tls13_h2].h2.peer_headers",
+      "kind": "deterministic",
+      "section": "probes",
+      "left": 2,
+      "right": 1
+    },
+    {
+      "path": "probes[client:valid_server_tls13_h2].h2.peer_settings[0].end_offset",
+      "kind": "deterministic",
+      "section": "probes",
+      "left": 63,
+      "right": 57
+    },
+    {
+      "path": "probes[client:valid_server_tls13_h2].h2.peer_settings[0].grease_settings[0]",
+      "kind": "deterministic",
+      "section": "probes",
+      "left": {
+        "id": 0,
+        "name": "",
+        "slot": 4,
+        "value": 0
+      },
+      "right": null
+    },
+    {
+      "path": "probes[client:valid_server_tls13_h2].h2.peer_settings[0].has_grease_setting",
+      "kind": "deterministic",
+      "section": "probes",
+      "left": true,
+      "right": null
+    },
+    {
+      "path": "probes[client:valid_server_tls13_h2].h2.peer_settings[0].length",
+      "kind": "deterministic",
+      "section": "probes",
+      "left": 30,
+      "right": 24
+    },
+    {
+      "path": "probes[client:valid_server_tls13_h2].h2.peer_settings[0].settings[0].id",
+      "kind": "deterministic",
+      "section": "probes",
+      "left": 1,
+      "right": 2
+    },
+    {
+      "path": "probes[client:valid_server_tls13_h2].h2.peer_settings[0].settings[0].name",
+      "kind": "deterministic",
+      "section": "probes",
+      "left": "HEADER_TABLE_SIZE",
+      "right": "ENABLE_PUSH"
+    },
+    {
+      "path": "probes[client:valid_server_tls13_h2].h2.peer_settings[0].settings[0].value",
+      "kind": "deterministic",
+      "section": "probes",
+      "left": 65536,
+      "right": 0
+    },
+    {
+      "path": "probes[client:valid_server_tls13_h2].h2.peer_settings[0].settings[1].id",
+      "kind": "deterministic",
+      "section": "probes",
+      "left": 2,
+      "right": 4
+    },
+    {
+      "path": "probes[client:valid_server_tls13_h2].h2.peer_settings[0].settings[1].name",
+      "kind": "deterministic",
+      "section": "probes",
+      "left": "ENABLE_PUSH",
+      "right": "INITIAL_WINDOW_SIZE"
+    },
+    {
+      "path": "probes[client:valid_server_tls13_h2].h2.peer_settings[0].settings[1].value",
+      "kind": "deterministic",
+      "section": "probes",
+      "left": 0,
+      "right": 4194304
+    },
+    {
+      "path": "probes[client:valid_server_tls13_h2].h2.peer_settings[0].settings[2].id",
+      "kind": "deterministic",
+      "section": "probes",
+      "left": 4,
+      "right": 5
+    },
+    {
+      "path": "probes[client:valid_server_tls13_h2].h2.peer_settings[0].settings[2].name",
+      "kind": "deterministic",
+      "section": "probes",
+      "left": "INITIAL_WINDOW_SIZE",
+      "right": "MAX_FRAME_SIZE"
+    },
+    {
+      "path": "probes[client:valid_server_tls13_h2].h2.peer_settings[0].settings[2].value",
+      "kind": "deterministic",
+      "section": "probes",
+      "left": 6291456,
+      "right": 1048576
+    },
+    {
+      "path": "probes[client:valid_server_tls13_h2].h2.peer_settings[0].settings[3].value",
+      "kind": "deterministic",
+      "section": "probes",
+      "left": 262144,
+      "right": 10485760
+    },
+    {
+      "path": "probes[client:valid_server_tls13_h2].records[0].end_offset",
+      "kind": "deterministic",
+      "section": "probes",
+      "left": 1815,
+      "right": 1751
+    },
+    {
+      "path": "probes[client:valid_server_tls13_h2].records[0].length",
+      "kind": "deterministic",
+      "section": "probes",
+      "left": 1810,
+      "right": 1746
+    },
+    {
+      "path": "probes[client:valid_server_tls13_h2].records[1].end_offset",
+      "kind": "deterministic",
+      "section": "probes",
+      "left": 1821,
+      "right": 1757
+    },
+    {
+      "path": "probes[client:valid_server_tls13_h2].records[1].start_offset",
+      "kind": "deterministic",
+      "section": "probes",
+      "left": 1815,
+      "right": 1751
+    },
+    {
+      "path": "probes[client:valid_server_tls13_h2].records[2].end_offset",
+      "kind": "deterministic",
+      "section": "probes",
+      "left": 1879,
+      "right": 1815
+    },
+    {
+      "path": "probes[client:valid_server_tls13_h2].records[2].start_offset",
+      "kind": "deterministic",
+      "section": "probes",
+      "left": 1821,
+      "right": 1757
+    },
+    {
+      "path": "probes[client:valid_server_tls13_h2].records[3].end_offset",
+      "kind": "deterministic",
+      "section": "probes",
+      "left": 1977,
+      "right": 1907
+    },
+    {
+      "path": "probes[client:valid_server_tls13_h2].records[3].length",
+      "kind": "deterministic",
+      "section": "probes",
+      "left": 93,
+      "right": 87
+    },
+    {
+      "path": "probes[client:valid_server_tls13_h2].records[3].start_offset",
+      "kind": "deterministic",
+      "section": "probes",
+      "left": 1879,
+      "right": 1815
+    },
+    {
+      "path": "probes[client:valid_server_tls13_h2].records[4].end_offset",
+      "kind": "deterministic",
+      "section": "probes",
+      "left": 2474,
+      "right": 2399
+    },
+    {
+      "path": "probes[client:valid_server_tls13_h2].records[4].length",
+      "kind": "deterministic",
+      "section": "probes",
+      "left": 492,
+      "right": 487
+    },
+    {
+      "path": "probes[client:valid_server_tls13_h2].records[4].start_offset",
+      "kind": "deterministic",
+      "section": "probes",
+      "left": 1977,
+      "right": 1907
+    },
+    {
+      "path": "probes[client:valid_server_tls13_h2].records[5].end_offset",
+      "kind": "deterministic",
+      "section": "probes",
+      "left": 2505,
+      "right": 2430
+    },
+    {
+      "path": "probes[client:valid_server_tls13_h2].records[5].start_offset",
+      "kind": "deterministic",
+      "section": "probes",
+      "left": 2474,
+      "right": 2399
+    },
+    {
+      "path": "probes[client:valid_server_tls13_h2].records[6]",
+      "kind": "deterministic",
+      "section": "probes",
+      "left": {
+        "end_offset": 2668,
+        "epoch": "application",
+        "inner_type": "application_data",
+        "length": 158,
+        "start_offset": 2505,
+        "type": "application_data",
+        "version": 771
+      },
+      "right": null
+    }
+  ],
+  "sections": [
+    {
+      "id": "fingerprints",
+      "title": "TLS、HTTP/2 与 QUIC 指纹",
+      "difference_count": 0
+    },
+    {
+      "id": "tls",
+      "title": "TLS 握手、Record 与解密可见性",
+      "difference_count": 0
+    },
+    {
+      "id": "timing",
+      "title": "读块分片、握手里程碑与关闭时间线",
+      "difference_count": 0
+    },
+    {
+      "id": "traffic_shape",
+      "title": "流量形态与到达间隔",
+      "difference_count": 0
+    },
+    {
+      "id": "http2",
+      "title": "HTTP/2 帧、SETTINGS 与 HPACK",
+      "difference_count": 0
+    },
+    {
+      "id": "http2_timing",
+      "title": "HTTP/2 帧时序与 ACK 延迟",
+      "difference_count": 0
+    },
+    {
+      "id": "quic_http3",
+      "title": "QUIC 与 HTTP/3",
+      "difference_count": 0
+    },
+    {
+      "id": "probes",
+      "title": "探针响应",
+      "difference_count": 315
+    }
+  ],
+  "structured_timing": true,
+  "timing_tolerance_ms": 5,
+  "probe_timing": false
+}
