@@ -10,7 +10,7 @@ import (
 	"slices"
 	"strings"
 
-	"ctls/tls-analysis/tlsinspect"
+	"github.com/Jasper344612/network-analysis/tlsinspect"
 )
 
 type TLS12Observation struct {

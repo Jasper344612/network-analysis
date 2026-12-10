@@ -5,8 +5,8 @@ import (
 	"reflect"
 	"testing"
 
-	"ctls/tls-analysis/h2inspect"
-	"ctls/tls-analysis/tlsinspect"
+	"github.com/Jasper344612/network-analysis/h2inspect"
+	"github.com/Jasper344612/network-analysis/tlsinspect"
 )
 
 func TestDistributionVerdicts(t *testing.T) {

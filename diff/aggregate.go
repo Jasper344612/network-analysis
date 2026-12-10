@@ -4,10 +4,10 @@ import (
 	"encoding/json"
 	"fmt"
 
-	"ctls/tls-analysis/h2inspect"
-	"ctls/tls-analysis/probe"
-	"ctls/tls-analysis/timing"
-	"ctls/tls-analysis/tlsinspect"
+	"github.com/Jasper344612/network-analysis/h2inspect"
+	"github.com/Jasper344612/network-analysis/probe"
+	"github.com/Jasper344612/network-analysis/timing"
+	"github.com/Jasper344612/network-analysis/tlsinspect"
 )
 
 type Baseline struct {

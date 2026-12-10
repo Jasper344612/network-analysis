@@ -7,7 +7,7 @@ import (
 	"sort"
 	"time"
 
-	"ctls/tls-analysis/wiretap"
+	"github.com/Jasper344612/network-analysis/wiretap"
 )
 
 type Event struct {

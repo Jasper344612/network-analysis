@@ -7,7 +7,7 @@ import (
 	"strconv"
 	"strings"
 
-	"ctls/tls-analysis/timing"
+	"github.com/Jasper344612/network-analysis/timing"
 )
 
 func compareBaselines(left, right Profile, options Options, add func(string, any, any)) error {

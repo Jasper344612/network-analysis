@@ -4,7 +4,7 @@ import (
 	"strconv"
 	"strings"
 
-	"ctls/tls-analysis/tlsinspect"
+	"github.com/Jasper344612/network-analysis/tlsinspect"
 )
 
 const (

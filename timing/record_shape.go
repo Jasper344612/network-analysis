@@ -1,6 +1,6 @@
 package timing
 
-import "ctls/tls-analysis/tlsinspect"
+import "github.com/Jasper344612/network-analysis/tlsinspect"
 
 const recordRampWindow = 16
 

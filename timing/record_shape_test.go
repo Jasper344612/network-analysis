@@ -5,8 +5,8 @@ import (
 	"slices"
 	"testing"
 
-	"ctls/tls-analysis/tlsinspect"
-	"ctls/tls-analysis/wiretap"
+	"github.com/Jasper344612/network-analysis/tlsinspect"
+	"github.com/Jasper344612/network-analysis/wiretap"
 )
 
 func TestEncryptedRecordCurveLargeFlights(t *testing.T) {

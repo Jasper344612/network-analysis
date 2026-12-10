@@ -7,7 +7,7 @@ import (
 	"net"
 	"time"
 
-	"ctls/tls-analysis/tlsinspect"
+	"github.com/Jasper344612/network-analysis/tlsinspect"
 )
 
 type ResumptionObservation struct {

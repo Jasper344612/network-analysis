@@ -1,4 +1,4 @@
-module ctls/tls-analysis
+module github.com/Jasper344612/network-analysis
 
 go 1.27.4
 

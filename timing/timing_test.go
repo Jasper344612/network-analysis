@@ -6,8 +6,8 @@ import (
 	"testing"
 	"time"
 
-	"ctls/tls-analysis/tlsinspect"
-	"ctls/tls-analysis/wiretap"
+	"github.com/Jasper344612/network-analysis/tlsinspect"
+	"github.com/Jasper344612/network-analysis/wiretap"
 )
 
 func TestChunkRangesMilestonesAndTrafficShape(t *testing.T) {

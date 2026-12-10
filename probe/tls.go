@@ -6,7 +6,7 @@ import (
 	"fmt"
 	"io"
 
-	"ctls/tls-analysis/tlsinspect"
+	"github.com/Jasper344612/network-analysis/tlsinspect"
 )
 
 func tlsServerProbe(name, alpn string, action func(*observer, *tls.Conn) error) func(*observer) error {

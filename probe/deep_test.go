@@ -12,8 +12,8 @@ import (
 	"testing"
 	"time"
 
-	"ctls/tls-analysis/timing"
-	"ctls/tls-analysis/tlsinspect"
+	"github.com/Jasper344612/network-analysis/timing"
+	"github.com/Jasper344612/network-analysis/tlsinspect"
 
 	"golang.org/x/net/http2"
 )

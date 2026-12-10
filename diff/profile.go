@@ -8,13 +8,13 @@ import (
 	"fmt"
 	"os"
 
-	"ctls/tls-analysis/ext"
-	"ctls/tls-analysis/h2inspect"
-	"ctls/tls-analysis/h3inspect"
-	"ctls/tls-analysis/probe"
-	"ctls/tls-analysis/timing"
-	"ctls/tls-analysis/tlsinspect"
-	"ctls/tls-analysis/wiretap"
+	"github.com/Jasper344612/network-analysis/ext"
+	"github.com/Jasper344612/network-analysis/h2inspect"
+	"github.com/Jasper344612/network-analysis/h3inspect"
+	"github.com/Jasper344612/network-analysis/probe"
+	"github.com/Jasper344612/network-analysis/timing"
+	"github.com/Jasper344612/network-analysis/tlsinspect"
+	"github.com/Jasper344612/network-analysis/wiretap"
 
 	"golang.org/x/net/http2"
 )

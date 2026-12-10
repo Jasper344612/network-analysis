@@ -10,8 +10,8 @@ import (
 	"strings"
 	"testing"
 
-	"ctls/tls-analysis/ext"
-	"ctls/tls-analysis/wiretap"
+	"github.com/Jasper344612/network-analysis/ext"
+	"github.com/Jasper344612/network-analysis/wiretap"
 )
 
 func fixture(t *testing.T, name string) []byte {

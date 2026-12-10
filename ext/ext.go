@@ -6,8 +6,8 @@ import (
 	"context"
 	"time"
 
-	"ctls/tls-analysis/timing"
-	"ctls/tls-analysis/wiretap"
+	"github.com/Jasper344612/network-analysis/timing"
+	"github.com/Jasper344612/network-analysis/wiretap"
 )
 
 type PacketTelemetry struct {

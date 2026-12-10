@@ -5,8 +5,8 @@ import (
 	"slices"
 	"sort"
 
-	"ctls/tls-analysis/tlsinspect"
-	"ctls/tls-analysis/wiretap"
+	"github.com/Jasper344612/network-analysis/tlsinspect"
+	"github.com/Jasper344612/network-analysis/wiretap"
 )
 
 // AddTLS correlates the TLS parser's wire offsets with TCP reads.

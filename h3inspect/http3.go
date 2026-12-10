@@ -4,8 +4,8 @@ import (
 	"fmt"
 	"math"
 
-	"ctls/tls-analysis/ext"
-	"ctls/tls-analysis/wiretap"
+	"github.com/Jasper344612/network-analysis/ext"
+	"github.com/Jasper344612/network-analysis/wiretap"
 )
 
 type HTTP3 struct {

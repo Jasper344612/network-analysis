@@ -11,7 +11,7 @@ import (
 	"testing"
 	"time"
 
-	"ctls/tls-analysis/tlsinspect"
+	"github.com/Jasper344612/network-analysis/tlsinspect"
 )
 
 func legacyTestCertificate(t *testing.T) tls.Certificate {

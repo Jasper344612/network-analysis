@@ -1,9 +1,9 @@
 package diff
 
 import (
-	"ctls/tls-analysis/timing"
-	"ctls/tls-analysis/tlsinspect"
-	"ctls/tls-analysis/wiretap"
+	"github.com/Jasper344612/network-analysis/timing"
+	"github.com/Jasper344612/network-analysis/tlsinspect"
+	"github.com/Jasper344612/network-analysis/wiretap"
 )
 
 // Build the public view before comparing anything, including nested values and

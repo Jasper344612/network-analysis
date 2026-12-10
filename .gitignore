@@ -4,5 +4,5 @@
 *.pem
 *.key
 *.trace.tmp
-tls-analysis
+/network-analysis
 .DS_Store

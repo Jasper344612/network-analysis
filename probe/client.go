@@ -11,7 +11,7 @@ import (
 	"slices"
 	"time"
 
-	"ctls/tls-analysis/tlsinspect"
+	"github.com/Jasper344612/network-analysis/tlsinspect"
 )
 
 // ClientCase is a local test peer's behavior on one accepted TCP connection.

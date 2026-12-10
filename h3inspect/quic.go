@@ -6,9 +6,9 @@ import (
 	"fmt"
 	"slices"
 
-	"ctls/tls-analysis/ext"
-	"ctls/tls-analysis/timing"
-	"ctls/tls-analysis/wiretap"
+	"github.com/Jasper344612/network-analysis/ext"
+	"github.com/Jasper344612/network-analysis/timing"
+	"github.com/Jasper344612/network-analysis/wiretap"
 )
 
 type Profile struct {

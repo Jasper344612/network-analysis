@@ -6,7 +6,7 @@ import (
 	"maps"
 	"slices"
 
-	"ctls/tls-analysis/probe"
+	"github.com/Jasper344612/network-analysis/probe"
 )
 
 type probeID struct{ role, caseID string }

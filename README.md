@@ -1,18 +1,18 @@
-# tls-analysis
+# network-analysis
 
-`tls-analysis` 在客户端和 TLS 服务端之间代理 TCP 连接，按连接保留两边实际传输的字节。没有 key log 时可以查看 TLS Record、明文握手和 Alert。有 TLS 1.3 key log 时，还可以还原加密后的握手、Alert 和应用明文，并按线上顺序解出 HTTP/2 帧和头字段。也可以离线读取 UDP Trace，解析 QUIC Initial 和另行提供的 HTTP/3 应用流。
+`network-analysis` 在客户端和 TLS 服务端之间代理 TCP 连接，按连接保留两边实际传输的字节。没有 key log 时可以查看 TLS Record、明文握手和 Alert。有 TLS 1.3 key log 时，还可以还原加密后的握手、Alert 和应用明文，并按线上顺序解出 HTTP/2 帧和头字段。也可以离线读取 UDP Trace，解析 QUIC Initial 和另行提供的 HTTP/3 应用流。
 
 | 目录 | 职责 |
 | --- | --- |
-| `tls-analysis/wiretap` | 透明转发 TCP，记录每次读取的方向、字节和相对纳秒时间。保存 EOF、FIN 转发、RST 和其他错误。 |
-| `tls-analysis/tlsinspect` | 记录 Record 和握手的字节范围，生成 JA3、JA4、JA4S，使用 key log 解密 TLS 1.3。 |
-| `tls-analysis/timing` | 索引双向读块和事件，统计分片、里程碑、关闭间隔和流量形态，支持聚合多条 Trace。 |
-| `tls-analysis/h2inspect` | 解析 preface、帧、HPACK 和多流交错，生成 Akamai 指纹并配对 SETTINGS 和 PING ACK。 |
-| `tls-analysis/h3inspect` | 解析 QUIC v1/v2 Initial、Transport Parameters 和 HTTP/3 明文流。 |
-| `tls-analysis/probe` | 双向主动探针，覆盖 TLS 1.2 / 1.3 握手、静默、密文认证失败以及 HTTP/1.1 与 HTTP/2 行为。 |
-| `tls-analysis/diff` | 把 Trace 转成 Profile，聚合多份样本并生成 JSON 或 Markdown 差分。 |
-| `tls-analysis/cmd/tls-analysis` | 提供命令行入口和本地基线演示。 |
-| `tls-analysis/ext` | 定义包级遥测、H3/QUIC 解析和流量整形的接入接口。 |
+| `wiretap` | 透明转发 TCP，记录每次读取的方向、字节和相对纳秒时间。保存 EOF、FIN 转发、RST 和其他错误。 |
+| `tlsinspect` | 记录 Record 和握手的字节范围，生成 JA3、JA4、JA4S，使用 key log 解密 TLS 1.3。 |
+| `timing` | 索引双向读块和事件，统计分片、里程碑、关闭间隔和流量形态，支持聚合多条 Trace。 |
+| `h2inspect` | 解析 preface、帧、HPACK 和多流交错，生成 Akamai 指纹并配对 SETTINGS 和 PING ACK。 |
+| `h3inspect` | 解析 QUIC v1/v2 Initial、Transport Parameters 和 HTTP/3 明文流。 |
+| `probe` | 双向主动探针，覆盖 TLS 1.2 / 1.3 握手、静默、密文认证失败以及 HTTP/1.1 与 HTTP/2 行为。 |
+| `diff` | 把 Trace 转成 Profile，聚合多份样本并生成 JSON 或 Markdown 差分。 |
+| `cmd/network-analysis` | 提供命令行入口和本地基线演示。 |
+| `ext` | 定义包级遥测、H3/QUIC 解析和流量整形的接入接口。 |
 
 TLS 1.3 使用 ClientHello Random 匹配双向密钥，支持 AES-128-GCM、AES-256-GCM 和 ChaCha20-Poly1305。TLS 1.2 可用 key log 的 `CLIENT_RANDOM` 主密钥解密 AES-GCM 和 ChaCha20-Poly1305 记录，提取 Finished、Alert 和应用明文。Profile 标明会话和各方向的解密状态。`full` 表示抓包中可识别的加密 Record 全部通过认证，`partial` 表示抓包截断或有 Record 无法解密，`no_keylog` 表示缺少匹配的密钥记录。`tls12_unsupported` 表示缺少 TLS 1.2 主密钥、套件未覆盖或版本更早，此时只解析明文字段，`cipher_unsupported` 表示套件不在解密范围内，`unknown` 表示协商信息不足。TLS 1.3 的 0-RTT 应用负载保留外层 Record 信息。握手中可以分别查看客户端的 `early_data` 提议和服务端在 EncryptedExtensions 中确认的接收状态。
 
@@ -36,8 +36,8 @@ TLS 1.3 使用 ClientHello Random 匹配双向密钥，支持 AES-128-GCM、AES-
 go test ./...
 go vet ./...
 go test -race ./...
-go build -o /tmp/ctls-tls-analysis ./tls-analysis/cmd/tls-analysis
-BIN=/tmp/ctls-tls-analysis
+go build -o /tmp/network-analysis ./cmd/network-analysis
+BIN=/tmp/network-analysis
 "$BIN" demo-baseline -out baseline.md
 ```
 
@@ -48,7 +48,7 @@ BIN=/tmp/ctls-tls-analysis
 先在一个终端启动代理。以 `example.com` 为例，替换成有受信任证书的测试服务域名也可以。
 
 ```sh
-BIN=/tmp/ctls-tls-analysis
+BIN=/tmp/network-analysis
 "$BIN" capture -listen 127.0.0.1:8443 -target example.com:443 \
   -max-conns 0 -out-dir chrome-capture -keylog "$PWD/chrome.keys"
 ```
@@ -114,7 +114,7 @@ UDP Trace 沿用版本 `1` 的 JSON 格式，顶层设置 `"network": "udp"`。�
 "$BIN" diff -mode full a.h3.profile.json b.h3.profile.json
 ```
 
-QUIC v1/v2 的 Initial 密钥由公开版本盐和客户端首个 Initial 的 DCID 派生。可以查看双向 Initial 包长、Token 长度、解密后尾部 Padding、ClientHello/ServerHello，以及 ClientHello 中 Transport Parameters 的 ID 顺序、原始值、已知整数值和 GREASE。可复用仓库的 [RFC 测试向量](./tls-analysis/h3inspect/testdata) 检查内置解析。参考 [RFC 9000](https://www.rfc-editor.org/rfc/rfc9000.html)、[RFC 9001](https://www.rfc-editor.org/rfc/rfc9001.html) 和 [RFC 9369](https://www.rfc-editor.org/rfc/rfc9369.html)。
+QUIC v1/v2 的 Initial 密钥由公开版本盐和客户端首个 Initial 的 DCID 派生。可以查看双向 Initial 包长、Token 长度、解密后尾部 Padding、ClientHello/ServerHello，以及 ClientHello 中 Transport Parameters 的 ID 顺序、原始值、已知整数值和 GREASE。可复用仓库的 [RFC 测试向量](./h3inspect/testdata) 检查内置解析。参考 [RFC 9000](https://www.rfc-editor.org/rfc/rfc9000.html)、[RFC 9001](https://www.rfc-editor.org/rfc/rfc9001.html) 和 [RFC 9369](https://www.rfc-editor.org/rfc/rfc9369.html)。
 
 `-h3-streams` 读取 JSON 数组，每项给出方向、QUIC stream ID 和从偏移 0 开始的已解密、已重组字节。下面的单向控制流包含一条 SETTINGS，其中参数 1 的值为 8。
 
@@ -150,7 +150,7 @@ docker run --rm -p 127.0.0.1:9443:443 \
 在另一个终端运行服务端探针。常规单连接用例独立拨号。会话恢复用例使用两次拨号。将第二个地址换成 Go `crypto/tls` 服务端或另一套 Nginx 配置。
 
 ```sh
-BIN=/tmp/ctls-tls-analysis
+BIN=/tmp/network-analysis
 "$BIN" probe-server -target 127.0.0.1:9443 -server-name localhost -parallel 4 -timeout 2s -out nginx.probes.json
 "$BIN" probe-server -target 127.0.0.1:9444 -timeout 2s -out other.probes.json
 "$BIN" diff -format md nginx.probes.json other.probes.json
@@ -209,7 +209,7 @@ BIN=/tmp/ctls-tls-analysis
 ### 测试客户端
 
 ```sh
-BIN=/tmp/ctls-tls-analysis
+BIN=/tmp/network-analysis
 "$BIN" probe-client -driver go-std -parallel 4 -out go.probes.json
 "$BIN" probe-client -driver utls-chrome -parallel 4 -out utls.probes.json
 "$BIN" diff -out clients.md go.probes.json utls.probes.json

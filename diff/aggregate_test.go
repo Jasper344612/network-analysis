@@ -5,10 +5,10 @@ import (
 	"strings"
 	"testing"
 
-	"ctls/tls-analysis/probe"
-	"ctls/tls-analysis/timing"
-	"ctls/tls-analysis/tlsinspect"
-	"ctls/tls-analysis/wiretap"
+	"github.com/Jasper344612/network-analysis/probe"
+	"github.com/Jasper344612/network-analysis/timing"
+	"github.com/Jasper344612/network-analysis/tlsinspect"
+	"github.com/Jasper344612/network-analysis/wiretap"
 )
 
 func TestAggregateProfile(t *testing.T) {

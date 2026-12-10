@@ -6,7 +6,7 @@ import (
 	"fmt"
 	"slices"
 
-	"ctls/tls-analysis/tlsinspect"
+	"github.com/Jasper344612/network-analysis/tlsinspect"
 )
 
 const maxCryptoBytes = 1 << 20
