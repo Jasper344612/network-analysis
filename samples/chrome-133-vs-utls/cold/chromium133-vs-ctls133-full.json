@@ -3,7 +3,7 @@
   "left": {
     "tls_record_counts": {
       "c2s": 6,
-      "s2c": 11
+      "s2c": 13
     },
     "h2_frame_counts": {
       "c2s": 4,
@@ -21,8 +21,8 @@
     "ack_pairs": 2,
     "decryption_status": "full",
     "ja3": {
-      "string": "771,4865-4866-4867-49195-49199-49196-49200-52393-52392-49171-49172-156-157-47-53,45-35-23-11-16-10-18-5-65281-43-51-27-17613-65037-0-13,4588-29-23-24,0",
-      "md5": "733ab3e487cde485502abee0dbc98218"
+      "string": "771,4865-4866-4867-49195-49199-49196-49200-52393-52392-49171-49172-156-157-47-53,18-45-13-27-35-11-17613-10-23-51-43-5-0-65281-16-65037,4588-29-23-24,0",
+      "md5": "14b9dcd0390a9b3fb03c349ed19bdef7"
     },
     "ja4": "t13d1516h2_8daaf6152771_d8a2da3f94cd",
     "ja4s": "t130200_1301_a56c5b993250",
@@ -31,7 +31,7 @@
   "right": {
     "tls_record_counts": {
       "c2s": 6,
-      "s2c": 11
+      "s2c": 13
     },
     "h2_frame_counts": {
       "c2s": 4,
@@ -42,15 +42,15 @@
       "s2c": 5
     },
     "chunk_counts": {
-      "c2s": 4,
-      "s2c": 4
+      "c2s": 5,
+      "s2c": 5
     },
     "probe_count": 0,
     "ack_pairs": 2,
     "decryption_status": "full",
     "ja3": {
-      "string": "771,4865-4866-4867-49195-49199-49196-49200-52393-52392-49171-49172-156-157-47-53,65037-17613-51-16-43-65281-11-45-5-0-13-23-10-18-27-35,4588-29-23-24,0",
-      "md5": "38200f90d40141b427328c51233ff66e"
+      "string": "771,4865-4866-4867-49195-49199-49196-49200-52393-52392-49171-49172-156-157-47-53,16-65037-17613-11-65281-43-5-45-27-51-0-35-23-13-18-10,4588-29-23-24,0",
+      "md5": "38ed80be978d188be9d7797b6a17f7c0"
     },
     "ja4": "t13d1516h2_8daaf6152771_d8a2da3f94cd",
     "ja4s": "t130200_1301_a56c5b993250",
@@ -61,474 +61,164 @@
       "path": "h2.c2s.frames[0].complete_ns",
       "kind": "timing",
       "section": "http2_timing",
-      "left": 17551542,
-      "right": 3024250
+      "left": 8510333,
+      "right": 1389250
     },
     {
       "path": "h2.c2s.frames[0].first_seen_ns",
       "kind": "timing",
       "section": "http2_timing",
-      "left": 17551542,
-      "right": 3024250
+      "left": 8510333,
+      "right": 1389250
     },
     {
       "path": "h2.c2s.frames[1].complete_ns",
       "kind": "timing",
       "section": "http2_timing",
-      "left": 17551542,
-      "right": 3024250
+      "left": 8510333,
+      "right": 1389250
     },
     {
       "path": "h2.c2s.frames[1].first_seen_ns",
       "kind": "timing",
       "section": "http2_timing",
-      "left": 17551542,
-      "right": 3024250
+      "left": 8510333,
+      "right": 1389250
     },
     {
       "path": "h2.c2s.frames[2].complete_ns",
       "kind": "timing",
       "section": "http2_timing",
-      "left": 18003375,
-      "right": 3024250
+      "left": 9334458,
+      "right": 1432250
     },
     {
       "path": "h2.c2s.frames[2].first_seen_ns",
       "kind": "timing",
       "section": "http2_timing",
-      "left": 18003375,
-      "right": 3024250
-    },
-    {
-      "path": "h2.c2s.frames[2].header_encodings[4].name_huffman",
-      "kind": "deterministic",
-      "section": "http2",
-      "left": true,
-      "right": null
-    },
-    {
-      "path": "h2.c2s.frames[2].header_encodings[6].name_huffman",
-      "kind": "deterministic",
-      "section": "http2",
-      "left": true,
-      "right": null
-    },
-    {
-      "path": "h2.c2s.frames[2].header_encodings[7].name_huffman",
-      "kind": "deterministic",
-      "section": "http2",
-      "left": true,
-      "right": null
-    },
-    {
-      "path": "h2.c2s.frames[2].header_encodings[7].value_huffman",
-      "kind": "deterministic",
-      "section": "http2",
-      "left": null,
-      "right": true
-    },
-    {
-      "path": "h2.c2s.frames[2].header_encodings[8].value_huffman",
-      "kind": "deterministic",
-      "section": "http2",
-      "left": null,
-      "right": true
-    },
-    {
-      "path": "h2.c2s.frames[2].header_encodings[9].name_huffman",
-      "kind": "deterministic",
-      "section": "http2",
-      "left": null,
-      "right": true
-    },
-    {
-      "path": "h2.c2s.frames[2].header_encodings[10].value_huffman",
-      "kind": "deterministic",
-      "section": "http2",
-      "left": null,
-      "right": true
-    },
-    {
-      "path": "h2.c2s.frames[2].header_encodings[11].name_huffman",
-      "kind": "deterministic",
-      "section": "http2",
-      "left": null,
-      "right": true
-    },
-    {
-      "path": "h2.c2s.frames[2].header_encodings[11].value_huffman",
-      "kind": "deterministic",
-      "section": "http2",
-      "left": true,
-      "right": null
-    },
-    {
-      "path": "h2.c2s.frames[2].header_encodings[12].name_huffman",
-      "kind": "deterministic",
-      "section": "http2",
-      "left": null,
-      "right": true
-    },
-    {
-      "path": "h2.c2s.frames[2].header_encodings[12].value_huffman",
-      "kind": "deterministic",
-      "section": "http2",
-      "left": true,
-      "right": null
-    },
-    {
-      "path": "h2.c2s.frames[2].header_encodings[15].value_huffman",
-      "kind": "deterministic",
-      "section": "http2",
-      "left": null,
-      "right": true
-    },
-    {
-      "path": "h2.c2s.frames[2].header_encodings[16].value_huffman",
-      "kind": "deterministic",
-      "section": "http2",
-      "left": true,
-      "right": null
-    },
-    {
-      "path": "h2.c2s.frames[2].header_encodings[17].name_huffman",
-      "kind": "deterministic",
-      "section": "http2",
-      "left": null,
-      "right": true
-    },
-    {
-      "path": "h2.c2s.frames[2].header_encodings[17].value_huffman",
-      "kind": "deterministic",
-      "section": "http2",
-      "left": true,
-      "right": null
-    },
-    {
-      "path": "h2.c2s.frames[2].header_encodings[18].name_huffman",
-      "kind": "deterministic",
-      "section": "http2",
-      "left": true,
-      "right": null
-    },
-    {
-      "path": "h2.c2s.frames[2].headers[4].name",
-      "kind": "deterministic",
-      "section": "http2",
-      "left": "pragma",
-      "right": "accept"
-    },
-    {
-      "path": "h2.c2s.frames[2].headers[4].value",
-      "kind": "deterministic",
-      "section": "http2",
-      "left": "no-cache",
-      "right": "text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7"
-    },
-    {
-      "path": "h2.c2s.frames[2].headers[5].name",
-      "kind": "deterministic",
-      "section": "http2",
-      "left": "cache-control",
-      "right": "accept-encoding"
-    },
-    {
-      "path": "h2.c2s.frames[2].headers[5].value",
-      "kind": "deterministic",
-      "section": "http2",
-      "left": "no-cache",
-      "right": "gzip, deflate, br, zstd"
-    },
-    {
-      "path": "h2.c2s.frames[2].headers[6].name",
-      "kind": "deterministic",
-      "section": "http2",
-      "left": "sec-ch-ua",
-      "right": "accept-language"
-    },
-    {
-      "path": "h2.c2s.frames[2].headers[6].value",
-      "kind": "deterministic",
-      "section": "http2",
-      "left": "\"Chromium\";v=\"133\", \"Not(A:Brand\";v=\"99\"",
-      "right": "zh-CN,zh;q=0.9"
-    },
-    {
-      "path": "h2.c2s.frames[2].headers[7].name",
-      "kind": "deterministic",
-      "section": "http2",
-      "left": "sec-ch-ua-mobile",
-      "right": "cache-control"
-    },
-    {
-      "path": "h2.c2s.frames[2].headers[7].value",
-      "kind": "deterministic",
-      "section": "http2",
-      "left": "?0",
-      "right": "no-cache"
-    },
-    {
-      "path": "h2.c2s.frames[2].headers[8].name",
-      "kind": "deterministic",
-      "section": "http2",
-      "left": "sec-ch-ua-platform",
-      "right": "pragma"
-    },
-    {
-      "path": "h2.c2s.frames[2].headers[8].value",
-      "kind": "deterministic",
-      "section": "http2",
-      "left": "\"macOS\"",
-      "right": "no-cache"
-    },
-    {
-      "path": "h2.c2s.frames[2].headers[9].name",
-      "kind": "deterministic",
-      "section": "http2",
-      "left": "accept-language",
-      "right": "priority"
-    },
-    {
-      "path": "h2.c2s.frames[2].headers[9].value",
-      "kind": "deterministic",
-      "section": "http2",
-      "left": "zh-CN,zh;q=0.9",
-      "right": "u=0, i"
-    },
-    {
-      "path": "h2.c2s.frames[2].headers[10].name",
-      "kind": "deterministic",
-      "section": "http2",
-      "left": "upgrade-insecure-requests",
-      "right": "sec-ch-ua"
-    },
-    {
-      "path": "h2.c2s.frames[2].headers[10].value",
-      "kind": "deterministic",
-      "section": "http2",
-      "left": "1",
-      "right": "\"Chromium\";v=\"133\", \"Not(A:Brand\";v=\"99\""
-    },
-    {
-      "path": "h2.c2s.frames[2].headers[11].name",
-      "kind": "deterministic",
-      "section": "http2",
-      "left": "user-agent",
-      "right": "sec-ch-ua-mobile"
-    },
-    {
-      "path": "h2.c2s.frames[2].headers[11].value",
-      "kind": "deterministic",
-      "section": "http2",
-      "left": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/133.0.0.0 Safari/537.36",
-      "right": "?0"
-    },
-    {
-      "path": "h2.c2s.frames[2].headers[12].name",
-      "kind": "deterministic",
-      "section": "http2",
-      "left": "accept",
-      "right": "sec-ch-ua-platform"
-    },
-    {
-      "path": "h2.c2s.frames[2].headers[12].value",
-      "kind": "deterministic",
-      "section": "http2",
-      "left": "text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7",
-      "right": "\"macOS\""
-    },
-    {
-      "path": "h2.c2s.frames[2].headers[13].name",
-      "kind": "deterministic",
-      "section": "http2",
-      "left": "sec-fetch-site",
-      "right": "sec-fetch-dest"
-    },
-    {
-      "path": "h2.c2s.frames[2].headers[13].value",
-      "kind": "deterministic",
-      "section": "http2",
-      "left": "none",
-      "right": "document"
-    },
-    {
-      "path": "h2.c2s.frames[2].headers[15].name",
-      "kind": "deterministic",
-      "section": "http2",
-      "left": "sec-fetch-user",
-      "right": "sec-fetch-site"
-    },
-    {
-      "path": "h2.c2s.frames[2].headers[15].value",
-      "kind": "deterministic",
-      "section": "http2",
-      "left": "?1",
-      "right": "none"
-    },
-    {
-      "path": "h2.c2s.frames[2].headers[16].name",
-      "kind": "deterministic",
-      "section": "http2",
-      "left": "sec-fetch-dest",
-      "right": "sec-fetch-user"
-    },
-    {
-      "path": "h2.c2s.frames[2].headers[16].value",
-      "kind": "deterministic",
-      "section": "http2",
-      "left": "document",
-      "right": "?1"
-    },
-    {
-      "path": "h2.c2s.frames[2].headers[17].name",
-      "kind": "deterministic",
-      "section": "http2",
-      "left": "accept-encoding",
-      "right": "upgrade-insecure-requests"
-    },
-    {
-      "path": "h2.c2s.frames[2].headers[17].value",
-      "kind": "deterministic",
-      "section": "http2",
-      "left": "gzip, deflate, br, zstd",
-      "right": "1"
-    },
-    {
-      "path": "h2.c2s.frames[2].headers[18].name",
-      "kind": "deterministic",
-      "section": "http2",
-      "left": "priority",
-      "right": "user-agent"
-    },
-    {
-      "path": "h2.c2s.frames[2].headers[18].value",
-      "kind": "deterministic",
-      "section": "http2",
-      "left": "u=0, i",
-      "right": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/133.0.0.0 Safari/537.36"
-    },
-    {
-      "path": "h2.c2s.frames[2].regular_header_order",
-      "kind": "deterministic",
-      "section": "http2",
-      "left": [
-        "pragma",
-        "cache-control",
-        "sec-ch-ua",
-        "sec-ch-ua-mobile",
-        "sec-ch-ua-platform",
-        "accept-language",
-        "upgrade-insecure-requests",
-        "user-agent",
-        "accept",
-        "sec-fetch-site",
-        "sec-fetch-mode",
-        "sec-fetch-user",
-        "sec-fetch-dest",
-        "accept-encoding",
-        "priority"
-      ],
-      "right": [
-        "accept",
-        "accept-encoding",
-        "accept-language",
-        "cache-control",
-        "pragma",
-        "priority",
-        "sec-ch-ua",
-        "sec-ch-ua-mobile",
-        "sec-ch-ua-platform",
-        "sec-fetch-dest",
-        "sec-fetch-mode",
-        "sec-fetch-site",
-        "sec-fetch-user",
-        "upgrade-insecure-requests",
-        "user-agent"
-      ]
+      "left": 9334458,
+      "right": 1432250
     },
     {
       "path": "h2.c2s.frames[3].complete_ns",
       "kind": "timing",
       "section": "http2_timing",
-      "left": 18003375,
-      "right": 3191000
+      "left": 9334458,
+      "right": 1536959
     },
     {
       "path": "h2.c2s.frames[3].first_seen_ns",
       "kind": "timing",
       "section": "http2_timing",
-      "left": 18003375,
-      "right": 3191000
+      "left": 9334458,
+      "right": 1536959
     },
     {
       "path": "h2.s2c.frames[0].complete_ns",
       "kind": "timing",
       "section": "http2_timing",
-      "left": 17786792,
-      "right": 3118375
+      "left": 8579458,
+      "right": 1454667
     },
     {
       "path": "h2.s2c.frames[0].first_seen_ns",
       "kind": "timing",
       "section": "http2_timing",
-      "left": 17786792,
-      "right": 3118375
+      "left": 8579458,
+      "right": 1454667
     },
     {
       "path": "h2.s2c.frames[1].complete_ns",
       "kind": "timing",
       "section": "http2_timing",
-      "left": 17934542,
-      "right": 3118375
+      "left": 8589000,
+      "right": 1462167
     },
     {
       "path": "h2.s2c.frames[1].first_seen_ns",
       "kind": "timing",
       "section": "http2_timing",
-      "left": 17934542,
-      "right": 3118375
+      "left": 8589000,
+      "right": 1462167
     },
     {
       "path": "h2.s2c.frames[2].complete_ns",
       "kind": "timing",
       "section": "http2_timing",
-      "left": 19672208,
-      "right": 3200083
+      "left": 9484042,
+      "right": 1527167
     },
     {
       "path": "h2.s2c.frames[2].first_seen_ns",
       "kind": "timing",
       "section": "http2_timing",
-      "left": 19672208,
-      "right": 3200083
+      "left": 9484042,
+      "right": 1527167
     },
     {
       "path": "h2.s2c.frames[3].complete_ns",
       "kind": "timing",
       "section": "http2_timing",
-      "left": 19672208,
-      "right": 3200083
+      "left": 9484042,
+      "right": 1527167
     },
     {
       "path": "h2.s2c.frames[3].first_seen_ns",
       "kind": "timing",
       "section": "http2_timing",
-      "left": 19672208,
-      "right": 3200083
+      "left": 9484042,
+      "right": 1527167
     },
     {
       "path": "h2.s2c.frames[4].complete_ns",
       "kind": "timing",
       "section": "http2_timing",
-      "left": 19672208,
-      "right": 3200083
+      "left": 9484042,
+      "right": 1527167
     },
     {
       "path": "h2.s2c.frames[4].first_seen_ns",
       "kind": "timing",
       "section": "http2_timing",
-      "left": 19672208,
-      "right": 3200083
+      "left": 9484042,
+      "right": 1527167
+    },
+    {
+      "path": "timing.alert_to_close[0].close_direction",
+      "kind": "timing",
+      "section": "timing",
+      "left": "c2s",
+      "right": "s2c"
+    },
+    {
+      "path": "timing.alert_to_close[1]",
+      "kind": "timing",
+      "section": "timing",
+      "left": {
+        "alert_code": 0,
+        "alert_direction": "s2c",
+        "close_direction": "s2c",
+        "close_event_index": 9,
+        "close_kind": "eof",
+        "delay_ns": 18916,
+        "record_index": 12
+      },
+      "right": null
+    },
+    {
+      "path": "timing.alert_to_close[2]",
+      "kind": "timing",
+      "section": "timing",
+      "left": {
+        "alert_code": 0,
+        "alert_direction": "s2c",
+        "close_direction": "s2c",
+        "close_event_index": 10,
+        "close_kind": "fin",
+        "delay_ns": 39250,
+        "record_index": 12
+      },
+      "right": null
     },
     {
       "path": "timing.directions.c2s.chunk_lengths",
@@ -538,196 +228,152 @@
         1783,
         64,
         98,
-        528
+        514
       ],
       "right": [
-        1815,
+        1783,
         64,
-        595,
+        98,
+        483,
         31
       ]
-    },
-    {
-      "path": "timing.directions.c2s.chunks[0].byte_end",
-      "kind": "timing",
-      "section": "timing",
-      "left": 1783,
-      "right": 1815
-    },
-    {
-      "path": "timing.directions.c2s.chunks[1].byte_end",
-      "kind": "timing",
-      "section": "timing",
-      "left": 1847,
-      "right": 1879
-    },
-    {
-      "path": "timing.directions.c2s.chunks[1].byte_start",
-      "kind": "timing",
-      "section": "timing",
-      "left": 1783,
-      "right": 1815
     },
     {
       "path": "timing.directions.c2s.chunks[1].time_ns",
       "kind": "timing",
       "section": "timing",
-      "left": 17155917,
-      "right": 2816250
-    },
-    {
-      "path": "timing.directions.c2s.chunks[2].byte_end",
-      "kind": "timing",
-      "section": "timing",
-      "left": 1945,
-      "right": 2474
-    },
-    {
-      "path": "timing.directions.c2s.chunks[2].byte_start",
-      "kind": "timing",
-      "section": "timing",
-      "left": 1847,
-      "right": 1879
+      "left": 8168042,
+      "right": 1338625
     },
     {
       "path": "timing.directions.c2s.chunks[2].time_ns",
       "kind": "timing",
       "section": "timing",
-      "left": 17551542,
-      "right": 3024250
+      "left": 8510333,
+      "right": 1389250
     },
     {
       "path": "timing.directions.c2s.chunks[3].byte_end",
       "kind": "timing",
       "section": "timing",
-      "left": 2473,
-      "right": 2505
-    },
-    {
-      "path": "timing.directions.c2s.chunks[3].byte_start",
-      "kind": "timing",
-      "section": "timing",
-      "left": 1945,
-      "right": 2474
+      "left": 2459,
+      "right": 2428
     },
     {
       "path": "timing.directions.c2s.chunks[3].chunk_index",
       "kind": "timing",
       "section": "timing",
       "left": 6,
-      "right": 5
+      "right": 4
     },
     {
       "path": "timing.directions.c2s.chunks[3].event_index",
       "kind": "timing",
       "section": "timing",
       "left": 6,
-      "right": 5
+      "right": 4
     },
     {
       "path": "timing.directions.c2s.chunks[3].time_ns",
       "kind": "timing",
       "section": "timing",
-      "left": 18003375,
-      "right": 3191000
+      "left": 9334458,
+      "right": 1432250
+    },
+    {
+      "path": "timing.directions.c2s.chunks[4]",
+      "kind": "timing",
+      "section": "timing",
+      "left": null,
+      "right": {
+        "byte_end": 2459,
+        "byte_start": 2428,
+        "chunk_index": 8,
+        "event_index": 8,
+        "time_ns": 1536959
+      }
     },
     {
       "path": "timing.directions.c2s.milestones.client_finished.complete_ns",
       "kind": "timing",
       "section": "timing",
-      "left": 17155917,
-      "right": 2816250
+      "left": 8168042,
+      "right": 1338625
     },
     {
       "path": "timing.directions.c2s.milestones.client_finished.first_seen_ns",
       "kind": "timing",
       "section": "timing",
-      "left": 17155917,
-      "right": 2816250
+      "left": 8168042,
+      "right": 1338625
     },
     {
       "path": "timing.directions.c2s.milestones.encrypted_flight.complete_ns",
       "kind": "timing",
       "section": "timing",
-      "left": 17155917,
-      "right": 2816250
+      "left": 8168042,
+      "right": 1338625
     },
     {
       "path": "timing.directions.c2s.milestones.encrypted_flight.first_seen_ns",
       "kind": "timing",
       "section": "timing",
-      "left": 17155917,
-      "right": 2816250
-    },
-    {
-      "path": "timing.directions.c2s.milestones.eof.complete_ns",
-      "kind": "timing",
-      "section": "timing",
-      "left": 21306292,
-      "right": 3455708
-    },
-    {
-      "path": "timing.directions.c2s.milestones.eof.first_seen_ns",
-      "kind": "timing",
-      "section": "timing",
-      "left": 21306292,
-      "right": 3455708
-    },
-    {
-      "path": "timing.directions.c2s.milestones.fin.complete_ns",
-      "kind": "timing",
-      "section": "timing",
-      "left": 21325792,
-      "right": 3463958
-    },
-    {
-      "path": "timing.directions.c2s.milestones.fin.first_seen_ns",
-      "kind": "timing",
-      "section": "timing",
-      "left": 21325792,
-      "right": 3463958
+      "left": 8168042,
+      "right": 1338625
     },
     {
       "path": "timing.directions.c2s.milestones.first_app_data.complete_ns",
       "kind": "timing",
       "section": "timing",
-      "left": 17551542,
-      "right": 3024250
+      "left": 8510333,
+      "right": 1389250
     },
     {
       "path": "timing.directions.c2s.milestones.first_app_data.first_seen_ns",
       "kind": "timing",
       "section": "timing",
-      "left": 17551542,
-      "right": 3024250
+      "left": 8510333,
+      "right": 1389250
     },
     {
       "path": "timing.directions.c2s.milestones.first_h2_preface.complete_ns",
       "kind": "timing",
       "section": "timing",
-      "left": 17551542,
-      "right": 3024250
+      "left": 8510333,
+      "right": 1389250
     },
     {
       "path": "timing.directions.c2s.milestones.first_h2_preface.first_seen_ns",
       "kind": "timing",
       "section": "timing",
-      "left": 17551542,
-      "right": 3024250
+      "left": 8510333,
+      "right": 1389250
     },
     {
       "path": "timing.directions.c2s.milestones.first_h2_settings.complete_ns",
       "kind": "timing",
       "section": "timing",
-      "left": 17551542,
-      "right": 3024250
+      "left": 8510333,
+      "right": 1389250
     },
     {
       "path": "timing.directions.c2s.milestones.first_h2_settings.first_seen_ns",
       "kind": "timing",
       "section": "timing",
-      "left": 17551542,
-      "right": 3024250
+      "left": 8510333,
+      "right": 1389250
+    },
+    {
+      "path": "timing.directions.c2s.milestones.rst",
+      "kind": "timing",
+      "section": "timing",
+      "left": {
+        "complete_event_index": 11,
+        "complete_ns": 10999250,
+        "first_event_index": 11,
+        "first_seen_ns": 10999250
+      },
+      "right": null
     },
     {
       "path": "timing.directions.c2s.records_per_chunk",
@@ -742,7 +388,8 @@
       "right": [
         1,
         2,
-        2,
+        1,
+        1,
         1
       ]
     },
@@ -759,7 +406,8 @@
       "right": [
         1,
         2,
-        2,
+        1,
+        1,
         1
       ]
     },
@@ -768,53 +416,75 @@
       "kind": "timing",
       "section": "timing",
       "left": [
-        1999,
+        1956,
+        37,
         31,
-        31,
-        165,
+        186,
         24
       ],
       "right": [
-        1999,
-        62,
-        165,
+        1955,
+        37,
+        31,
+        186,
         24
       ]
     },
     {
-      "path": "timing.directions.s2c.chunks[0].time_ns",
+      "path": "timing.directions.s2c.chunks[0].byte_end",
       "kind": "timing",
       "section": "timing",
-      "left": 13449500,
-      "right": 2347000
+      "left": 1956,
+      "right": 1955
     },
     {
       "path": "timing.directions.s2c.chunks[1].byte_end",
       "kind": "timing",
       "section": "timing",
-      "left": 2030,
-      "right": 2061
+      "left": 1993,
+      "right": 1992
+    },
+    {
+      "path": "timing.directions.s2c.chunks[1].byte_start",
+      "kind": "timing",
+      "section": "timing",
+      "left": 1956,
+      "right": 1955
+    },
+    {
+      "path": "timing.directions.s2c.chunks[1].chunk_index",
+      "kind": "timing",
+      "section": "timing",
+      "left": 4,
+      "right": 5
+    },
+    {
+      "path": "timing.directions.s2c.chunks[1].event_index",
+      "kind": "timing",
+      "section": "timing",
+      "left": 4,
+      "right": 5
     },
     {
       "path": "timing.directions.s2c.chunks[1].time_ns",
       "kind": "timing",
       "section": "timing",
-      "left": 17786792,
-      "right": 3118375
+      "left": 8579458,
+      "right": 1454667
     },
     {
       "path": "timing.directions.s2c.chunks[2].byte_end",
       "kind": "timing",
       "section": "timing",
-      "left": 2061,
-      "right": 2226
+      "left": 2024,
+      "right": 2023
     },
     {
       "path": "timing.directions.s2c.chunks[2].byte_start",
       "kind": "timing",
       "section": "timing",
-      "left": 2030,
-      "right": 2061
+      "left": 1993,
+      "right": 1992
     },
     {
       "path": "timing.directions.s2c.chunks[2].chunk_index",
@@ -834,253 +504,188 @@
       "path": "timing.directions.s2c.chunks[2].time_ns",
       "kind": "timing",
       "section": "timing",
-      "left": 17934542,
-      "right": 3200083
+      "left": 8589000,
+      "right": 1462167
     },
     {
       "path": "timing.directions.s2c.chunks[3].byte_end",
       "kind": "timing",
       "section": "timing",
-      "left": 2226,
-      "right": 2250
+      "left": 2210,
+      "right": 2209
     },
     {
       "path": "timing.directions.s2c.chunks[3].byte_start",
       "kind": "timing",
       "section": "timing",
-      "left": 2061,
-      "right": 2226
-    },
-    {
-      "path": "timing.directions.s2c.chunks[3].event_index",
-      "kind": "timing",
-      "section": "timing",
-      "left": 7,
-      "right": 9
+      "left": 2024,
+      "right": 2023
     },
     {
       "path": "timing.directions.s2c.chunks[3].time_ns",
       "kind": "timing",
       "section": "timing",
-      "left": 19672208,
-      "right": 3550083
+      "left": 9484042,
+      "right": 1527167
     },
     {
-      "path": "timing.directions.s2c.chunks[4]",
+      "path": "timing.directions.s2c.chunks[4].byte_end",
       "kind": "timing",
       "section": "timing",
-      "left": {
-        "byte_end": 2250,
-        "byte_start": 2226,
-        "chunk_index": 8,
-        "event_index": 10,
-        "time_ns": 21446750
-      },
-      "right": null
+      "left": 2234,
+      "right": 2233
+    },
+    {
+      "path": "timing.directions.s2c.chunks[4].byte_start",
+      "kind": "timing",
+      "section": "timing",
+      "left": 2210,
+      "right": 2209
+    },
+    {
+      "path": "timing.directions.s2c.chunks[4].chunk_index",
+      "kind": "timing",
+      "section": "timing",
+      "left": 8,
+      "right": 9
+    },
+    {
+      "path": "timing.directions.s2c.chunks[4].event_index",
+      "kind": "timing",
+      "section": "timing",
+      "left": 8,
+      "right": 9
+    },
+    {
+      "path": "timing.directions.s2c.chunks[4].time_ns",
+      "kind": "timing",
+      "section": "timing",
+      "left": 9833667,
+      "right": 1596375
+    },
+    {
+      "path": "timing.directions.s2c.handshake_flight_coalescing.first_app_data_chunks",
+      "kind": "timing",
+      "section": "timing",
+      "left": [
+        4
+      ],
+      "right": [
+        5
+      ]
     },
     {
       "path": "timing.directions.s2c.milestones.close_notify.complete_ns",
       "kind": "timing",
       "section": "timing",
-      "left": 21446750,
-      "right": 3550083
+      "left": 9833667,
+      "right": 1596375
     },
     {
       "path": "timing.directions.s2c.milestones.close_notify.first_seen_ns",
       "kind": "timing",
       "section": "timing",
-      "left": 21446750,
-      "right": 3550083
+      "left": 9833667,
+      "right": 1596375
     },
     {
-      "path": "timing.directions.s2c.milestones.encrypted_flight.complete_ns",
+      "path": "timing.directions.s2c.milestones.eof",
       "kind": "timing",
       "section": "timing",
-      "left": 13449500,
-      "right": 2347000
+      "left": {
+        "complete_event_index": 9,
+        "complete_ns": 9852583,
+        "first_event_index": 9,
+        "first_seen_ns": 9852583
+      },
+      "right": null
     },
     {
-      "path": "timing.directions.s2c.milestones.encrypted_flight.first_seen_ns",
+      "path": "timing.directions.s2c.milestones.fin",
       "kind": "timing",
       "section": "timing",
-      "left": 13449500,
-      "right": 2347000
-    },
-    {
-      "path": "timing.directions.s2c.milestones.eof.complete_ns",
-      "kind": "timing",
-      "section": "timing",
-      "left": 21454333,
-      "right": 3554542
-    },
-    {
-      "path": "timing.directions.s2c.milestones.eof.first_seen_ns",
-      "kind": "timing",
-      "section": "timing",
-      "left": 21454333,
-      "right": 3554542
-    },
-    {
-      "path": "timing.directions.s2c.milestones.fin.complete_ns",
-      "kind": "timing",
-      "section": "timing",
-      "left": 21456417,
-      "right": 3557083
-    },
-    {
-      "path": "timing.directions.s2c.milestones.fin.first_seen_ns",
-      "kind": "timing",
-      "section": "timing",
-      "left": 21456417,
-      "right": 3557083
+      "left": {
+        "complete_event_index": 10,
+        "complete_ns": 9872917,
+        "first_event_index": 10,
+        "first_seen_ns": 9872917
+      },
+      "right": null
     },
     {
       "path": "timing.directions.s2c.milestones.first_app_data.complete_ns",
       "kind": "timing",
       "section": "timing",
-      "left": 17786792,
-      "right": 3118375
+      "left": 8579458,
+      "right": 1454667
     },
     {
       "path": "timing.directions.s2c.milestones.first_app_data.first_seen_ns",
       "kind": "timing",
       "section": "timing",
-      "left": 17786792,
-      "right": 3118375
+      "left": 8579458,
+      "right": 1454667
     },
     {
       "path": "timing.directions.s2c.milestones.first_h2_settings.complete_ns",
       "kind": "timing",
       "section": "timing",
-      "left": 17786792,
-      "right": 3118375
+      "left": 8579458,
+      "right": 1454667
     },
     {
       "path": "timing.directions.s2c.milestones.first_h2_settings.first_seen_ns",
       "kind": "timing",
       "section": "timing",
-      "left": 17786792,
-      "right": 3118375
+      "left": 8579458,
+      "right": 1454667
     },
     {
-      "path": "timing.directions.s2c.milestones.server_finished.complete_ns",
+      "path": "timing.directions.s2c.milestones.rst",
       "kind": "timing",
       "section": "timing",
-      "left": 13449500,
-      "right": 2347000
-    },
-    {
-      "path": "timing.directions.s2c.milestones.server_finished.first_seen_ns",
-      "kind": "timing",
-      "section": "timing",
-      "left": 13449500,
-      "right": 2347000
-    },
-    {
-      "path": "timing.directions.s2c.milestones.server_hello.complete_ns",
-      "kind": "timing",
-      "section": "timing",
-      "left": 13449500,
-      "right": 2347000
-    },
-    {
-      "path": "timing.directions.s2c.milestones.server_hello.first_seen_ns",
-      "kind": "timing",
-      "section": "timing",
-      "left": 13449500,
-      "right": 2347000
-    },
-    {
-      "path": "timing.directions.s2c.records_per_chunk",
-      "kind": "timing",
-      "section": "timing",
-      "left": [
-        7,
-        1,
-        1,
-        1,
-        1
-      ],
-      "right": [
-        7,
-        2,
-        1,
-        1
-      ]
-    },
-    {
-      "path": "timing.directions.s2c.tickets[0].time.complete_ns",
-      "kind": "timing",
-      "section": "timing",
-      "left": 13449500,
-      "right": 2347000
-    },
-    {
-      "path": "timing.directions.s2c.tickets[0].time.first_seen_ns",
-      "kind": "timing",
-      "section": "timing",
-      "left": 13449500,
-      "right": 2347000
-    },
-    {
-      "path": "timing.directions.s2c.whole_records_per_chunk",
-      "kind": "timing",
-      "section": "timing",
-      "left": [
-        7,
-        1,
-        1,
-        1,
-        1
-      ],
-      "right": [
-        7,
-        2,
-        1,
-        1
-      ]
-    },
-    {
-      "path": "timing.events[1].time_ns",
-      "kind": "timing",
-      "section": "timing",
-      "left": 13449500,
-      "right": 2347000
+      "left": null,
+      "right": {
+        "complete_event_index": 10,
+        "complete_ns": 1607917,
+        "first_event_index": 10,
+        "first_seen_ns": 1607917
+      }
     },
     {
       "path": "timing.events[2].time_ns",
       "kind": "timing",
       "section": "timing",
-      "left": 17155917,
-      "right": 2816250
+      "left": 8168042,
+      "right": 1338625
     },
     {
       "path": "timing.events[3].time_ns",
       "kind": "timing",
       "section": "timing",
-      "left": 17551542,
-      "right": 3024250
+      "left": 8510333,
+      "right": 1389250
     },
     {
-      "path": "timing.events[4].time_ns",
-      "kind": "timing",
-      "section": "timing",
-      "left": 17786792,
-      "right": 3118375
-    },
-    {
-      "path": "timing.events[5].direction",
+      "path": "timing.events[4].direction",
       "kind": "timing",
       "section": "timing",
       "left": "s2c",
       "right": "c2s"
     },
     {
+      "path": "timing.events[4].time_ns",
+      "kind": "timing",
+      "section": "timing",
+      "left": 8579458,
+      "right": 1432250
+    },
+    {
       "path": "timing.events[5].time_ns",
       "kind": "timing",
       "section": "timing",
-      "left": 17934542,
-      "right": 3191000
+      "left": 8589000,
+      "right": 1454667
     },
     {
       "path": "timing.events[6].direction",
@@ -1093,122 +698,81 @@
       "path": "timing.events[6].time_ns",
       "kind": "timing",
       "section": "timing",
-      "left": 18003375,
-      "right": 3200083
+      "left": 9334458,
+      "right": 1462167
     },
     {
-      "path": "timing.events[7].chunk_index",
+      "path": "timing.events[7].time_ns",
       "kind": "timing",
       "section": "timing",
-      "left": 7,
-      "right": null
+      "left": 9484042,
+      "right": 1527167
     },
     {
-      "path": "timing.events[7].direction",
+      "path": "timing.events[8].direction",
       "kind": "timing",
       "section": "timing",
       "left": "s2c",
       "right": "c2s"
     },
     {
-      "path": "timing.events[7].kind",
-      "kind": "timing",
-      "section": "timing",
-      "left": "data",
-      "right": "eof"
-    },
-    {
-      "path": "timing.events[7].time_ns",
-      "kind": "timing",
-      "section": "timing",
-      "left": 19672208,
-      "right": 3455708
-    },
-    {
-      "path": "timing.events[8].kind",
-      "kind": "timing",
-      "section": "timing",
-      "left": "eof",
-      "right": "fin"
-    },
-    {
       "path": "timing.events[8].time_ns",
       "kind": "timing",
       "section": "timing",
-      "left": 21306292,
-      "right": 3463958
+      "left": 9833667,
+      "right": 1536959
     },
     {
       "path": "timing.events[9].chunk_index",
       "kind": "timing",
       "section": "timing",
       "left": null,
-      "right": 7
-    },
-    {
-      "path": "timing.events[9].direction",
-      "kind": "timing",
-      "section": "timing",
-      "left": "c2s",
-      "right": "s2c"
+      "right": 9
     },
     {
       "path": "timing.events[9].kind",
       "kind": "timing",
       "section": "timing",
-      "left": "fin",
+      "left": "eof",
       "right": "data"
     },
     {
       "path": "timing.events[9].time_ns",
       "kind": "timing",
       "section": "timing",
-      "left": 21325792,
-      "right": 3550083
+      "left": 9852583,
+      "right": 1596375
     },
     {
-      "path": "timing.events[10].chunk_index",
+      "path": "timing.events[10].error",
       "kind": "timing",
       "section": "timing",
-      "left": 8,
-      "right": null
+      "left": null,
+      "right": "read tcp 127.0.0.1:56332-\u003e127.0.0.1:56316: read: connection reset by peer"
     },
     {
       "path": "timing.events[10].kind",
       "kind": "timing",
       "section": "timing",
-      "left": "data",
-      "right": "eof"
+      "left": "fin",
+      "right": "rst"
     },
     {
       "path": "timing.events[10].time_ns",
       "kind": "timing",
       "section": "timing",
-      "left": 21446750,
-      "right": 3554542
+      "left": 9872917,
+      "right": 1607917
     },
     {
-      "path": "timing.events[11].kind",
-      "kind": "timing",
-      "section": "timing",
-      "left": "eof",
-      "right": "fin"
-    },
-    {
-      "path": "timing.events[11].time_ns",
-      "kind": "timing",
-      "section": "timing",
-      "left": 21454333,
-      "right": 3557083
-    },
-    {
-      "path": "timing.events[12]",
+      "path": "timing.events[11]",
       "kind": "timing",
       "section": "timing",
       "left": {
-        "direction": "s2c",
-        "kind": "fin",
-        "time_ns": 21456417
+        "direction": "c2s",
+        "error": "read tcp 127.0.0.1:56317-\u003e127.0.0.1:56326: read: connection reset by peer",
+        "kind": "rst",
+        "time_ns": 10999250
       },
       "right": null
     },
@@ -1217,84 +781,105 @@
       "kind": "timing",
       "section": "traffic_shape",
       "left": 8,
-      "right": 7
+      "right": 9
     },
     {
       "path": "timing.traffic_shape.chunk_iat_ns.max",
       "kind": "timing",
       "section": "traffic_shape",
-      "left": 11999667,
-      "right": 483542
+      "left": 5833584,
+      "right": 507083
     },
     {
-      "path": "timing.traffic_shape.chunk_iat_ns.p90",
+      "path": "timing.traffic_shape.direction_runs[1].bytes",
       "kind": "timing",
       "section": "traffic_shape",
-      "left": 6194392.000000001,
-      "right": 474966.8
-    },
-    {
-      "path": "timing.traffic_shape.direction_runs[0].bytes",
-      "kind": "timing",
-      "section": "traffic_shape",
-      "left": 1783,
-      "right": 1815
+      "left": 1956,
+      "right": 1955
     },
     {
       "path": "timing.traffic_shape.direction_runs[2].bytes",
       "kind": "timing",
       "section": "traffic_shape",
       "left": 162,
-      "right": 659
+      "right": 645
+    },
+    {
+      "path": "timing.traffic_shape.direction_runs[2].chunks",
+      "kind": "timing",
+      "section": "traffic_shape",
+      "left": 2,
+      "right": 3
+    },
+    {
+      "path": "timing.traffic_shape.direction_runs[3].bytes",
+      "kind": "timing",
+      "section": "traffic_shape",
+      "left": 68,
+      "right": 254
     },
     {
       "path": "timing.traffic_shape.direction_runs[3].chunks",
       "kind": "timing",
       "section": "traffic_shape",
       "left": 2,
-      "right": 1
+      "right": 3
     },
     {
       "path": "timing.traffic_shape.direction_runs[4].bytes",
       "kind": "timing",
       "section": "traffic_shape",
-      "left": 528,
+      "left": 514,
       "right": 31
+    },
+    {
+      "path": "timing.traffic_shape.direction_runs[5].bytes",
+      "kind": "timing",
+      "section": "traffic_shape",
+      "left": 210,
+      "right": 24
+    },
+    {
+      "path": "timing.traffic_shape.direction_runs[5].chunks",
+      "kind": "timing",
+      "section": "traffic_shape",
+      "left": 2,
+      "right": 1
+    },
+    {
+      "path": "timing.traffic_shape.directions.c2s.chunk_iat_ns.count",
+      "kind": "timing",
+      "section": "traffic_shape",
+      "left": 3,
+      "right": 4
     },
     {
       "path": "timing.traffic_shape.directions.c2s.chunk_iat_ns.max",
       "kind": "timing",
       "section": "traffic_shape",
-      "left": 15706084,
-      "right": 952792
-    },
-    {
-      "path": "timing.traffic_shape.directions.c2s.chunk_iat_ns.mean",
-      "kind": "timing",
-      "section": "traffic_shape",
-      "left": 5517847.333333333,
-      "right": 442514
+      "left": 7672459,
+      "right": 865541
     },
     {
       "path": "timing.traffic_shape.directions.c2s.chunk_iat_ns.p90",
       "kind": "timing",
       "section": "traffic_shape",
-      "left": 12655233.8,
-      "right": 803833.6
+      "left": 6302792.2,
+      "right": 637291.4
     },
     {
-      "path": "timing.traffic_shape.directions.c2s.chunk_lengths.max",
+      "path": "timing.traffic_shape.directions.c2s.chunk_lengths.count",
       "kind": "timing",
       "section": "traffic_shape",
-      "left": 1783,
-      "right": 1815
+      "left": 4,
+      "right": 5
     },
     {
       "path": "timing.traffic_shape.directions.c2s.chunk_lengths.mean",
       "kind": "timing",
       "section": "traffic_shape",
-      "left": 618.25,
-      "right": 626.25
+      "left": 614.75,
+      "right": 491.8
     },
     {
       "path": "timing.traffic_shape.directions.c2s.chunk_lengths.min",
@@ -1307,540 +892,623 @@
       "path": "timing.traffic_shape.directions.c2s.chunk_lengths.p50",
       "kind": "timing",
       "section": "traffic_shape",
-      "left": 313,
-      "right": 329.5
+      "left": 306,
+      "right": 98
     },
     {
       "path": "timing.traffic_shape.directions.c2s.chunk_lengths.p90",
       "kind": "timing",
       "section": "traffic_shape",
-      "left": 1406.5,
-      "right": 1449
+      "left": 1402.3000000000002,
+      "right": 1263.0000000000002
     },
     {
       "path": "timing.traffic_shape.directions.c2s.record_iat_ns.max",
       "kind": "timing",
       "section": "traffic_shape",
-      "left": 15706084,
-      "right": 952792
+      "left": 7672459,
+      "right": 865541
     },
     {
-      "path": "timing.traffic_shape.directions.c2s.record_iat_ns.p90",
+      "path": "timing.traffic_shape.directions.s2c.chunk_iat_ns.max",
       "kind": "timing",
       "section": "traffic_shape",
-      "left": 9604383.600000001,
-      "right": 654875.2000000001
+      "left": 6245000,
+      "right": 623125
     },
     {
-      "path": "timing.traffic_shape.directions.s2c.chunk_iat_ns.count",
+      "path": "timing.traffic_shape.directions.s2c.chunk_lengths.max",
       "kind": "timing",
       "section": "traffic_shape",
-      "left": 4,
-      "right": 3
-    },
-    {
-      "path": "timing.traffic_shape.directions.s2c.chunk_lengths.count",
-      "kind": "timing",
-      "section": "traffic_shape",
-      "left": 5,
-      "right": 4
+      "left": 1956,
+      "right": 1955
     },
     {
       "path": "timing.traffic_shape.directions.s2c.chunk_lengths.mean",
       "kind": "timing",
       "section": "traffic_shape",
-      "left": 450,
-      "right": 562.5
-    },
-    {
-      "path": "timing.traffic_shape.directions.s2c.chunk_lengths.p50",
-      "kind": "timing",
-      "section": "traffic_shape",
-      "left": 31,
-      "right": 113.5
+      "left": 446.8,
+      "right": 446.6
     },
     {
       "path": "timing.traffic_shape.directions.s2c.chunk_lengths.p90",
       "kind": "timing",
       "section": "traffic_shape",
-      "left": 1265.4,
-      "right": 1448.8000000000002
+      "left": 1248.0000000000002,
+      "right": 1247.4
     },
     {
-      "path": "timing.traffic_shape.initial_burst.bytes",
+      "path": "timing.traffic_shape.directions.s2c.encrypted_record_curve.encrypted_record_lengths",
       "kind": "timing",
       "section": "traffic_shape",
-      "left": 1783,
-      "right": 1815
+      "left": [
+        36,
+        386,
+        96,
+        53,
+        139,
+        32,
+        26,
+        40,
+        97,
+        34,
+        19
+      ],
+      "right": [
+        36,
+        386,
+        95,
+        53,
+        139,
+        32,
+        26,
+        40,
+        97,
+        34,
+        19
+      ]
+    },
+    {
+      "path": "timing.traffic_shape.directions.s2c.encrypted_record_curve.length_distribution.mean",
+      "kind": "timing",
+      "section": "traffic_shape",
+      "left": 87.0909090909091,
+      "right": 87
+    },
+    {
+      "path": "timing.traffic_shape.directions.s2c.record_iat_ns.max",
+      "kind": "timing",
+      "section": "traffic_shape",
+      "left": 6245000,
+      "right": 623125
     },
     {
       "path": "timing.traffic_shape.record_iat_ns.max",
       "kind": "timing",
       "section": "traffic_shape",
-      "left": 11999667,
-      "right": 483542
-    },
-    {
-      "path": "tls.c2s.handshakes[0].end_offset",
-      "kind": "deterministic",
-      "section": "tls",
-      "left": 1783,
-      "right": 1815
+      "left": 5833584,
+      "right": 507083
     },
     {
       "path": "tls.c2s.handshakes[0].hello.extensions[1].id",
+      "kind": "deterministic",
+      "section": "tls",
+      "left": 18,
+      "right": 16
+    },
+    {
+      "path": "tls.c2s.handshakes[0].hello.extensions[1].length",
+      "kind": "deterministic",
+      "section": "tls",
+      "left": 0,
+      "right": 14
+    },
+    {
+      "path": "tls.c2s.handshakes[0].hello.extensions[1].name",
+      "kind": "deterministic",
+      "section": "tls",
+      "left": "signed_certificate_timestamp",
+      "right": "alpn"
+    },
+    {
+      "path": "tls.c2s.handshakes[0].hello.extensions[2].id",
       "kind": "deterministic",
       "section": "tls",
       "left": 45,
       "right": 65037
     },
     {
-      "path": "tls.c2s.handshakes[0].hello.extensions[1].length",
+      "path": "tls.c2s.handshakes[0].hello.extensions[2].length",
       "kind": "deterministic",
       "section": "tls",
       "left": 2,
-      "right": 282
+      "right": 250
     },
     {
-      "path": "tls.c2s.handshakes[0].hello.extensions[1].name",
+      "path": "tls.c2s.handshakes[0].hello.extensions[2].name",
       "kind": "deterministic",
       "section": "tls",
       "left": "psk_key_exchange_modes",
       "right": "encrypted_client_hello"
     },
     {
-      "path": "tls.c2s.handshakes[0].hello.extensions[2].id",
-      "kind": "deterministic",
-      "section": "tls",
-      "left": 35,
-      "right": 17613
-    },
-    {
-      "path": "tls.c2s.handshakes[0].hello.extensions[2].length",
-      "kind": "deterministic",
-      "section": "tls",
-      "left": 0,
-      "right": 5
-    },
-    {
-      "path": "tls.c2s.handshakes[0].hello.extensions[2].name",
-      "kind": "deterministic",
-      "section": "tls",
-      "left": "session_ticket",
-      "right": "application_settings"
-    },
-    {
       "path": "tls.c2s.handshakes[0].hello.extensions[3].id",
       "kind": "deterministic",
       "section": "tls",
-      "left": 23,
-      "right": 51
+      "left": 13,
+      "right": 17613
     },
     {
       "path": "tls.c2s.handshakes[0].hello.extensions[3].length",
       "kind": "deterministic",
       "section": "tls",
-      "left": 0,
-      "right": 1263
+      "left": 18,
+      "right": 5
     },
     {
       "path": "tls.c2s.handshakes[0].hello.extensions[3].name",
       "kind": "deterministic",
       "section": "tls",
-      "left": "extended_master_secret",
-      "right": "key_share"
+      "left": "signature_algorithms",
+      "right": "application_settings"
     },
     {
       "path": "tls.c2s.handshakes[0].hello.extensions[4].id",
       "kind": "deterministic",
       "section": "tls",
-      "left": 11,
-      "right": 16
+      "left": 27,
+      "right": 11
     },
     {
       "path": "tls.c2s.handshakes[0].hello.extensions[4].length",
       "kind": "deterministic",
       "section": "tls",
-      "left": 2,
-      "right": 14
+      "left": 3,
+      "right": 2
     },
     {
       "path": "tls.c2s.handshakes[0].hello.extensions[4].name",
       "kind": "deterministic",
       "section": "tls",
-      "left": "ec_point_formats",
-      "right": "alpn"
+      "left": "compress_certificate",
+      "right": "ec_point_formats"
     },
     {
       "path": "tls.c2s.handshakes[0].hello.extensions[5].id",
       "kind": "deterministic",
       "section": "tls",
-      "left": 16,
-      "right": 43
+      "left": 35,
+      "right": 65281
     },
     {
       "path": "tls.c2s.handshakes[0].hello.extensions[5].length",
       "kind": "deterministic",
       "section": "tls",
-      "left": 14,
-      "right": 7
+      "left": 0,
+      "right": 1
     },
     {
       "path": "tls.c2s.handshakes[0].hello.extensions[5].name",
       "kind": "deterministic",
       "section": "tls",
-      "left": "alpn",
-      "right": "supported_versions"
+      "left": "session_ticket",
+      "right": "renegotiation_info"
     },
     {
       "path": "tls.c2s.handshakes[0].hello.extensions[6].id",
       "kind": "deterministic",
       "section": "tls",
-      "left": 10,
-      "right": 65281
+      "left": 11,
+      "right": 43
     },
     {
       "path": "tls.c2s.handshakes[0].hello.extensions[6].length",
       "kind": "deterministic",
       "section": "tls",
-      "left": 12,
-      "right": 1
+      "left": 2,
+      "right": 7
     },
     {
       "path": "tls.c2s.handshakes[0].hello.extensions[6].name",
       "kind": "deterministic",
       "section": "tls",
-      "left": "supported_groups",
-      "right": "renegotiation_info"
+      "left": "ec_point_formats",
+      "right": "supported_versions"
     },
     {
       "path": "tls.c2s.handshakes[0].hello.extensions[7].id",
       "kind": "deterministic",
       "section": "tls",
-      "left": 18,
-      "right": 11
-    },
-    {
-      "path": "tls.c2s.handshakes[0].hello.extensions[7].length",
-      "kind": "deterministic",
-      "section": "tls",
-      "left": 0,
-      "right": 2
+      "left": 17613,
+      "right": 5
     },
     {
       "path": "tls.c2s.handshakes[0].hello.extensions[7].name",
       "kind": "deterministic",
       "section": "tls",
-      "left": "signed_certificate_timestamp",
-      "right": "ec_point_formats"
+      "left": "application_settings",
+      "right": "status_request"
     },
     {
       "path": "tls.c2s.handshakes[0].hello.extensions[8].id",
       "kind": "deterministic",
       "section": "tls",
-      "left": 5,
+      "left": 10,
       "right": 45
     },
     {
       "path": "tls.c2s.handshakes[0].hello.extensions[8].length",
       "kind": "deterministic",
       "section": "tls",
-      "left": 5,
+      "left": 12,
       "right": 2
     },
     {
       "path": "tls.c2s.handshakes[0].hello.extensions[8].name",
       "kind": "deterministic",
       "section": "tls",
-      "left": "status_request",
+      "left": "supported_groups",
       "right": "psk_key_exchange_modes"
     },
     {
       "path": "tls.c2s.handshakes[0].hello.extensions[9].id",
       "kind": "deterministic",
       "section": "tls",
-      "left": 65281,
-      "right": 5
+      "left": 23,
+      "right": 27
     },
     {
       "path": "tls.c2s.handshakes[0].hello.extensions[9].length",
       "kind": "deterministic",
       "section": "tls",
-      "left": 1,
-      "right": 5
+      "left": 0,
+      "right": 3
     },
     {
       "path": "tls.c2s.handshakes[0].hello.extensions[9].name",
       "kind": "deterministic",
       "section": "tls",
-      "left": "renegotiation_info",
-      "right": "status_request"
+      "left": "extended_master_secret",
+      "right": "compress_certificate"
     },
     {
-      "path": "tls.c2s.handshakes[0].hello.extensions[10].id",
+      "path": "tls.c2s.handshakes[0].hello.extensions[11].id",
       "kind": "deterministic",
       "section": "tls",
       "left": 43,
       "right": 0
     },
     {
-      "path": "tls.c2s.handshakes[0].hello.extensions[10].length",
+      "path": "tls.c2s.handshakes[0].hello.extensions[11].length",
       "kind": "deterministic",
       "section": "tls",
       "left": 7,
       "right": 14
     },
     {
-      "path": "tls.c2s.handshakes[0].hello.extensions[10].name",
+      "path": "tls.c2s.handshakes[0].hello.extensions[11].name",
       "kind": "deterministic",
       "section": "tls",
       "left": "supported_versions",
       "right": "server_name"
     },
     {
-      "path": "tls.c2s.handshakes[0].hello.extensions[11].id",
-      "kind": "deterministic",
-      "section": "tls",
-      "left": 51,
-      "right": 13
-    },
-    {
-      "path": "tls.c2s.handshakes[0].hello.extensions[11].length",
-      "kind": "deterministic",
-      "section": "tls",
-      "left": 1263,
-      "right": 18
-    },
-    {
-      "path": "tls.c2s.handshakes[0].hello.extensions[11].name",
-      "kind": "deterministic",
-      "section": "tls",
-      "left": "key_share",
-      "right": "signature_algorithms"
-    },
-    {
       "path": "tls.c2s.handshakes[0].hello.extensions[12].id",
       "kind": "deterministic",
       "section": "tls",
-      "left": 27,
-      "right": 23
+      "left": 5,
+      "right": 35
     },
     {
       "path": "tls.c2s.handshakes[0].hello.extensions[12].length",
       "kind": "deterministic",
       "section": "tls",
-      "left": 3,
+      "left": 5,
       "right": 0
     },
     {
       "path": "tls.c2s.handshakes[0].hello.extensions[12].name",
       "kind": "deterministic",
       "section": "tls",
-      "left": "compress_certificate",
-      "right": "extended_master_secret"
+      "left": "status_request",
+      "right": "session_ticket"
     },
     {
       "path": "tls.c2s.handshakes[0].hello.extensions[13].id",
       "kind": "deterministic",
       "section": "tls",
-      "left": 17613,
-      "right": 10
+      "left": 0,
+      "right": 23
     },
     {
       "path": "tls.c2s.handshakes[0].hello.extensions[13].length",
       "kind": "deterministic",
       "section": "tls",
-      "left": 5,
-      "right": 12
+      "left": 14,
+      "right": 0
     },
     {
       "path": "tls.c2s.handshakes[0].hello.extensions[13].name",
       "kind": "deterministic",
       "section": "tls",
-      "left": "application_settings",
-      "right": "supported_groups"
+      "left": "server_name",
+      "right": "extended_master_secret"
     },
     {
       "path": "tls.c2s.handshakes[0].hello.extensions[14].id",
       "kind": "deterministic",
       "section": "tls",
-      "left": 65037,
-      "right": 18
+      "left": 65281,
+      "right": 13
     },
     {
       "path": "tls.c2s.handshakes[0].hello.extensions[14].length",
       "kind": "deterministic",
       "section": "tls",
-      "left": 250,
-      "right": 0
+      "left": 1,
+      "right": 18
     },
     {
       "path": "tls.c2s.handshakes[0].hello.extensions[14].name",
       "kind": "deterministic",
       "section": "tls",
-      "left": "encrypted_client_hello",
-      "right": "signed_certificate_timestamp"
+      "left": "renegotiation_info",
+      "right": "signature_algorithms"
     },
     {
       "path": "tls.c2s.handshakes[0].hello.extensions[15].id",
       "kind": "deterministic",
       "section": "tls",
-      "left": 0,
-      "right": 27
+      "left": 16,
+      "right": 18
     },
     {
       "path": "tls.c2s.handshakes[0].hello.extensions[15].length",
       "kind": "deterministic",
       "section": "tls",
       "left": 14,
-      "right": 3
+      "right": 0
     },
     {
       "path": "tls.c2s.handshakes[0].hello.extensions[15].name",
       "kind": "deterministic",
       "section": "tls",
-      "left": "server_name",
-      "right": "compress_certificate"
+      "left": "alpn",
+      "right": "signed_certificate_timestamp"
     },
     {
       "path": "tls.c2s.handshakes[0].hello.extensions[16].id",
       "kind": "deterministic",
       "section": "tls",
-      "left": 13,
-      "right": 35
+      "left": 65037,
+      "right": 10
     },
     {
       "path": "tls.c2s.handshakes[0].hello.extensions[16].length",
       "kind": "deterministic",
       "section": "tls",
-      "left": 18,
-      "right": 0
+      "left": 250,
+      "right": 12
     },
     {
       "path": "tls.c2s.handshakes[0].hello.extensions[16].name",
       "kind": "deterministic",
       "section": "tls",
-      "left": "signature_algorithms",
-      "right": "session_ticket"
-    },
-    {
-      "path": "tls.c2s.handshakes[0].length",
-      "kind": "deterministic",
-      "section": "tls",
-      "left": 1774,
-      "right": 1806
-    },
-    {
-      "path": "tls.c2s.handshakes[1].end_offset",
-      "kind": "deterministic",
-      "section": "tls",
-      "left": 1830,
-      "right": 1862
-    },
-    {
-      "path": "tls.c2s.handshakes[1].start_offset",
-      "kind": "deterministic",
-      "section": "tls",
-      "left": 1794,
-      "right": 1826
-    },
-    {
-      "path": "tls.c2s.records[0].end_offset",
-      "kind": "deterministic",
-      "section": "tls",
-      "left": 1783,
-      "right": 1815
-    },
-    {
-      "path": "tls.c2s.records[0].length",
-      "kind": "deterministic",
-      "section": "tls",
-      "left": 1778,
-      "right": 1810
-    },
-    {
-      "path": "tls.c2s.records[1].end_offset",
-      "kind": "deterministic",
-      "section": "tls",
-      "left": 1789,
-      "right": 1821
-    },
-    {
-      "path": "tls.c2s.records[1].start_offset",
-      "kind": "deterministic",
-      "section": "tls",
-      "left": 1783,
-      "right": 1815
-    },
-    {
-      "path": "tls.c2s.records[2].end_offset",
-      "kind": "deterministic",
-      "section": "tls",
-      "left": 1847,
-      "right": 1879
-    },
-    {
-      "path": "tls.c2s.records[2].start_offset",
-      "kind": "deterministic",
-      "section": "tls",
-      "left": 1789,
-      "right": 1821
-    },
-    {
-      "path": "tls.c2s.records[3].end_offset",
-      "kind": "deterministic",
-      "section": "tls",
-      "left": 1945,
-      "right": 1977
-    },
-    {
-      "path": "tls.c2s.records[3].start_offset",
-      "kind": "deterministic",
-      "section": "tls",
-      "left": 1847,
-      "right": 1879
-    },
-    {
-      "path": "tls.c2s.records[4].end_offset",
-      "kind": "deterministic",
-      "section": "tls",
-      "left": 2442,
-      "right": 2474
-    },
-    {
-      "path": "tls.c2s.records[4].start_offset",
-      "kind": "deterministic",
-      "section": "tls",
-      "left": 1945,
-      "right": 1977
-    },
-    {
-      "path": "tls.c2s.records[5].end_offset",
-      "kind": "deterministic",
-      "section": "tls",
-      "left": 2473,
-      "right": 2505
-    },
-    {
-      "path": "tls.c2s.records[5].start_offset",
-      "kind": "deterministic",
-      "section": "tls",
-      "left": 2442,
-      "right": 2474
+      "left": "encrypted_client_hello",
+      "right": "supported_groups"
     },
     {
       "path": "tls.ja3.md5",
       "kind": "deterministic",
       "section": "fingerprints",
-      "left": "733ab3e487cde485502abee0dbc98218",
-      "right": "38200f90d40141b427328c51233ff66e"
+      "left": "14b9dcd0390a9b3fb03c349ed19bdef7",
+      "right": "38ed80be978d188be9d7797b6a17f7c0"
     },
     {
       "path": "tls.ja3.string",
       "kind": "deterministic",
       "section": "fingerprints",
-      "left": "771,4865-4866-4867-49195-49199-49196-49200-52393-52392-49171-49172-156-157-47-53,45-35-23-11-16-10-18-5-65281-43-51-27-17613-65037-0-13,4588-29-23-24,0",
-      "right": "771,4865-4866-4867-49195-49199-49196-49200-52393-52392-49171-49172-156-157-47-53,65037-17613-51-16-43-65281-11-45-5-0-13-23-10-18-27-35,4588-29-23-24,0"
+      "left": "771,4865-4866-4867-49195-49199-49196-49200-52393-52392-49171-49172-156-157-47-53,18-45-13-27-35-11-17613-10-23-51-43-5-0-65281-16-65037,4588-29-23-24,0",
+      "right": "771,4865-4866-4867-49195-49199-49196-49200-52393-52392-49171-49172-156-157-47-53,16-65037-17613-11-65281-43-5-45-27-51-0-35-23-13-18-10,4588-29-23-24,0"
+    },
+    {
+      "path": "tls.s2c.encrypted_record_lengths",
+      "kind": "deterministic",
+      "section": "tls",
+      "left": [
+        36,
+        386,
+        96,
+        53,
+        139,
+        32,
+        26,
+        40,
+        97,
+        34,
+        19
+      ],
+      "right": [
+        36,
+        386,
+        95,
+        53,
+        139,
+        32,
+        26,
+        40,
+        97,
+        34,
+        19
+      ]
+    },
+    {
+      "path": "tls.s2c.handshakes[3].end_offset",
+      "kind": "deterministic",
+      "section": "tls",
+      "left": 1737,
+      "right": 1736
+    },
+    {
+      "path": "tls.s2c.handshakes[3].length",
+      "kind": "deterministic",
+      "section": "tls",
+      "left": 75,
+      "right": 74
+    },
+    {
+      "path": "tls.s2c.handshakes[4].end_offset",
+      "kind": "deterministic",
+      "section": "tls",
+      "left": 1795,
+      "right": 1794
+    },
+    {
+      "path": "tls.s2c.handshakes[4].start_offset",
+      "kind": "deterministic",
+      "section": "tls",
+      "left": 1759,
+      "right": 1758
+    },
+    {
+      "path": "tls.s2c.handshakes[5].end_offset",
+      "kind": "deterministic",
+      "section": "tls",
+      "left": 1939,
+      "right": 1938
+    },
+    {
+      "path": "tls.s2c.handshakes[5].start_offset",
+      "kind": "deterministic",
+      "section": "tls",
+      "left": 1817,
+      "right": 1816
+    },
+    {
+      "path": "tls.s2c.records[4].end_offset",
+      "kind": "deterministic",
+      "section": "tls",
+      "left": 1754,
+      "right": 1753
+    },
+    {
+      "path": "tls.s2c.records[4].length",
+      "kind": "deterministic",
+      "section": "tls",
+      "left": 96,
+      "right": 95
+    },
+    {
+      "path": "tls.s2c.records[5].end_offset",
+      "kind": "deterministic",
+      "section": "tls",
+      "left": 1812,
+      "right": 1811
+    },
+    {
+      "path": "tls.s2c.records[5].start_offset",
+      "kind": "deterministic",
+      "section": "tls",
+      "left": 1754,
+      "right": 1753
+    },
+    {
+      "path": "tls.s2c.records[6].end_offset",
+      "kind": "deterministic",
+      "section": "tls",
+      "left": 1956,
+      "right": 1955
+    },
+    {
+      "path": "tls.s2c.records[6].start_offset",
+      "kind": "deterministic",
+      "section": "tls",
+      "left": 1812,
+      "right": 1811
+    },
+    {
+      "path": "tls.s2c.records[7].end_offset",
+      "kind": "deterministic",
+      "section": "tls",
+      "left": 1993,
+      "right": 1992
+    },
+    {
+      "path": "tls.s2c.records[7].start_offset",
+      "kind": "deterministic",
+      "section": "tls",
+      "left": 1956,
+      "right": 1955
+    },
+    {
+      "path": "tls.s2c.records[8].end_offset",
+      "kind": "deterministic",
+      "section": "tls",
+      "left": 2024,
+      "right": 2023
+    },
+    {
+      "path": "tls.s2c.records[8].start_offset",
+      "kind": "deterministic",
+      "section": "tls",
+      "left": 1993,
+      "right": 1992
+    },
+    {
+      "path": "tls.s2c.records[9].end_offset",
+      "kind": "deterministic",
+      "section": "tls",
+      "left": 2069,
+      "right": 2068
+    },
+    {
+      "path": "tls.s2c.records[9].start_offset",
+      "kind": "deterministic",
+      "section": "tls",
+      "left": 2024,
+      "right": 2023
+    },
+    {
+      "path": "tls.s2c.records[10].end_offset",
+      "kind": "deterministic",
+      "section": "tls",
+      "left": 2171,
+      "right": 2170
+    },
+    {
+      "path": "tls.s2c.records[10].start_offset",
+      "kind": "deterministic",
+      "section": "tls",
+      "left": 2069,
+      "right": 2068
+    },
+    {
+      "path": "tls.s2c.records[11].end_offset",
+      "kind": "deterministic",
+      "section": "tls",
+      "left": 2210,
+      "right": 2209
+    },
+    {
+      "path": "tls.s2c.records[11].start_offset",
+      "kind": "deterministic",
+      "section": "tls",
+      "left": 2171,
+      "right": 2170
+    },
+    {
+      "path": "tls.s2c.records[12].end_offset",
+      "kind": "deterministic",
+      "section": "tls",
+      "left": 2234,
+      "right": 2233
+    },
+    {
+      "path": "tls.s2c.records[12].start_offset",
+      "kind": "deterministic",
+      "section": "tls",
+      "left": 2210,
+      "right": 2209
     }
   ],
   "sections": [
@@ -1852,22 +1520,22 @@
     {
       "id": "tls",
       "title": "TLS 握手、Record 与解密可见性",
-      "difference_count": 64
+      "difference_count": 69
     },
     {
       "id": "timing",
       "title": "读块分片、握手里程碑与关闭时间线",
-      "difference_count": 87
+      "difference_count": 71
     },
     {
       "id": "traffic_shape",
       "title": "流量形态与到达间隔",
-      "difference_count": 24
+      "difference_count": 27
     },
     {
       "id": "http2",
       "title": "HTTP/2 帧、SETTINGS 与 HPACK",
-      "difference_count": 45
+      "difference_count": 0
     },
     {
       "id": "http2_timing",

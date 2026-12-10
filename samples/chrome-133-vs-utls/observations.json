@@ -1,4 +1,12 @@
 {
+  "versions": {
+    "chromium": "133.0.6943.141",
+    "ctls_go_commit": "e6fe3d531a3b741551c87976aaa17e1eab4dce33",
+    "network_analysis_commit": "9fc0146597e4eb3c0f22422fe6596f6b325899de",
+    "utls": "v1.8.2",
+    "x_net": "v0.63.0",
+    "go": "1.27.4"
+  },
   "cold": {
     "chromium133": {
       "ja4": "t13d1516h2_8daaf6152771_d8a2da3f94cd",
@@ -29,9 +37,9 @@
       "grease_settings": [
         {
           "slot": 4,
-          "id": 10762,
-          "name": "UNKNOWN_SETTING_10762",
-          "value": 2885979961
+          "id": 2762,
+          "name": "UNKNOWN_SETTING_2762",
+          "value": 392024533
         }
       ],
       "connection_window_update": 15663105,
@@ -49,11 +57,11 @@
         "tls_wire_bytes": 98
       },
       "first_request": {
-        "plaintext_bytes": 475,
+        "plaintext_bytes": 461,
         "tls_record_payload_lengths": [
-          492
+          478
         ],
-        "tls_wire_bytes": 497
+        "tls_wire_bytes": 483
       }
     },
     "ctls133": {
@@ -85,9 +93,9 @@
       "grease_settings": [
         {
           "slot": 4,
-          "id": 19066,
-          "name": "UNKNOWN_SETTING_19066",
-          "value": 1159036199
+          "id": 2650,
+          "name": "UNKNOWN_SETTING_2650",
+          "value": 38315288
         }
       ],
       "connection_window_update": 15663105,
@@ -105,11 +113,11 @@
         "tls_wire_bytes": 98
       },
       "first_request": {
-        "plaintext_bytes": 475,
+        "plaintext_bytes": 461,
         "tls_record_payload_lengths": [
-          492
+          478
         ],
-        "tls_wire_bytes": 497
+        "tls_wire_bytes": 483
       }
     },
     "utls133": {
@@ -154,11 +162,133 @@
         "tls_wire_bytes": 92
       },
       "first_request": {
-        "plaintext_bytes": 470,
+        "plaintext_bytes": 456,
         "tls_record_payload_lengths": [
-          487
+          473
         ],
-        "tls_wire_bytes": 492
+        "tls_wire_bytes": 478
+      }
+    }
+  },
+  "wire_parity": {
+    "http2_headers": {
+      "byte_for_byte_equal": true,
+      "bytes": {
+        "chromium133": 461,
+        "ctls133": 461
+      },
+      "sha256": {
+        "chromium133": "4bd8dc2b520003935f22e67191ecc5e91e4c7e1ff841e0741cc43a1a0aec93b1",
+        "ctls133": "4bd8dc2b520003935f22e67191ecc5e91e4c7e1ff841e0741cc43a1a0aec93b1"
+      },
+      "header_encodings": [
+        {
+          "name": ":method",
+          "representation": "indexed",
+          "index": 2
+        },
+        {
+          "name": ":authority",
+          "representation": "incremental_indexing",
+          "index": 1,
+          "value_huffman": true
+        },
+        {
+          "name": ":scheme",
+          "representation": "indexed",
+          "index": 7
+        },
+        {
+          "name": ":path",
+          "representation": "without_indexing",
+          "index": 4,
+          "value_huffman": true
+        },
+        {
+          "name": "sec-ch-ua",
+          "representation": "incremental_indexing",
+          "name_huffman": true,
+          "value_huffman": true
+        },
+        {
+          "name": "sec-ch-ua-mobile",
+          "representation": "incremental_indexing",
+          "name_huffman": true
+        },
+        {
+          "name": "sec-ch-ua-platform",
+          "representation": "incremental_indexing",
+          "name_huffman": true
+        },
+        {
+          "name": "accept-language",
+          "representation": "incremental_indexing",
+          "index": 17,
+          "value_huffman": true
+        },
+        {
+          "name": "upgrade-insecure-requests",
+          "representation": "incremental_indexing",
+          "name_huffman": true
+        },
+        {
+          "name": "user-agent",
+          "representation": "incremental_indexing",
+          "index": 58,
+          "value_huffman": true
+        },
+        {
+          "name": "accept",
+          "representation": "incremental_indexing",
+          "index": 19,
+          "value_huffman": true
+        },
+        {
+          "name": "sec-fetch-site",
+          "representation": "incremental_indexing",
+          "name_huffman": true,
+          "value_huffman": true
+        },
+        {
+          "name": "sec-fetch-mode",
+          "representation": "incremental_indexing",
+          "name_huffman": true,
+          "value_huffman": true
+        },
+        {
+          "name": "sec-fetch-user",
+          "representation": "incremental_indexing",
+          "name_huffman": true
+        },
+        {
+          "name": "sec-fetch-dest",
+          "representation": "incremental_indexing",
+          "name_huffman": true,
+          "value_huffman": true
+        },
+        {
+          "name": "accept-encoding",
+          "representation": "incremental_indexing",
+          "index": 16,
+          "value_huffman": true
+        },
+        {
+          "name": "priority",
+          "representation": "incremental_indexing",
+          "name_huffman": true,
+          "value_huffman": true
+        }
+      ]
+    },
+    "http1_request": {
+      "byte_for_byte_equal": true,
+      "bytes": {
+        "chromium133": 660,
+        "ctls133": 660
+      },
+      "sha256": {
+        "chromium133": "5f0743cf591604ad198038ecfc66bbfb4bcd71c1c806f16aac421e09170f13c7",
+        "ctls133": "5f0743cf591604ad198038ecfc66bbfb4bcd71c1c806f16aac421e09170f13c7"
       }
     }
   },
@@ -530,8 +660,8 @@
             "selected_group": 23,
             "cookie": false,
             "client_hello_changes": {
-              "before_length": 1774,
-              "after_length": 582,
+              "before_length": 1806,
+              "after_length": 614,
               "before_key_shares": [
                 2570,
                 4588,
@@ -786,17 +916,10 @@
       },
       "h2_server_rst_stream_protocol_error": {
         "applied": true,
-        "alerts": [
-          {
-            "level": 1,
-            "level_name": "warning",
-            "code": 0,
-            "description": "close_notify"
-          }
-        ],
-        "tcp_end": "fin",
-        "close": "close_notify",
-        "observation_timeout": false,
+        "alerts": [],
+        "tcp_end": "unobserved",
+        "close": "timeout",
+        "observation_timeout": true,
         "h2_client_errors": [],
         "h2_server_errors": [
           {
@@ -848,8 +971,8 @@
             "selected_group": 23,
             "cookie": false,
             "client_hello_changes": {
-              "before_length": 1710,
-              "after_length": 518,
+              "before_length": 1742,
+              "after_length": 550,
               "before_key_shares": [
                 2570,
                 4588,
@@ -918,14 +1041,20 @@
             "level_name": "fatal",
             "code": 20,
             "description": "bad_record_mac"
+          },
+          {
+            "level": 1,
+            "level_name": "warning",
+            "code": 0,
+            "description": "close_notify"
           }
         ],
         "tcp_end": "fin",
-        "close": "fin",
+        "close": "close_notify",
         "observation_timeout": false,
         "h2_client_errors": [],
         "h2_server_errors": [],
-        "h2_client_headers": 0,
+        "h2_client_headers": 1,
         "h2_client_settings_ack": 0,
         "hello_retry": null,
         "key_update": null
@@ -1058,7 +1187,7 @@
         "observation_timeout": false,
         "h2_client_errors": [],
         "h2_server_errors": [],
-        "h2_client_headers": 0,
+        "h2_client_headers": 1,
         "h2_client_settings_ack": 0,
         "hello_retry": null,
         "key_update": null
@@ -1173,8 +1302,8 @@
             "selected_group": 23,
             "cookie": false,
             "client_hello_changes": {
-              "before_length": 1806,
-              "after_length": 614,
+              "before_length": 1742,
+              "after_length": 550,
               "before_key_shares": [
                 2570,
                 4588,
@@ -1219,28 +1348,30 @@
       "cert_expired": "net::ERR_CERT_DATE_INVALID"
     },
     "ctls133": {
-      "cert_unknown_ca": "tls: failed to verify certificate: x509: certificate signed by unknown authority (possibly because of \"x509: ECDSA verification failure\" while trying to verify candidate authority certificate \"ctls probe test CA\")",
-      "cert_wrong_san": "tls: failed to verify certificate: x509: certificate is valid for unknown.invalid, not localhost",
-      "cert_expired": "tls: failed to verify certificate: x509: certificate has expired or is not yet valid: current time 2026-12-10T18:52:47+08:00 is after 2026-12-09T10:52:46Z"
+      "cert_unknown_ca": "certificate signed by unknown authority",
+      "cert_wrong_san": "certificate is valid for unknown.invalid, not localhost",
+      "cert_expired": "certificate has expired or is not yet valid"
     },
     "utls133": {
-      "cert_unknown_ca": "tls: failed to verify certificate: x509: certificate signed by unknown authority (possibly because of \"x509: ECDSA verification failure\" while trying to verify candidate authority certificate \"ctls probe test CA\")",
-      "cert_wrong_san": "tls: failed to verify certificate: x509: certificate is valid for unknown.invalid, not localhost",
-      "cert_expired": "tls: failed to verify certificate: x509: certificate has expired or is not yet valid: current time 2026-12-10T18:52:48+08:00 is after 2026-12-09T10:52:48Z"
+      "cert_unknown_ca": "certificate signed by unknown authority",
+      "cert_wrong_san": "certificate is valid for unknown.invalid, not localhost",
+      "cert_expired": "certificate has expired or is not yet valid"
     }
   },
   "probe_match_counts": {
     "ctls133": {
-      "alerts_out_of_16": 15,
-      "tcp_state_out_of_16": 15,
+      "alerts_out_of_16": 16,
+      "tcp_state_out_of_16": 16,
       "tcp_end_out_of_chromium_observed": 10,
+      "chromium_observed_tcp_ends": 10,
       "h2_errors_out_of_5": 5,
-      "h2_errors_and_tcp_out_of_5": 4
+      "h2_errors_and_tcp_out_of_5": 5
     },
     "utls133": {
-      "alerts_out_of_16": 7,
+      "alerts_out_of_16": 6,
       "tcp_state_out_of_16": 9,
       "tcp_end_out_of_chromium_observed": 5,
+      "chromium_observed_tcp_ends": 10,
       "h2_errors_out_of_5": 2,
       "h2_errors_and_tcp_out_of_5": 0
     }
@@ -1249,34 +1380,34 @@
     "cold": {
       "ctls133": {
         "shallow": 2,
-        "handshake": 66,
-        "external": 153,
-        "full": 240
+        "handshake": 56,
+        "external": 141,
+        "full": 187
       },
       "utls133": {
         "shallow": 3,
-        "handshake": 67,
-        "external": 196,
-        "full": 379
+        "handshake": 64,
+        "external": 174,
+        "full": 322
       }
     },
     "psk": {
       "ctls133": {
         "shallow": 2,
-        "handshake": 50,
-        "external": 85,
-        "full": 133
+        "handshake": 53,
+        "external": 118,
+        "full": 127
       },
       "utls133": {
         "shallow": 5,
-        "handshake": 80,
-        "external": 191,
-        "full": 321
+        "handshake": 83,
+        "external": 166,
+        "full": 309
       }
     },
     "probes": {
-      "ctls133": 128,
-      "utls133": 315
+      "ctls133": 140,
+      "utls133": 313
     }
   }
 }
