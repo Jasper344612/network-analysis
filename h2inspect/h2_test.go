@@ -113,7 +113,7 @@ func TestAkamaiFingerprintAndHPACKEncoding(t *testing.T) {
 	if !reflect.DeepEqual(headers.DynamicTableSizeUpdates, []uint32{128}) ||
 		len(headers.HeaderEncodings) != 5 || len(headers.Headers) != 5 ||
 		headers.HeaderEncodings[0].Representation != "indexed" ||
-		headers.HeaderEncodings[4] != (HeaderEncoding{"never_indexed", true, true, true}) ||
+		headers.HeaderEncodings[4] != (HeaderEncoding{Representation: "never_indexed", NameHuffman: true, ValueHuffman: true, NeverIndexed: true}) ||
 		headers.Headers[4] != (Header{"x-secret", "sensitive value", true}) {
 		t.Fatalf("incorrect HPACK details: %+v", headers)
 	}
@@ -159,5 +159,27 @@ func TestCrossDirectionAcknowledgments(t *testing.T) {
 	}
 	if !reflect.DeepEqual(p.Acknowledgments, want) {
 		t.Fatalf("ACK pairs = %+v, want %+v", p.Acknowledgments, want)
+	}
+}
+
+func TestInspectHPACKIndex(t *testing.T) {
+	// 0x04 = without indexing, static name index 4 (:path); 0x05 = static name index 5 (:path).
+	block := func(first byte) []byte {
+		return []byte{0x82, first, 0x09, '/', 'b', 'a', 's', 'e', 'l', 'i', 'n', 'e'}
+	}
+	_, enc4, err := inspectHPACK(block(0x04))
+	if err != nil {
+		t.Fatal(err)
+	}
+	if len(enc4) != 2 || enc4[0].Index != 2 || enc4[1].Representation != "without_indexing" || enc4[1].Index != 4 {
+		t.Fatalf("enc4 = %+v, want index 2 then without_indexing index 4", enc4)
+	}
+
+	_, enc5, err := inspectHPACK(block(0x05))
+	if err != nil {
+		t.Fatal(err)
+	}
+	if len(enc5) != 2 || enc5[1].Representation != "without_indexing" || enc5[1].Index != 5 {
+		t.Fatalf("enc5 = %+v, want without_indexing index 5", enc5)
 	}
 }

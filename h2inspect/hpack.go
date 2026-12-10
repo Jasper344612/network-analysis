@@ -10,6 +10,7 @@ import (
 // The entries are in the same order as the decoded Headers, when available.
 type HeaderEncoding struct {
 	Representation string `json:"representation"`
+	Index          uint32 `json:"index,omitempty"`
 	NameHuffman    bool   `json:"name_huffman,omitempty"`
 	ValueHuffman   bool   `json:"value_huffman,omitempty"`
 	NeverIndexed   bool   `json:"never_indexed,omitempty"`
@@ -24,7 +25,7 @@ func inspectHPACK(block []byte) ([]uint32, []HeaderEncoding, error) {
 		e := HeaderEncoding{}
 		switch {
 		case b&0x80 != 0:
-			r.integer(7)
+			e.Index = r.integer(7)
 			e.Representation = "indexed"
 		case b&0x40 != 0:
 			e.Representation = "incremental_indexing"
@@ -94,7 +95,8 @@ func (r *hpackReader) stringHuffman() bool {
 }
 
 func (r *hpackReader) literal(prefix uint8, e *HeaderEncoding) {
-	if r.integer(prefix) == 0 {
+	e.Index = r.integer(prefix)
+	if e.Index == 0 {
 		e.NameHuffman = r.stringHuffman()
 	}
 	e.ValueHuffman = r.stringHuffman()
